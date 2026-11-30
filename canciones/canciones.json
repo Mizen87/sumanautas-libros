@@ -83728,6 +83728,8224 @@
      ]
     }
    ]
+  },
+  {
+   "id": "24-ella-dijo-que",
+   "titulo_en": "She Said That He Said…",
+   "titulo_es": "Ella dijo que él dijo…",
+   "ensena_en": "reported speech: telling what someone said («I have a cat» → he said that he had a cat; «it's a star» → she said that it was a star; she told me that…), inside a funny game of Telephone in class",
+   "ensena_es": "el estilo indirecto: contar lo que otro dijo («Tengo un gato» → dijo que tenía un gato; «es una estrella» → dijo que era una estrella; me dijo que…), en una partida de risa al teléfono escacharrado en clase",
+   "en": {
+    "lineas": [
+     {
+      "seccion": "Verse 1",
+      "texto": "It was raining after lunch, so Ms. Rosa had a plan:",
+      "ini": 0.1,
+      "fin": 3.14,
+      "palabras": [
+       {
+        "t": "It",
+        "ini": 0.1,
+        "fin": 0.22
+       },
+       {
+        "t": "was",
+        "ini": 0.28,
+        "fin": 0.44
+       },
+       {
+        "t": "raining",
+        "ini": 0.48,
+        "fin": 0.86
+       },
+       {
+        "t": "after",
+        "ini": 1.06,
+        "fin": 1.36
+       },
+       {
+        "t": "lunch,",
+        "ini": 1.42,
+        "fin": 1.62
+       },
+       {
+        "t": "so",
+        "ini": 1.68,
+        "fin": 1.76
+       },
+       {
+        "t": "Ms.",
+        "ini": 1.82,
+        "fin": 1.92
+       },
+       {
+        "t": "Rosa",
+        "ini": 1.98,
+        "fin": 2.34
+       },
+       {
+        "t": "had",
+        "ini": 2.46,
+        "fin": 2.68
+       },
+       {
+        "t": "a",
+        "ini": 2.72,
+        "fin": 2.8
+       },
+       {
+        "t": "plan:",
+        "ini": 2.88,
+        "fin": 3.14
+       }
+      ],
+      "trad": "Llovía después de comer, así que la seño Rosa tuvo un plan:"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "«Let's play Telephone! Sit in a line and whisper, nice and low!»",
+      "ini": 3.34,
+      "fin": 7.02,
+      "palabras": [
+       {
+        "t": "«Let's",
+        "ini": 3.34,
+        "fin": 3.56
+       },
+       {
+        "t": "play",
+        "ini": 3.62,
+        "fin": 3.78
+       },
+       {
+        "t": "Telephone!",
+        "ini": 3.88,
+        "fin": 4.56
+       },
+       {
+        "t": "Sit",
+        "ini": 4.66,
+        "fin": 4.82
+       },
+       {
+        "t": "in",
+        "ini": 4.98,
+        "fin": 5.12
+       },
+       {
+        "t": "a",
+        "ini": 5.18,
+        "fin": 5.24
+       },
+       {
+        "t": "line",
+        "ini": 5.32,
+        "fin": 5.62
+       },
+       {
+        "t": "and",
+        "ini": 5.64,
+        "fin": 5.76
+       },
+       {
+        "t": "whisper,",
+        "ini": 5.8,
+        "fin": 6.18
+       },
+       {
+        "t": "nice",
+        "ini": 6.3,
+        "fin": 6.54
+       },
+       {
+        "t": "and",
+        "ini": 6.58,
+        "fin": 6.7
+       },
+       {
+        "t": "low!»",
+        "ini": 6.78,
+        "fin": 7.02
+       }
+      ],
+      "trad": "«¡Vamos a jugar al teléfono escacharrado! ¡Sentaos en fila y susurrad muy bajito!»"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "Leo whispered: «I have a cat.» That's all he said, no more.",
+      "ini": 7.78,
+      "fin": 10.96,
+      "palabras": [
+       {
+        "t": "Leo",
+        "ini": 7.78,
+        "fin": 8.12
+       },
+       {
+        "t": "whispered:",
+        "ini": 8.22,
+        "fin": 8.62
+       },
+       {
+        "t": "«I",
+        "ini": 8.72,
+        "fin": 8.9
+       },
+       {
+        "t": "have",
+        "ini": 8.94,
+        "fin": 9.08
+       },
+       {
+        "t": "a",
+        "ini": 9.12,
+        "fin": 9.16
+       },
+       {
+        "t": "cat.»",
+        "ini": 9.2,
+        "fin": 9.42
+       },
+       {
+        "t": "That's",
+        "ini": 9.48,
+        "fin": 9.68
+       },
+       {
+        "t": "all",
+        "ini": 9.76,
+        "fin": 9.9
+       },
+       {
+        "t": "he",
+        "ini": 9.94,
+        "fin": 10.06
+       },
+       {
+        "t": "said,",
+        "ini": 10.16,
+        "fin": 10.34
+       },
+       {
+        "t": "no",
+        "ini": 10.42,
+        "fin": 10.54
+       },
+       {
+        "t": "more.",
+        "ini": 10.64,
+        "fin": 10.96
+       }
+      ],
+      "trad": "Leo susurró: «Tengo un gato.» Eso es todo lo que dijo, nada más."
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "Mia whispered to Max: «Leo said he had a cat… that could dance!»",
+      "ini": 11.62,
+      "fin": 15.0,
+      "palabras": [
+       {
+        "t": "Mia",
+        "ini": 11.62,
+        "fin": 11.86
+       },
+       {
+        "t": "whispered",
+        "ini": 11.94,
+        "fin": 12.3
+       },
+       {
+        "t": "to",
+        "ini": 12.34,
+        "fin": 12.46
+       },
+       {
+        "t": "Max:",
+        "ini": 12.58,
+        "fin": 12.9
+       },
+       {
+        "t": "«Leo",
+        "ini": 13.0,
+        "fin": 13.22
+       },
+       {
+        "t": "said",
+        "ini": 13.28,
+        "fin": 13.4
+       },
+       {
+        "t": "he",
+        "ini": 13.42,
+        "fin": 13.5
+       },
+       {
+        "t": "had",
+        "ini": 13.54,
+        "fin": 13.66
+       },
+       {
+        "t": "a",
+        "ini": 13.7,
+        "fin": 13.74
+       },
+       {
+        "t": "cat…",
+        "ini": 13.8,
+        "fin": 13.96
+       },
+       {
+        "t": "that",
+        "ini": 14.04,
+        "fin": 14.2
+       },
+       {
+        "t": "could",
+        "ini": 14.26,
+        "fin": 14.44
+       },
+       {
+        "t": "dance!»",
+        "ini": 14.52,
+        "fin": 15.0
+       }
+      ],
+      "trad": "Mia le susurró a Max: «Leo dijo que tenía un gato… ¡que podía bailar!»"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "Pass it on, pass it on! What did he say? What did she say?",
+      "ini": 15.72,
+      "fin": 19.16,
+      "palabras": [
+       {
+        "t": "Pass",
+        "ini": 15.72,
+        "fin": 15.88
+       },
+       {
+        "t": "it",
+        "ini": 15.92,
+        "fin": 15.98
+       },
+       {
+        "t": "on,",
+        "ini": 16.02,
+        "fin": 16.14
+       },
+       {
+        "t": "pass",
+        "ini": 16.2,
+        "fin": 16.34
+       },
+       {
+        "t": "it",
+        "ini": 16.38,
+        "fin": 16.48
+       },
+       {
+        "t": "on!",
+        "ini": 16.52,
+        "fin": 16.66
+       },
+       {
+        "t": "What",
+        "ini": 16.7,
+        "fin": 16.86
+       },
+       {
+        "t": "did",
+        "ini": 16.96,
+        "fin": 17.16
+       },
+       {
+        "t": "he",
+        "ini": 17.2,
+        "fin": 17.32
+       },
+       {
+        "t": "say?",
+        "ini": 17.42,
+        "fin": 17.78
+       },
+       {
+        "t": "What",
+        "ini": 17.9,
+        "fin": 18.08
+       },
+       {
+        "t": "did",
+        "ini": 18.14,
+        "fin": 18.28
+       },
+       {
+        "t": "she",
+        "ini": 18.38,
+        "fin": 18.6
+       },
+       {
+        "t": "say?",
+        "ini": 18.86,
+        "fin": 19.16
+       }
+      ],
+      "trad": "¡Pásalo, pásalo! ¿Qué dijo él? ¿Qué dijo ella?"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "She said that he said that his cat could sing!",
+      "ini": 19.58,
+      "fin": 22.26,
+      "palabras": [
+       {
+        "t": "She",
+        "ini": 19.58,
+        "fin": 19.72
+       },
+       {
+        "t": "said",
+        "ini": 19.82,
+        "fin": 20.06
+       },
+       {
+        "t": "that",
+        "ini": 20.12,
+        "fin": 20.26
+       },
+       {
+        "t": "he",
+        "ini": 20.32,
+        "fin": 20.46
+       },
+       {
+        "t": "said",
+        "ini": 20.54,
+        "fin": 20.78
+       },
+       {
+        "t": "that",
+        "ini": 20.84,
+        "fin": 21.04
+       },
+       {
+        "t": "his",
+        "ini": 21.1,
+        "fin": 21.24
+       },
+       {
+        "t": "cat",
+        "ini": 21.3,
+        "fin": 21.54
+       },
+       {
+        "t": "could",
+        "ini": 21.64,
+        "fin": 21.92
+       },
+       {
+        "t": "sing!",
+        "ini": 22.02,
+        "fin": 22.26
+       }
+      ],
+      "trad": "¡Ella dijo que él dijo que su gato podía cantar!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "Pass it on, pass it on, the story grows and grows,",
+      "ini": 23.46,
+      "fin": 26.5,
+      "palabras": [
+       {
+        "t": "Pass",
+        "ini": 23.46,
+        "fin": 23.62
+       },
+       {
+        "t": "it",
+        "ini": 23.66,
+        "fin": 23.74
+       },
+       {
+        "t": "on,",
+        "ini": 23.78,
+        "fin": 23.88
+       },
+       {
+        "t": "pass",
+        "ini": 23.94,
+        "fin": 24.1
+       },
+       {
+        "t": "it",
+        "ini": 24.14,
+        "fin": 24.2
+       },
+       {
+        "t": "on,",
+        "ini": 24.28,
+        "fin": 24.4
+       },
+       {
+        "t": "the",
+        "ini": 24.46,
+        "fin": 24.54
+       },
+       {
+        "t": "story",
+        "ini": 24.64,
+        "fin": 25.04
+       },
+       {
+        "t": "grows",
+        "ini": 25.14,
+        "fin": 25.64
+       },
+       {
+        "t": "and",
+        "ini": 25.7,
+        "fin": 26.02
+       },
+       {
+        "t": "grows,",
+        "ini": 26.1,
+        "fin": 26.5
+       }
+      ],
+      "trad": "Pásalo, pásalo, la historia crece y crece,"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "but what did he really say? Nobody knows!",
+      "ini": 26.6,
+      "fin": 30.22,
+      "palabras": [
+       {
+        "t": "but",
+        "ini": 26.6,
+        "fin": 26.86
+       },
+       {
+        "t": "what",
+        "ini": 27.36,
+        "fin": 27.54
+       },
+       {
+        "t": "did",
+        "ini": 27.62,
+        "fin": 27.84
+       },
+       {
+        "t": "he",
+        "ini": 27.88,
+        "fin": 28.0
+       },
+       {
+        "t": "really",
+        "ini": 28.1,
+        "fin": 28.42
+       },
+       {
+        "t": "say?",
+        "ini": 28.52,
+        "fin": 28.8
+       },
+       {
+        "t": "Nobody",
+        "ini": 29.04,
+        "fin": 29.68
+       },
+       {
+        "t": "knows!",
+        "ini": 29.74,
+        "fin": 30.22
+       }
+      ],
+      "trad": "pero ¿qué dijo él de verdad? ¡Nadie lo sabe!"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "Max said that the cat danced, and that it sang as well!",
+      "ini": 30.96,
+      "fin": 34.24,
+      "palabras": [
+       {
+        "t": "Max",
+        "ini": 30.96,
+        "fin": 31.22
+       },
+       {
+        "t": "said",
+        "ini": 31.24,
+        "fin": 31.4
+       },
+       {
+        "t": "that",
+        "ini": 31.48,
+        "fin": 31.68
+       },
+       {
+        "t": "the",
+        "ini": 31.72,
+        "fin": 31.82
+       },
+       {
+        "t": "cat",
+        "ini": 31.92,
+        "fin": 32.16
+       },
+       {
+        "t": "danced,",
+        "ini": 32.22,
+        "fin": 32.6
+       },
+       {
+        "t": "and",
+        "ini": 32.7,
+        "fin": 32.86
+       },
+       {
+        "t": "that",
+        "ini": 32.96,
+        "fin": 33.16
+       },
+       {
+        "t": "it",
+        "ini": 33.2,
+        "fin": 33.3
+       },
+       {
+        "t": "sang",
+        "ini": 33.38,
+        "fin": 33.62
+       },
+       {
+        "t": "as",
+        "ini": 33.7,
+        "fin": 33.84
+       },
+       {
+        "t": "well!",
+        "ini": 33.88,
+        "fin": 34.24
+       }
+      ],
+      "trad": "Max dijo que el gato bailaba, ¡y que también cantaba!"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "Ana said that it was a star with a red guitar!",
+      "ini": 34.92,
+      "fin": 38.12,
+      "palabras": [
+       {
+        "t": "Ana",
+        "ini": 34.92,
+        "fin": 35.22
+       },
+       {
+        "t": "said",
+        "ini": 35.3,
+        "fin": 35.54
+       },
+       {
+        "t": "that",
+        "ini": 35.62,
+        "fin": 35.76
+       },
+       {
+        "t": "it",
+        "ini": 35.84,
+        "fin": 35.92
+       },
+       {
+        "t": "was",
+        "ini": 35.96,
+        "fin": 36.06
+       },
+       {
+        "t": "a",
+        "ini": 36.12,
+        "fin": 36.18
+       },
+       {
+        "t": "star",
+        "ini": 36.28,
+        "fin": 36.66
+       },
+       {
+        "t": "with",
+        "ini": 37.02,
+        "fin": 37.14
+       },
+       {
+        "t": "a",
+        "ini": 37.16,
+        "fin": 37.22
+       },
+       {
+        "t": "red",
+        "ini": 37.26,
+        "fin": 37.44
+       },
+       {
+        "t": "guitar!",
+        "ini": 37.5,
+        "fin": 38.12
+       }
+      ],
+      "trad": "Ana dijo que era una estrella, ¡con una guitarra roja!"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "Omar said that it was famous, and that it was on TV!",
+      "ini": 38.78,
+      "fin": 41.86,
+      "palabras": [
+       {
+        "t": "Omar",
+        "ini": 38.78,
+        "fin": 39.1
+       },
+       {
+        "t": "said",
+        "ini": 39.18,
+        "fin": 39.42
+       },
+       {
+        "t": "that",
+        "ini": 39.48,
+        "fin": 39.7
+       },
+       {
+        "t": "it",
+        "ini": 39.76,
+        "fin": 39.88
+       },
+       {
+        "t": "was",
+        "ini": 39.92,
+        "fin": 40.08
+       },
+       {
+        "t": "famous,",
+        "ini": 40.16,
+        "fin": 40.5
+       },
+       {
+        "t": "and",
+        "ini": 40.54,
+        "fin": 40.64
+       },
+       {
+        "t": "that",
+        "ini": 40.7,
+        "fin": 40.88
+       },
+       {
+        "t": "it",
+        "ini": 40.92,
+        "fin": 41.0
+       },
+       {
+        "t": "was",
+        "ini": 41.04,
+        "fin": 41.16
+       },
+       {
+        "t": "on",
+        "ini": 41.22,
+        "fin": 41.34
+       },
+       {
+        "t": "TV!",
+        "ini": 41.4,
+        "fin": 41.86
+       }
+      ],
+      "trad": "Omar dijo que era famoso, ¡y que salía en la tele!"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "And Sofía said it drove a bus… with a dinosaur!",
+      "ini": 42.34,
+      "fin": 45.72,
+      "palabras": [
+       {
+        "t": "And",
+        "ini": 42.34,
+        "fin": 42.42
+       },
+       {
+        "t": "Sofía",
+        "ini": 42.46,
+        "fin": 42.96
+       },
+       {
+        "t": "said",
+        "ini": 43.06,
+        "fin": 43.32
+       },
+       {
+        "t": "it",
+        "ini": 43.36,
+        "fin": 43.46
+       },
+       {
+        "t": "drove",
+        "ini": 43.52,
+        "fin": 43.8
+       },
+       {
+        "t": "a",
+        "ini": 43.84,
+        "fin": 43.94
+       },
+       {
+        "t": "bus…",
+        "ini": 44.04,
+        "fin": 44.42
+       },
+       {
+        "t": "with",
+        "ini": 44.74,
+        "fin": 44.86
+       },
+       {
+        "t": "a",
+        "ini": 44.9,
+        "fin": 44.96
+       },
+       {
+        "t": "dinosaur!",
+        "ini": 45.0,
+        "fin": 45.72
+       }
+      ],
+      "trad": "Y Sofía dijo que conducía un autobús… ¡con un dinosaurio!"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "Ms. Rosa said: «Sofía told me that Leo's cat could drive!»",
+      "ini": 46.7,
+      "fin": 50.22,
+      "palabras": [
+       {
+        "t": "Ms.",
+        "ini": 46.7,
+        "fin": 46.88
+       },
+       {
+        "t": "Rosa",
+        "ini": 46.94,
+        "fin": 47.32
+       },
+       {
+        "t": "said:",
+        "ini": 47.4,
+        "fin": 47.6
+       },
+       {
+        "t": "«Sofía",
+        "ini": 47.64,
+        "fin": 48.26
+       },
+       {
+        "t": "told",
+        "ini": 48.36,
+        "fin": 48.5
+       },
+       {
+        "t": "me",
+        "ini": 48.54,
+        "fin": 48.62
+       },
+       {
+        "t": "that",
+        "ini": 48.68,
+        "fin": 48.84
+       },
+       {
+        "t": "Leo's",
+        "ini": 48.9,
+        "fin": 49.28
+       },
+       {
+        "t": "cat",
+        "ini": 49.36,
+        "fin": 49.54
+       },
+       {
+        "t": "could",
+        "ini": 49.6,
+        "fin": 49.76
+       },
+       {
+        "t": "drive!»",
+        "ini": 49.82,
+        "fin": 50.22
+       }
+      ],
+      "trad": "La seño Rosa dijo: «¡Sofía me dijo que el gato de Leo podía conducir!»"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "And Leo laughed and laughed: «No! I only said I had a cat!»",
+      "ini": 50.58,
+      "fin": 54.12,
+      "palabras": [
+       {
+        "t": "And",
+        "ini": 50.58,
+        "fin": 50.74
+       },
+       {
+        "t": "Leo",
+        "ini": 50.8,
+        "fin": 51.18
+       },
+       {
+        "t": "laughed",
+        "ini": 51.3,
+        "fin": 51.54
+       },
+       {
+        "t": "and",
+        "ini": 51.58,
+        "fin": 51.7
+       },
+       {
+        "t": "laughed:",
+        "ini": 51.76,
+        "fin": 51.96
+       },
+       {
+        "t": "«No!",
+        "ini": 52.02,
+        "fin": 52.24
+       },
+       {
+        "t": "I",
+        "ini": 52.48,
+        "fin": 52.56
+       },
+       {
+        "t": "only",
+        "ini": 52.66,
+        "fin": 52.88
+       },
+       {
+        "t": "said",
+        "ini": 52.94,
+        "fin": 53.12
+       },
+       {
+        "t": "I",
+        "ini": 53.26,
+        "fin": 53.36
+       },
+       {
+        "t": "had",
+        "ini": 53.42,
+        "fin": 53.54
+       },
+       {
+        "t": "a",
+        "ini": 53.56,
+        "fin": 53.64
+       },
+       {
+        "t": "cat!»",
+        "ini": 53.7,
+        "fin": 54.12
+       }
+      ],
+      "trad": "Y Leo se rio y se rio: «¡No! ¡Solo dije que tenía un gato!»"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "Just then, «meow!» at the window… guess who it is?",
+      "ini": 54.46,
+      "fin": 57.5,
+      "palabras": [
+       {
+        "t": "Just",
+        "ini": 54.46,
+        "fin": 54.66
+       },
+       {
+        "t": "then,",
+        "ini": 54.7,
+        "fin": 54.86
+       },
+       {
+        "t": "«meow!»",
+        "ini": 54.96,
+        "fin": 55.34
+       },
+       {
+        "t": "at",
+        "ini": 55.38,
+        "fin": 55.48
+       },
+       {
+        "t": "the",
+        "ini": 55.52,
+        "fin": 55.6
+       },
+       {
+        "t": "window…",
+        "ini": 55.64,
+        "fin": 56.06
+       },
+       {
+        "t": "guess",
+        "ini": 56.38,
+        "fin": 56.6
+       },
+       {
+        "t": "who",
+        "ini": 56.66,
+        "fin": 56.82
+       },
+       {
+        "t": "it",
+        "ini": 56.94,
+        "fin": 57.1
+       },
+       {
+        "t": "is?",
+        "ini": 57.24,
+        "fin": 57.5
+       }
+      ],
+      "trad": "Justo entonces, «¡miau!» en la ventana… ¿adivinas quién es?"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "Leo's cat, out in the rain, singing «meow» just like a star!",
+      "ini": 57.58,
+      "fin": 61.38,
+      "palabras": [
+       {
+        "t": "Leo's",
+        "ini": 57.58,
+        "fin": 58.02
+       },
+       {
+        "t": "cat,",
+        "ini": 58.06,
+        "fin": 58.24
+       },
+       {
+        "t": "out",
+        "ini": 58.4,
+        "fin": 58.58
+       },
+       {
+        "t": "in",
+        "ini": 58.64,
+        "fin": 58.76
+       },
+       {
+        "t": "the",
+        "ini": 58.82,
+        "fin": 58.92
+       },
+       {
+        "t": "rain,",
+        "ini": 59.02,
+        "fin": 59.36
+       },
+       {
+        "t": "singing",
+        "ini": 59.52,
+        "fin": 59.76
+       },
+       {
+        "t": "«meow»",
+        "ini": 59.82,
+        "fin": 60.18
+       },
+       {
+        "t": "just",
+        "ini": 60.28,
+        "fin": 60.46
+       },
+       {
+        "t": "like",
+        "ini": 60.54,
+        "fin": 60.72
+       },
+       {
+        "t": "a",
+        "ini": 60.76,
+        "fin": 60.84
+       },
+       {
+        "t": "star!",
+        "ini": 60.94,
+        "fin": 61.38
+       }
+      ],
+      "trad": "¡El gato de Leo, fuera bajo la lluvia, cantando «miau» como una estrella!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "Pass it on, pass it on! What did he say? What did she say?",
+      "ini": 62.16,
+      "fin": 65.62,
+      "palabras": [
+       {
+        "t": "Pass",
+        "ini": 62.16,
+        "fin": 62.32
+       },
+       {
+        "t": "it",
+        "ini": 62.36,
+        "fin": 62.44
+       },
+       {
+        "t": "on,",
+        "ini": 62.48,
+        "fin": 62.6
+       },
+       {
+        "t": "pass",
+        "ini": 62.66,
+        "fin": 62.8
+       },
+       {
+        "t": "it",
+        "ini": 62.84,
+        "fin": 62.92
+       },
+       {
+        "t": "on!",
+        "ini": 62.98,
+        "fin": 63.1
+       },
+       {
+        "t": "What",
+        "ini": 63.16,
+        "fin": 63.32
+       },
+       {
+        "t": "did",
+        "ini": 63.42,
+        "fin": 63.62
+       },
+       {
+        "t": "he",
+        "ini": 63.64,
+        "fin": 63.76
+       },
+       {
+        "t": "say?",
+        "ini": 63.86,
+        "fin": 64.24
+       },
+       {
+        "t": "What",
+        "ini": 64.36,
+        "fin": 64.54
+       },
+       {
+        "t": "did",
+        "ini": 64.58,
+        "fin": 64.74
+       },
+       {
+        "t": "she",
+        "ini": 64.82,
+        "fin": 65.04
+       },
+       {
+        "t": "say?",
+        "ini": 65.3,
+        "fin": 65.62
+       }
+      ],
+      "trad": "¡Pásalo, pásalo! ¿Qué dijo él? ¿Qué dijo ella?"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "She said that he said that his cat could sing!",
+      "ini": 66.02,
+      "fin": 68.8,
+      "palabras": [
+       {
+        "t": "She",
+        "ini": 66.02,
+        "fin": 66.16
+       },
+       {
+        "t": "said",
+        "ini": 66.26,
+        "fin": 66.5
+       },
+       {
+        "t": "that",
+        "ini": 66.54,
+        "fin": 66.74
+       },
+       {
+        "t": "he",
+        "ini": 66.78,
+        "fin": 66.9
+       },
+       {
+        "t": "said",
+        "ini": 67.0,
+        "fin": 67.22
+       },
+       {
+        "t": "that",
+        "ini": 67.3,
+        "fin": 67.48
+       },
+       {
+        "t": "his",
+        "ini": 67.54,
+        "fin": 67.68
+       },
+       {
+        "t": "cat",
+        "ini": 67.74,
+        "fin": 67.98
+       },
+       {
+        "t": "could",
+        "ini": 68.1,
+        "fin": 68.36
+       },
+       {
+        "t": "sing!",
+        "ini": 68.46,
+        "fin": 68.8
+       }
+      ],
+      "trad": "¡Ella dijo que él dijo que su gato podía cantar!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "Pass it on, pass it on, the story grows and grows,",
+      "ini": 69.92,
+      "fin": 72.94,
+      "palabras": [
+       {
+        "t": "Pass",
+        "ini": 69.92,
+        "fin": 70.08
+       },
+       {
+        "t": "it",
+        "ini": 70.12,
+        "fin": 70.2
+       },
+       {
+        "t": "on,",
+        "ini": 70.24,
+        "fin": 70.34
+       },
+       {
+        "t": "pass",
+        "ini": 70.4,
+        "fin": 70.54
+       },
+       {
+        "t": "it",
+        "ini": 70.58,
+        "fin": 70.68
+       },
+       {
+        "t": "on,",
+        "ini": 70.72,
+        "fin": 70.84
+       },
+       {
+        "t": "the",
+        "ini": 70.9,
+        "fin": 70.98
+       },
+       {
+        "t": "story",
+        "ini": 71.1,
+        "fin": 71.5
+       },
+       {
+        "t": "grows",
+        "ini": 71.6,
+        "fin": 72.08
+       },
+       {
+        "t": "and",
+        "ini": 72.14,
+        "fin": 72.38
+       },
+       {
+        "t": "grows,",
+        "ini": 72.54,
+        "fin": 72.94
+       }
+      ],
+      "trad": "Pásalo, pásalo, la historia crece y crece,"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "but what did he really say? Nobody knows!",
+      "ini": 73.06,
+      "fin": 76.66,
+      "palabras": [
+       {
+        "t": "but",
+        "ini": 73.06,
+        "fin": 73.3
+       },
+       {
+        "t": "what",
+        "ini": 73.8,
+        "fin": 73.98
+       },
+       {
+        "t": "did",
+        "ini": 74.06,
+        "fin": 74.26
+       },
+       {
+        "t": "he",
+        "ini": 74.32,
+        "fin": 74.46
+       },
+       {
+        "t": "really",
+        "ini": 74.52,
+        "fin": 74.88
+       },
+       {
+        "t": "say?",
+        "ini": 74.98,
+        "fin": 75.2
+       },
+       {
+        "t": "Nobody",
+        "ini": 75.48,
+        "fin": 76.1
+       },
+       {
+        "t": "knows!",
+        "ini": 76.18,
+        "fin": 76.66
+       }
+      ],
+      "trad": "pero ¿qué dijo él de verdad? ¡Nadie lo sabe!"
+     },
+     {
+      "seccion": "Bridge",
+      "texto": "«I have a cat» — he said he had a cat. «It can dance» — he said it could.",
+      "ini": 76.68,
+      "fin": 84.62,
+      "palabras": [
+       {
+        "t": "«I",
+        "ini": 76.68,
+        "fin": 77.84
+       },
+       {
+        "t": "have",
+        "ini": 77.96,
+        "fin": 78.14
+       },
+       {
+        "t": "a",
+        "ini": 78.2,
+        "fin": 78.28
+       },
+       {
+        "t": "cat»",
+        "ini": 78.38,
+        "fin": 78.72
+       },
+       {
+        "t": "—",
+        "ini": 79.08,
+        "fin": 79.08
+       },
+       {
+        "t": "he",
+        "ini": 79.12,
+        "fin": 79.24
+       },
+       {
+        "t": "said",
+        "ini": 79.34,
+        "fin": 79.64
+       },
+       {
+        "t": "he",
+        "ini": 79.66,
+        "fin": 79.76
+       },
+       {
+        "t": "had",
+        "ini": 79.84,
+        "fin": 80.12
+       },
+       {
+        "t": "a",
+        "ini": 80.14,
+        "fin": 80.24
+       },
+       {
+        "t": "cat.",
+        "ini": 80.3,
+        "fin": 80.56
+       },
+       {
+        "t": "«It",
+        "ini": 80.56,
+        "fin": 81.92
+       },
+       {
+        "t": "can",
+        "ini": 82.0,
+        "fin": 82.18
+       },
+       {
+        "t": "dance»",
+        "ini": 82.26,
+        "fin": 82.74
+       },
+       {
+        "t": "—",
+        "ini": 82.84,
+        "fin": 82.84
+       },
+       {
+        "t": "he",
+        "ini": 83.46,
+        "fin": 83.58
+       },
+       {
+        "t": "said",
+        "ini": 83.7,
+        "fin": 83.96
+       },
+       {
+        "t": "it",
+        "ini": 84.0,
+        "fin": 84.12
+       },
+       {
+        "t": "could.",
+        "ini": 84.2,
+        "fin": 84.62
+       }
+      ],
+      "trad": "«Tengo un gato»: dijo que tenía un gato. «Puede bailar»: dijo que podía."
+     },
+     {
+      "seccion": "Bridge",
+      "texto": "«It is a star» — she said it was a star. Pass it on, just like you should!",
+      "ini": 84.66,
+      "fin": 92.34,
+      "palabras": [
+       {
+        "t": "«It",
+        "ini": 84.66,
+        "fin": 85.64
+       },
+       {
+        "t": "is",
+        "ini": 85.76,
+        "fin": 85.88
+       },
+       {
+        "t": "a",
+        "ini": 85.96,
+        "fin": 86.0
+       },
+       {
+        "t": "star»",
+        "ini": 86.1,
+        "fin": 86.5
+       },
+       {
+        "t": "—",
+        "ini": 86.52,
+        "fin": 86.52
+       },
+       {
+        "t": "she",
+        "ini": 86.84,
+        "fin": 87.0
+       },
+       {
+        "t": "said",
+        "ini": 87.1,
+        "fin": 87.34
+       },
+       {
+        "t": "it",
+        "ini": 87.4,
+        "fin": 87.52
+       },
+       {
+        "t": "was",
+        "ini": 87.62,
+        "fin": 87.8
+       },
+       {
+        "t": "a",
+        "ini": 87.86,
+        "fin": 87.94
+       },
+       {
+        "t": "star.",
+        "ini": 88.04,
+        "fin": 88.5
+       },
+       {
+        "t": "Pass",
+        "ini": 89.5,
+        "fin": 89.78
+       },
+       {
+        "t": "it",
+        "ini": 89.9,
+        "fin": 90.04
+       },
+       {
+        "t": "on,",
+        "ini": 90.14,
+        "fin": 90.46
+       },
+       {
+        "t": "just",
+        "ini": 91.22,
+        "fin": 91.4
+       },
+       {
+        "t": "like",
+        "ini": 91.48,
+        "fin": 91.68
+       },
+       {
+        "t": "you",
+        "ini": 91.74,
+        "fin": 91.84
+       },
+       {
+        "t": "should!",
+        "ini": 91.92,
+        "fin": 92.34
+       }
+      ],
+      "trad": "«Es una estrella»: ella dijo que era una estrella. ¡Pásalo, como tiene que ser!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "Pass it on, pass it on! What did he say? What did she say?",
+      "ini": 93.16,
+      "fin": 96.6,
+      "palabras": [
+       {
+        "t": "Pass",
+        "ini": 93.16,
+        "fin": 93.32
+       },
+       {
+        "t": "it",
+        "ini": 93.36,
+        "fin": 93.44
+       },
+       {
+        "t": "on,",
+        "ini": 93.48,
+        "fin": 93.56
+       },
+       {
+        "t": "pass",
+        "ini": 93.64,
+        "fin": 93.78
+       },
+       {
+        "t": "it",
+        "ini": 93.84,
+        "fin": 93.92
+       },
+       {
+        "t": "on!",
+        "ini": 93.98,
+        "fin": 94.1
+       },
+       {
+        "t": "What",
+        "ini": 94.14,
+        "fin": 94.32
+       },
+       {
+        "t": "did",
+        "ini": 94.4,
+        "fin": 94.6
+       },
+       {
+        "t": "he",
+        "ini": 94.64,
+        "fin": 94.76
+       },
+       {
+        "t": "say?",
+        "ini": 94.84,
+        "fin": 95.2
+       },
+       {
+        "t": "What",
+        "ini": 95.32,
+        "fin": 95.52
+       },
+       {
+        "t": "did",
+        "ini": 95.58,
+        "fin": 95.72
+       },
+       {
+        "t": "she",
+        "ini": 95.8,
+        "fin": 96.14
+       },
+       {
+        "t": "say?",
+        "ini": 96.28,
+        "fin": 96.6
+       }
+      ],
+      "trad": "¡Pásalo, pásalo! ¿Qué dijo él? ¿Qué dijo ella?"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "She said that he said that his cat could sing!",
+      "ini": 97.0,
+      "fin": 99.8,
+      "palabras": [
+       {
+        "t": "She",
+        "ini": 97.0,
+        "fin": 97.14
+       },
+       {
+        "t": "said",
+        "ini": 97.22,
+        "fin": 97.46
+       },
+       {
+        "t": "that",
+        "ini": 97.52,
+        "fin": 97.7
+       },
+       {
+        "t": "he",
+        "ini": 97.78,
+        "fin": 97.9
+       },
+       {
+        "t": "said",
+        "ini": 97.98,
+        "fin": 98.2
+       },
+       {
+        "t": "that",
+        "ini": 98.26,
+        "fin": 98.44
+       },
+       {
+        "t": "his",
+        "ini": 98.48,
+        "fin": 98.64
+       },
+       {
+        "t": "cat",
+        "ini": 98.74,
+        "fin": 99.0
+       },
+       {
+        "t": "could",
+        "ini": 99.08,
+        "fin": 99.34
+       },
+       {
+        "t": "sing!",
+        "ini": 99.48,
+        "fin": 99.8
+       }
+      ],
+      "trad": "¡Ella dijo que él dijo que su gato podía cantar!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "Pass it on, pass it on, the story grows and grows,",
+      "ini": 100.9,
+      "fin": 103.96,
+      "palabras": [
+       {
+        "t": "Pass",
+        "ini": 100.9,
+        "fin": 101.04
+       },
+       {
+        "t": "it",
+        "ini": 101.1,
+        "fin": 101.16
+       },
+       {
+        "t": "on,",
+        "ini": 101.22,
+        "fin": 101.32
+       },
+       {
+        "t": "pass",
+        "ini": 101.38,
+        "fin": 101.52
+       },
+       {
+        "t": "it",
+        "ini": 101.56,
+        "fin": 101.66
+       },
+       {
+        "t": "on,",
+        "ini": 101.72,
+        "fin": 101.86
+       },
+       {
+        "t": "the",
+        "ini": 101.9,
+        "fin": 101.94
+       },
+       {
+        "t": "story",
+        "ini": 102.06,
+        "fin": 102.46
+       },
+       {
+        "t": "grows",
+        "ini": 102.58,
+        "fin": 103.06
+       },
+       {
+        "t": "and",
+        "ini": 103.12,
+        "fin": 103.44
+       },
+       {
+        "t": "grows,",
+        "ini": 103.56,
+        "fin": 103.96
+       }
+      ],
+      "trad": "Pásalo, pásalo, la historia crece y crece,"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "but what did he really say? Nobody knows!",
+      "ini": 104.1,
+      "fin": 107.66,
+      "palabras": [
+       {
+        "t": "but",
+        "ini": 104.1,
+        "fin": 104.34
+       },
+       {
+        "t": "what",
+        "ini": 104.78,
+        "fin": 104.96
+       },
+       {
+        "t": "did",
+        "ini": 105.04,
+        "fin": 105.26
+       },
+       {
+        "t": "he",
+        "ini": 105.3,
+        "fin": 105.44
+       },
+       {
+        "t": "really",
+        "ini": 105.52,
+        "fin": 105.86
+       },
+       {
+        "t": "say?",
+        "ini": 105.94,
+        "fin": 106.28
+       },
+       {
+        "t": "Nobody",
+        "ini": 106.46,
+        "fin": 107.08
+       },
+       {
+        "t": "knows!",
+        "ini": 107.16,
+        "fin": 107.66
+       }
+      ],
+      "trad": "pero ¿qué dijo él de verdad? ¡Nadie lo sabe!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "Pass it on, pass it on! What did he say? What did she say?",
+      "ini": 108.64,
+      "fin": 112.08,
+      "palabras": [
+       {
+        "t": "Pass",
+        "ini": 108.64,
+        "fin": 108.78
+       },
+       {
+        "t": "it",
+        "ini": 108.82,
+        "fin": 108.9
+       },
+       {
+        "t": "on,",
+        "ini": 108.96,
+        "fin": 109.04
+       },
+       {
+        "t": "pass",
+        "ini": 109.1,
+        "fin": 109.26
+       },
+       {
+        "t": "it",
+        "ini": 109.3,
+        "fin": 109.38
+       },
+       {
+        "t": "on!",
+        "ini": 109.46,
+        "fin": 109.58
+       },
+       {
+        "t": "What",
+        "ini": 109.64,
+        "fin": 109.8
+       },
+       {
+        "t": "did",
+        "ini": 109.86,
+        "fin": 110.08
+       },
+       {
+        "t": "he",
+        "ini": 110.1,
+        "fin": 110.22
+       },
+       {
+        "t": "say?",
+        "ini": 110.32,
+        "fin": 110.74
+       },
+       {
+        "t": "What",
+        "ini": 110.84,
+        "fin": 110.98
+       },
+       {
+        "t": "did",
+        "ini": 111.04,
+        "fin": 111.18
+       },
+       {
+        "t": "she",
+        "ini": 111.28,
+        "fin": 111.64
+       },
+       {
+        "t": "say?",
+        "ini": 111.76,
+        "fin": 112.08
+       }
+      ],
+      "trad": "¡Pásalo, pásalo! ¿Qué dijo él? ¿Qué dijo ella?"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "She said that he said that his cat could sing!",
+      "ini": 112.48,
+      "fin": 115.28,
+      "palabras": [
+       {
+        "t": "She",
+        "ini": 112.48,
+        "fin": 112.62
+       },
+       {
+        "t": "said",
+        "ini": 112.72,
+        "fin": 112.96
+       },
+       {
+        "t": "that",
+        "ini": 113.02,
+        "fin": 113.2
+       },
+       {
+        "t": "he",
+        "ini": 113.24,
+        "fin": 113.4
+       },
+       {
+        "t": "said",
+        "ini": 113.46,
+        "fin": 113.68
+       },
+       {
+        "t": "that",
+        "ini": 113.74,
+        "fin": 113.94
+       },
+       {
+        "t": "his",
+        "ini": 114.0,
+        "fin": 114.12
+       },
+       {
+        "t": "cat",
+        "ini": 114.22,
+        "fin": 114.48
+       },
+       {
+        "t": "could",
+        "ini": 114.56,
+        "fin": 114.84
+       },
+       {
+        "t": "sing!",
+        "ini": 114.96,
+        "fin": 115.28
+       }
+      ],
+      "trad": "¡Ella dijo que él dijo que su gato podía cantar!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "Pass it on, pass it on, the story grows and grows,",
+      "ini": 116.38,
+      "fin": 119.42,
+      "palabras": [
+       {
+        "t": "Pass",
+        "ini": 116.38,
+        "fin": 116.54
+       },
+       {
+        "t": "it",
+        "ini": 116.58,
+        "fin": 116.66
+       },
+       {
+        "t": "on,",
+        "ini": 116.72,
+        "fin": 116.8
+       },
+       {
+        "t": "pass",
+        "ini": 116.88,
+        "fin": 117.0
+       },
+       {
+        "t": "it",
+        "ini": 117.06,
+        "fin": 117.14
+       },
+       {
+        "t": "on,",
+        "ini": 117.22,
+        "fin": 117.34
+       },
+       {
+        "t": "the",
+        "ini": 117.38,
+        "fin": 117.44
+       },
+       {
+        "t": "story",
+        "ini": 117.54,
+        "fin": 117.96
+       },
+       {
+        "t": "grows",
+        "ini": 118.06,
+        "fin": 118.56
+       },
+       {
+        "t": "and",
+        "ini": 118.64,
+        "fin": 118.8
+       },
+       {
+        "t": "grows,",
+        "ini": 119.02,
+        "fin": 119.42
+       }
+      ],
+      "trad": "Pásalo, pásalo, la historia crece y crece,"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "but what did he really say? Nobody knows!",
+      "ini": 119.56,
+      "fin": 123.14,
+      "palabras": [
+       {
+        "t": "but",
+        "ini": 119.56,
+        "fin": 119.76
+       },
+       {
+        "t": "what",
+        "ini": 120.26,
+        "fin": 120.44
+       },
+       {
+        "t": "did",
+        "ini": 120.52,
+        "fin": 120.74
+       },
+       {
+        "t": "he",
+        "ini": 120.78,
+        "fin": 120.9
+       },
+       {
+        "t": "really",
+        "ini": 120.98,
+        "fin": 121.32
+       },
+       {
+        "t": "say?",
+        "ini": 121.44,
+        "fin": 121.8
+       },
+       {
+        "t": "Nobody",
+        "ini": 121.94,
+        "fin": 122.56
+       },
+       {
+        "t": "knows!",
+        "ini": 122.64,
+        "fin": 123.14
+       }
+      ],
+      "trad": "pero ¿qué dijo él de verdad? ¡Nadie lo sabe!"
+     },
+     {
+      "seccion": "Outro",
+      "texto": "— Leo, what did your cat say? — He said that he wanted… a microphone!",
+      "ini": 123.14,
+      "fin": 128.64,
+      "palabras": [
+       {
+        "t": "—",
+        "ini": 123.14,
+        "fin": 123.14
+       },
+       {
+        "t": "Leo,",
+        "ini": 123.92,
+        "fin": 124.26
+       },
+       {
+        "t": "what",
+        "ini": 124.38,
+        "fin": 124.52
+       },
+       {
+        "t": "did",
+        "ini": 124.58,
+        "fin": 124.68
+       },
+       {
+        "t": "your",
+        "ini": 124.72,
+        "fin": 124.82
+       },
+       {
+        "t": "cat",
+        "ini": 124.88,
+        "fin": 125.2
+       },
+       {
+        "t": "say?",
+        "ini": 125.32,
+        "fin": 125.62
+       },
+       {
+        "t": "—",
+        "ini": 125.62,
+        "fin": 125.62
+       },
+       {
+        "t": "He",
+        "ini": 126.06,
+        "fin": 126.18
+       },
+       {
+        "t": "said",
+        "ini": 126.28,
+        "fin": 126.48
+       },
+       {
+        "t": "that",
+        "ini": 126.52,
+        "fin": 126.62
+       },
+       {
+        "t": "he",
+        "ini": 126.66,
+        "fin": 126.74
+       },
+       {
+        "t": "wanted…",
+        "ini": 126.82,
+        "fin": 127.2
+       },
+       {
+        "t": "a",
+        "ini": 127.68,
+        "fin": 127.72
+       },
+       {
+        "t": "microphone!",
+        "ini": 127.78,
+        "fin": 128.64
+       }
+      ],
+      "trad": "—Leo, ¿qué dijo tu gato? —Dijo que quería… ¡un micrófono!"
+     }
+    ],
+    "duracion": 131.64
+   },
+   "es": {
+    "lineas": [
+     {
+      "seccion": "Verse 1",
+      "texto": "Llovía después de comer, y la seño Rosa tuvo un plan:",
+      "ini": 0.34,
+      "fin": 3.62,
+      "palabras": [
+       {
+        "t": "Llovía",
+        "ini": 0.34,
+        "fin": 0.68
+       },
+       {
+        "t": "después",
+        "ini": 0.72,
+        "fin": 0.98
+       },
+       {
+        "t": "de",
+        "ini": 1.02,
+        "fin": 1.1
+       },
+       {
+        "t": "comer,",
+        "ini": 1.22,
+        "fin": 1.66
+       },
+       {
+        "t": "y",
+        "ini": 2.18,
+        "fin": 2.24
+       },
+       {
+        "t": "la",
+        "ini": 2.28,
+        "fin": 2.34
+       },
+       {
+        "t": "seño",
+        "ini": 2.4,
+        "fin": 2.62
+       },
+       {
+        "t": "Rosa",
+        "ini": 2.64,
+        "fin": 2.86
+       },
+       {
+        "t": "tuvo",
+        "ini": 2.92,
+        "fin": 3.08
+       },
+       {
+        "t": "un",
+        "ini": 3.12,
+        "fin": 3.2
+       },
+       {
+        "t": "plan:",
+        "ini": 3.28,
+        "fin": 3.62
+       }
+      ],
+      "trad": "It was raining after lunch, and Ms. Rosa had a plan:"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "«¡Al teléfono escacharrado! En fila, y muy bajito.»",
+      "ini": 3.62,
+      "fin": 7.62,
+      "palabras": [
+       {
+        "t": "«¡Al",
+        "ini": 3.62,
+        "fin": 4.2
+       },
+       {
+        "t": "teléfono",
+        "ini": 4.26,
+        "fin": 4.64
+       },
+       {
+        "t": "escacharrado!",
+        "ini": 4.68,
+        "fin": 5.74
+       },
+       {
+        "t": "En",
+        "ini": 6.08,
+        "fin": 6.22
+       },
+       {
+        "t": "fila,",
+        "ini": 6.3,
+        "fin": 6.6
+       },
+       {
+        "t": "y",
+        "ini": 6.66,
+        "fin": 6.72
+       },
+       {
+        "t": "muy",
+        "ini": 6.78,
+        "fin": 6.98
+       },
+       {
+        "t": "bajito.»",
+        "ini": 7.02,
+        "fin": 7.62
+       }
+      ],
+      "trad": "«Let's play Telephone! In a line, and very quietly!»"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "Leo susurró: «Tengo un gato.» Solo eso, nada más.",
+      "ini": 7.98,
+      "fin": 11.44,
+      "palabras": [
+       {
+        "t": "Leo",
+        "ini": 7.98,
+        "fin": 8.16
+       },
+       {
+        "t": "susurró:",
+        "ini": 8.22,
+        "fin": 8.6
+       },
+       {
+        "t": "«Tengo",
+        "ini": 8.7,
+        "fin": 8.92
+       },
+       {
+        "t": "un",
+        "ini": 8.96,
+        "fin": 9.06
+       },
+       {
+        "t": "gato.»",
+        "ini": 9.12,
+        "fin": 9.5
+       },
+       {
+        "t": "Solo",
+        "ini": 9.94,
+        "fin": 10.16
+       },
+       {
+        "t": "eso,",
+        "ini": 10.26,
+        "fin": 10.5
+       },
+       {
+        "t": "nada",
+        "ini": 10.64,
+        "fin": 10.9
+       },
+       {
+        "t": "más.",
+        "ini": 11.02,
+        "fin": 11.44
+       }
+      ],
+      "trad": "Leo whispered: \"I have a cat.\" Just that, nothing more."
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "Mía, a Max: «Leo dijo que tenía un gato… ¡que sabía bailar!»",
+      "ini": 11.86,
+      "fin": 15.24,
+      "palabras": [
+       {
+        "t": "Mía,",
+        "ini": 11.86,
+        "fin": 12.02
+       },
+       {
+        "t": "a",
+        "ini": 12.1,
+        "fin": 12.1
+       },
+       {
+        "t": "Max:",
+        "ini": 12.14,
+        "fin": 12.5
+       },
+       {
+        "t": "«Leo",
+        "ini": 12.56,
+        "fin": 12.9
+       },
+       {
+        "t": "dijo",
+        "ini": 12.96,
+        "fin": 13.24
+       },
+       {
+        "t": "que",
+        "ini": 13.3,
+        "fin": 13.4
+       },
+       {
+        "t": "tenía",
+        "ini": 13.42,
+        "fin": 13.76
+       },
+       {
+        "t": "un",
+        "ini": 13.82,
+        "fin": 13.88
+       },
+       {
+        "t": "gato…",
+        "ini": 13.92,
+        "fin": 14.2
+       },
+       {
+        "t": "¡que",
+        "ini": 14.24,
+        "fin": 14.34
+       },
+       {
+        "t": "sabía",
+        "ini": 14.4,
+        "fin": 14.72
+       },
+       {
+        "t": "bailar!»",
+        "ini": 14.76,
+        "fin": 15.24
+       }
+      ],
+      "trad": "Mia, to Max: «Leo said he had a cat… that could dance!»"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¡Pásalo, pásalo! ¿Qué dijo él? ¿Qué dijo ella?",
+      "ini": 15.72,
+      "fin": 19.06,
+      "palabras": [
+       {
+        "t": "¡Pásalo,",
+        "ini": 15.72,
+        "fin": 16.1
+       },
+       {
+        "t": "pásalo!",
+        "ini": 16.2,
+        "fin": 16.58
+       },
+       {
+        "t": "¿Qué",
+        "ini": 16.68,
+        "fin": 16.9
+       },
+       {
+        "t": "dijo",
+        "ini": 16.94,
+        "fin": 17.38
+       },
+       {
+        "t": "él?",
+        "ini": 17.48,
+        "fin": 17.6
+       },
+       {
+        "t": "¿Qué",
+        "ini": 17.66,
+        "fin": 17.88
+       },
+       {
+        "t": "dijo",
+        "ini": 17.94,
+        "fin": 18.38
+       },
+       {
+        "t": "ella?",
+        "ini": 18.48,
+        "fin": 19.06
+       }
+      ],
+      "trad": "Pass it on, pass it on! What did he say? What did she say?"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¡Ella dijo que él dijo que su gato sabía cantar!",
+      "ini": 19.6,
+      "fin": 23.22,
+      "palabras": [
+       {
+        "t": "¡Ella",
+        "ini": 19.6,
+        "fin": 19.8
+       },
+       {
+        "t": "dijo",
+        "ini": 19.84,
+        "fin": 20.02
+       },
+       {
+        "t": "que",
+        "ini": 20.08,
+        "fin": 20.16
+       },
+       {
+        "t": "él",
+        "ini": 20.18,
+        "fin": 20.28
+       },
+       {
+        "t": "dijo",
+        "ini": 20.32,
+        "fin": 20.68
+       },
+       {
+        "t": "que",
+        "ini": 20.8,
+        "fin": 20.92
+       },
+       {
+        "t": "su",
+        "ini": 21.04,
+        "fin": 21.24
+       },
+       {
+        "t": "gato",
+        "ini": 21.3,
+        "fin": 21.78
+       },
+       {
+        "t": "sabía",
+        "ini": 22.02,
+        "fin": 22.62
+       },
+       {
+        "t": "cantar!",
+        "ini": 22.72,
+        "fin": 23.22
+       }
+      ],
+      "trad": "She said that he said that his cat could sing!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¡Pásalo, pásalo! La historia crece y crece,",
+      "ini": 23.22,
+      "fin": 26.96,
+      "palabras": [
+       {
+        "t": "¡Pásalo,",
+        "ini": 23.22,
+        "fin": 23.84
+       },
+       {
+        "t": "pásalo!",
+        "ini": 23.94,
+        "fin": 24.36
+       },
+       {
+        "t": "La",
+        "ini": 24.44,
+        "fin": 24.5
+       },
+       {
+        "t": "historia",
+        "ini": 24.54,
+        "fin": 25.12
+       },
+       {
+        "t": "crece",
+        "ini": 25.62,
+        "fin": 26.0
+       },
+       {
+        "t": "y",
+        "ini": 26.02,
+        "fin": 26.06
+       },
+       {
+        "t": "crece,",
+        "ini": 26.14,
+        "fin": 26.96
+       }
+      ],
+      "trad": "Pass it on, pass it on! The story grows and grows,"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "pero ¿qué dijo de verdad? ¡Nadie lo sabe!",
+      "ini": 27.36,
+      "fin": 30.48,
+      "palabras": [
+       {
+        "t": "pero",
+        "ini": 27.36,
+        "fin": 27.56
+       },
+       {
+        "t": "¿qué",
+        "ini": 27.58,
+        "fin": 27.78
+       },
+       {
+        "t": "dijo",
+        "ini": 27.82,
+        "fin": 28.04
+       },
+       {
+        "t": "de",
+        "ini": 28.1,
+        "fin": 28.18
+       },
+       {
+        "t": "verdad?",
+        "ini": 28.2,
+        "fin": 28.66
+       },
+       {
+        "t": "¡Nadie",
+        "ini": 29.22,
+        "fin": 29.72
+       },
+       {
+        "t": "lo",
+        "ini": 29.76,
+        "fin": 29.86
+       },
+       {
+        "t": "sabe!",
+        "ini": 30.0,
+        "fin": 30.48
+       }
+      ],
+      "trad": "but what did he really say? Nobody knows!"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "Max dijo que el gato bailaba, ¡y que también cantaba!",
+      "ini": 31.22,
+      "fin": 34.22,
+      "palabras": [
+       {
+        "t": "Max",
+        "ini": 31.22,
+        "fin": 31.42
+       },
+       {
+        "t": "dijo",
+        "ini": 31.46,
+        "fin": 31.74
+       },
+       {
+        "t": "que",
+        "ini": 31.8,
+        "fin": 31.86
+       },
+       {
+        "t": "el",
+        "ini": 31.88,
+        "fin": 31.92
+       },
+       {
+        "t": "gato",
+        "ini": 31.96,
+        "fin": 32.24
+       },
+       {
+        "t": "bailaba,",
+        "ini": 32.28,
+        "fin": 32.74
+       },
+       {
+        "t": "¡y",
+        "ini": 33.02,
+        "fin": 33.1
+       },
+       {
+        "t": "que",
+        "ini": 33.14,
+        "fin": 33.22
+       },
+       {
+        "t": "también",
+        "ini": 33.26,
+        "fin": 33.58
+       },
+       {
+        "t": "cantaba!",
+        "ini": 33.64,
+        "fin": 34.22
+       }
+      ],
+      "trad": "Max said that the cat danced, and that it also sang!"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "Ana dijo que era una estrella con una guitarra roja.",
+      "ini": 35.1,
+      "fin": 38.66,
+      "palabras": [
+       {
+        "t": "Ana",
+        "ini": 35.1,
+        "fin": 35.3
+       },
+       {
+        "t": "dijo",
+        "ini": 35.36,
+        "fin": 35.62
+       },
+       {
+        "t": "que",
+        "ini": 35.68,
+        "fin": 35.8
+       },
+       {
+        "t": "era",
+        "ini": 35.86,
+        "fin": 36.02
+       },
+       {
+        "t": "una",
+        "ini": 36.06,
+        "fin": 36.16
+       },
+       {
+        "t": "estrella",
+        "ini": 36.18,
+        "fin": 36.66
+       },
+       {
+        "t": "con",
+        "ini": 36.82,
+        "fin": 37.04
+       },
+       {
+        "t": "una",
+        "ini": 37.1,
+        "fin": 37.26
+       },
+       {
+        "t": "guitarra",
+        "ini": 37.48,
+        "fin": 38.1
+       },
+       {
+        "t": "roja.",
+        "ini": 38.24,
+        "fin": 38.66
+       }
+      ],
+      "trad": "Ana said that it was a star with a red guitar."
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "Omar dijo que era famoso, ¡y que salía en la tele!",
+      "ini": 39.0,
+      "fin": 41.98,
+      "palabras": [
+       {
+        "t": "Omar",
+        "ini": 39.0,
+        "fin": 39.18
+       },
+       {
+        "t": "dijo",
+        "ini": 39.24,
+        "fin": 39.48
+       },
+       {
+        "t": "que",
+        "ini": 39.56,
+        "fin": 39.66
+       },
+       {
+        "t": "era",
+        "ini": 39.74,
+        "fin": 39.92
+       },
+       {
+        "t": "famoso,",
+        "ini": 40.04,
+        "fin": 40.5
+       },
+       {
+        "t": "¡y",
+        "ini": 40.76,
+        "fin": 40.84
+       },
+       {
+        "t": "que",
+        "ini": 40.88,
+        "fin": 40.96
+       },
+       {
+        "t": "salía",
+        "ini": 41.02,
+        "fin": 41.28
+       },
+       {
+        "t": "en",
+        "ini": 41.3,
+        "fin": 41.38
+       },
+       {
+        "t": "la",
+        "ini": 41.42,
+        "fin": 41.5
+       },
+       {
+        "t": "tele!",
+        "ini": 41.62,
+        "fin": 41.98
+       }
+      ],
+      "trad": "Omar said that it was famous, and that it was on TV!"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "Y Sofía dijo que conducía un autobús… ¡con un dinosaurio!",
+      "ini": 42.84,
+      "fin": 45.96,
+      "palabras": [
+       {
+        "t": "Y",
+        "ini": 42.84,
+        "fin": 42.9
+       },
+       {
+        "t": "Sofía",
+        "ini": 42.94,
+        "fin": 43.28
+       },
+       {
+        "t": "dijo",
+        "ini": 43.3,
+        "fin": 43.5
+       },
+       {
+        "t": "que",
+        "ini": 43.56,
+        "fin": 43.68
+       },
+       {
+        "t": "conducía",
+        "ini": 43.78,
+        "fin": 44.2
+       },
+       {
+        "t": "un",
+        "ini": 44.22,
+        "fin": 44.28
+       },
+       {
+        "t": "autobús…",
+        "ini": 44.3,
+        "fin": 44.7
+       },
+       {
+        "t": "¡con",
+        "ini": 44.74,
+        "fin": 44.9
+       },
+       {
+        "t": "un",
+        "ini": 44.94,
+        "fin": 45.0
+       },
+       {
+        "t": "dinosaurio!",
+        "ini": 45.06,
+        "fin": 45.96
+       }
+      ],
+      "trad": "And Sofia said that it drove a bus… with a dinosaur!"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "Y la seño: «¡Sofía me dijo que el gato de Leo sabía conducir!»",
+      "ini": 46.7,
+      "fin": 50.08,
+      "palabras": [
+       {
+        "t": "Y",
+        "ini": 46.7,
+        "fin": 46.76
+       },
+       {
+        "t": "la",
+        "ini": 46.8,
+        "fin": 46.86
+       },
+       {
+        "t": "seño:",
+        "ini": 46.92,
+        "fin": 47.16
+       },
+       {
+        "t": "«¡Sofía",
+        "ini": 47.26,
+        "fin": 47.66
+       },
+       {
+        "t": "me",
+        "ini": 47.76,
+        "fin": 47.86
+       },
+       {
+        "t": "dijo",
+        "ini": 47.9,
+        "fin": 48.14
+       },
+       {
+        "t": "que",
+        "ini": 48.24,
+        "fin": 48.32
+       },
+       {
+        "t": "el",
+        "ini": 48.34,
+        "fin": 48.38
+       },
+       {
+        "t": "gato",
+        "ini": 48.42,
+        "fin": 48.72
+       },
+       {
+        "t": "de",
+        "ini": 48.76,
+        "fin": 48.84
+       },
+       {
+        "t": "Leo",
+        "ini": 48.88,
+        "fin": 49.14
+       },
+       {
+        "t": "sabía",
+        "ini": 49.24,
+        "fin": 49.54
+       },
+       {
+        "t": "conducir!»",
+        "ini": 49.6,
+        "fin": 50.08
+       }
+      ],
+      "trad": "And Ms. Rosa: «Sofía told me that Leo's cat could drive!»"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "Y Leo se rio y se rio: «¡No! ¡Solo dije que tenía un gato!»",
+      "ini": 50.62,
+      "fin": 54.12,
+      "palabras": [
+       {
+        "t": "Y",
+        "ini": 50.62,
+        "fin": 50.7
+       },
+       {
+        "t": "Leo",
+        "ini": 50.8,
+        "fin": 51.06
+       },
+       {
+        "t": "se",
+        "ini": 51.14,
+        "fin": 51.24
+       },
+       {
+        "t": "rio",
+        "ini": 51.3,
+        "fin": 51.44
+       },
+       {
+        "t": "y",
+        "ini": 51.52,
+        "fin": 51.54
+       },
+       {
+        "t": "se",
+        "ini": 51.64,
+        "fin": 51.74
+       },
+       {
+        "t": "rio:",
+        "ini": 51.78,
+        "fin": 52.06
+       },
+       {
+        "t": "«¡No!",
+        "ini": 52.22,
+        "fin": 52.38
+       },
+       {
+        "t": "¡Solo",
+        "ini": 52.46,
+        "fin": 52.7
+       },
+       {
+        "t": "dije",
+        "ini": 52.74,
+        "fin": 52.94
+       },
+       {
+        "t": "que",
+        "ini": 52.96,
+        "fin": 53.06
+       },
+       {
+        "t": "tenía",
+        "ini": 53.12,
+        "fin": 53.56
+       },
+       {
+        "t": "un",
+        "ini": 53.6,
+        "fin": 53.68
+       },
+       {
+        "t": "gato!»",
+        "ini": 53.74,
+        "fin": 54.12
+       }
+      ],
+      "trad": "And Leo laughed and laughed: \"No! I only said that I had a cat!\""
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "De pronto, «¡miau!» en la ventana… ¿adivinas quién es?",
+      "ini": 54.46,
+      "fin": 57.94,
+      "palabras": [
+       {
+        "t": "De",
+        "ini": 54.46,
+        "fin": 54.54
+       },
+       {
+        "t": "pronto,",
+        "ini": 54.66,
+        "fin": 55.0
+       },
+       {
+        "t": "«¡miau!»",
+        "ini": 55.1,
+        "fin": 55.42
+       },
+       {
+        "t": "en",
+        "ini": 55.5,
+        "fin": 55.58
+       },
+       {
+        "t": "la",
+        "ini": 55.66,
+        "fin": 55.74
+       },
+       {
+        "t": "ventana…",
+        "ini": 55.8,
+        "fin": 56.44
+       },
+       {
+        "t": "¿adivinas",
+        "ini": 56.44,
+        "fin": 57.4
+       },
+       {
+        "t": "quién",
+        "ini": 57.46,
+        "fin": 57.62
+       },
+       {
+        "t": "es?",
+        "ini": 57.7,
+        "fin": 57.94
+       }
+      ],
+      "trad": "Suddenly, «meow!» at the window… can you guess who it is?"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "¡El gato de Leo en la lluvia, cantando «miau» como una estrella!",
+      "ini": 58.0,
+      "fin": 61.88,
+      "palabras": [
+       {
+        "t": "¡El",
+        "ini": 58.0,
+        "fin": 58.54
+       },
+       {
+        "t": "gato",
+        "ini": 58.58,
+        "fin": 58.86
+       },
+       {
+        "t": "de",
+        "ini": 58.92,
+        "fin": 59.0
+       },
+       {
+        "t": "Leo",
+        "ini": 59.04,
+        "fin": 59.22
+       },
+       {
+        "t": "en",
+        "ini": 59.24,
+        "fin": 59.32
+       },
+       {
+        "t": "la",
+        "ini": 59.38,
+        "fin": 59.44
+       },
+       {
+        "t": "lluvia,",
+        "ini": 59.5,
+        "fin": 59.72
+       },
+       {
+        "t": "cantando",
+        "ini": 59.78,
+        "fin": 60.34
+       },
+       {
+        "t": "«miau»",
+        "ini": 60.42,
+        "fin": 60.64
+       },
+       {
+        "t": "como",
+        "ini": 60.74,
+        "fin": 61.08
+       },
+       {
+        "t": "una",
+        "ini": 61.14,
+        "fin": 61.26
+       },
+       {
+        "t": "estrella!",
+        "ini": 61.3,
+        "fin": 61.88
+       }
+      ],
+      "trad": "Leo's cat in the rain, singing \"meow\" like a star!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¡Pásalo, pásalo! ¿Qué dijo él? ¿Qué dijo ella?",
+      "ini": 62.16,
+      "fin": 65.54,
+      "palabras": [
+       {
+        "t": "¡Pásalo,",
+        "ini": 62.16,
+        "fin": 62.54
+       },
+       {
+        "t": "pásalo!",
+        "ini": 62.64,
+        "fin": 63.06
+       },
+       {
+        "t": "¿Qué",
+        "ini": 63.14,
+        "fin": 63.34
+       },
+       {
+        "t": "dijo",
+        "ini": 63.42,
+        "fin": 63.84
+       },
+       {
+        "t": "él?",
+        "ini": 63.92,
+        "fin": 64.02
+       },
+       {
+        "t": "¿Qué",
+        "ini": 64.1,
+        "fin": 64.34
+       },
+       {
+        "t": "dijo",
+        "ini": 64.38,
+        "fin": 64.84
+       },
+       {
+        "t": "ella?",
+        "ini": 64.9,
+        "fin": 65.54
+       }
+      ],
+      "trad": "Pass it on, pass it on! What did he say? What did she say?"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¡Ella dijo que él dijo que su gato sabía cantar!",
+      "ini": 66.06,
+      "fin": 69.68,
+      "palabras": [
+       {
+        "t": "¡Ella",
+        "ini": 66.06,
+        "fin": 66.26
+       },
+       {
+        "t": "dijo",
+        "ini": 66.3,
+        "fin": 66.48
+       },
+       {
+        "t": "que",
+        "ini": 66.54,
+        "fin": 66.6
+       },
+       {
+        "t": "él",
+        "ini": 66.64,
+        "fin": 66.74
+       },
+       {
+        "t": "dijo",
+        "ini": 66.78,
+        "fin": 67.12
+       },
+       {
+        "t": "que",
+        "ini": 67.26,
+        "fin": 67.38
+       },
+       {
+        "t": "su",
+        "ini": 67.48,
+        "fin": 67.68
+       },
+       {
+        "t": "gato",
+        "ini": 67.74,
+        "fin": 68.22
+       },
+       {
+        "t": "sabía",
+        "ini": 68.46,
+        "fin": 69.08
+       },
+       {
+        "t": "cantar!",
+        "ini": 69.18,
+        "fin": 69.68
+       }
+      ],
+      "trad": "She said that he said that his cat could sing!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¡Pásalo, pásalo! La historia crece y crece,",
+      "ini": 69.68,
+      "fin": 73.28,
+      "palabras": [
+       {
+        "t": "¡Pásalo,",
+        "ini": 69.68,
+        "fin": 70.28
+       },
+       {
+        "t": "pásalo!",
+        "ini": 70.4,
+        "fin": 70.78
+       },
+       {
+        "t": "La",
+        "ini": 70.88,
+        "fin": 70.96
+       },
+       {
+        "t": "historia",
+        "ini": 70.98,
+        "fin": 71.58
+       },
+       {
+        "t": "crece",
+        "ini": 72.06,
+        "fin": 72.44
+       },
+       {
+        "t": "y",
+        "ini": 72.48,
+        "fin": 72.52
+       },
+       {
+        "t": "crece,",
+        "ini": 72.58,
+        "fin": 73.28
+       }
+      ],
+      "trad": "Pass it on, pass it on! The story grows and grows,"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "pero ¿qué dijo de verdad? ¡Nadie lo sabe!",
+      "ini": 73.8,
+      "fin": 76.94,
+      "palabras": [
+       {
+        "t": "pero",
+        "ini": 73.8,
+        "fin": 74.0
+       },
+       {
+        "t": "¿qué",
+        "ini": 74.02,
+        "fin": 74.22
+       },
+       {
+        "t": "dijo",
+        "ini": 74.26,
+        "fin": 74.48
+       },
+       {
+        "t": "de",
+        "ini": 74.52,
+        "fin": 74.62
+       },
+       {
+        "t": "verdad?",
+        "ini": 74.66,
+        "fin": 75.12
+       },
+       {
+        "t": "¡Nadie",
+        "ini": 75.12,
+        "fin": 76.18
+       },
+       {
+        "t": "lo",
+        "ini": 76.22,
+        "fin": 76.3
+       },
+       {
+        "t": "sabe!",
+        "ini": 76.46,
+        "fin": 76.94
+       }
+      ],
+      "trad": "but what did he really say? Nobody knows!"
+     },
+     {
+      "seccion": "Bridge",
+      "texto": "«Tengo un gato»: dijo que tenía un gato. «Sabe bailar»: dijo que sabía.",
+      "ini": 77.16,
+      "fin": 85.04,
+      "palabras": [
+       {
+        "t": "«Tengo",
+        "ini": 77.16,
+        "fin": 78.2
+       },
+       {
+        "t": "un",
+        "ini": 78.24,
+        "fin": 78.32
+       },
+       {
+        "t": "gato»:",
+        "ini": 78.42,
+        "fin": 78.76
+       },
+       {
+        "t": "dijo",
+        "ini": 79.6,
+        "fin": 79.98
+       },
+       {
+        "t": "que",
+        "ini": 80.04,
+        "fin": 80.14
+       },
+       {
+        "t": "tenía",
+        "ini": 80.2,
+        "fin": 80.64
+       },
+       {
+        "t": "un",
+        "ini": 80.66,
+        "fin": 80.76
+       },
+       {
+        "t": "gato.",
+        "ini": 80.84,
+        "fin": 81.18
+       },
+       {
+        "t": "«Sabe",
+        "ini": 81.48,
+        "fin": 81.94
+       },
+       {
+        "t": "bailar»:",
+        "ini": 82.02,
+        "fin": 82.62
+       },
+       {
+        "t": "dijo",
+        "ini": 83.48,
+        "fin": 83.92
+       },
+       {
+        "t": "que",
+        "ini": 84.18,
+        "fin": 84.32
+       },
+       {
+        "t": "sabía.",
+        "ini": 84.44,
+        "fin": 85.04
+       }
+      ],
+      "trad": "«I have a cat»: he said he had a cat. «It can dance»: he said it could."
+     },
+     {
+      "seccion": "Bridge",
+      "texto": "«Es una estrella»: dijo que era una estrella. ¡Pásalo, como tiene que ser!",
+      "ini": 85.42,
+      "fin": 92.78,
+      "palabras": [
+       {
+        "t": "«Es",
+        "ini": 85.42,
+        "fin": 85.64
+       },
+       {
+        "t": "una",
+        "ini": 85.8,
+        "fin": 85.94
+       },
+       {
+        "t": "estrella»:",
+        "ini": 85.98,
+        "fin": 86.56
+       },
+       {
+        "t": "dijo",
+        "ini": 87.14,
+        "fin": 87.46
+       },
+       {
+        "t": "que",
+        "ini": 87.58,
+        "fin": 87.7
+       },
+       {
+        "t": "era",
+        "ini": 87.76,
+        "fin": 87.96
+       },
+       {
+        "t": "una",
+        "ini": 88.2,
+        "fin": 88.36
+       },
+       {
+        "t": "estrella.",
+        "ini": 88.4,
+        "fin": 89.0
+       },
+       {
+        "t": "¡Pásalo,",
+        "ini": 89.5,
+        "fin": 90.24
+       },
+       {
+        "t": "como",
+        "ini": 91.0,
+        "fin": 91.34
+       },
+       {
+        "t": "tiene",
+        "ini": 91.46,
+        "fin": 91.88
+       },
+       {
+        "t": "que",
+        "ini": 92.16,
+        "fin": 92.3
+       },
+       {
+        "t": "ser!",
+        "ini": 92.42,
+        "fin": 92.78
+       }
+      ],
+      "trad": "«It's a star»: she said it was a star. Pass it on, the way it should be!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "¡Pásalo, pásalo! ¿Qué dijo él? ¿Qué dijo ella?",
+      "ini": 92.78,
+      "fin": 96.5,
+      "palabras": [
+       {
+        "t": "¡Pásalo,",
+        "ini": 92.78,
+        "fin": 93.52
+       },
+       {
+        "t": "pásalo!",
+        "ini": 93.62,
+        "fin": 94.04
+       },
+       {
+        "t": "¿Qué",
+        "ini": 94.1,
+        "fin": 94.34
+       },
+       {
+        "t": "dijo",
+        "ini": 94.4,
+        "fin": 94.76
+       },
+       {
+        "t": "él?",
+        "ini": 94.84,
+        "fin": 95.0
+       },
+       {
+        "t": "¿Qué",
+        "ini": 95.08,
+        "fin": 95.28
+       },
+       {
+        "t": "dijo",
+        "ini": 95.36,
+        "fin": 95.78
+       },
+       {
+        "t": "ella?",
+        "ini": 95.92,
+        "fin": 96.5
+       }
+      ],
+      "trad": "Pass it on, pass it on! What did he say? What did she say?"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "¡Ella dijo que él dijo que su gato sabía cantar!",
+      "ini": 97.04,
+      "fin": 100.64,
+      "palabras": [
+       {
+        "t": "¡Ella",
+        "ini": 97.04,
+        "fin": 97.24
+       },
+       {
+        "t": "dijo",
+        "ini": 97.26,
+        "fin": 97.44
+       },
+       {
+        "t": "que",
+        "ini": 97.5,
+        "fin": 97.58
+       },
+       {
+        "t": "él",
+        "ini": 97.62,
+        "fin": 97.72
+       },
+       {
+        "t": "dijo",
+        "ini": 97.78,
+        "fin": 98.08
+       },
+       {
+        "t": "que",
+        "ini": 98.22,
+        "fin": 98.34
+       },
+       {
+        "t": "su",
+        "ini": 98.48,
+        "fin": 98.64
+       },
+       {
+        "t": "gato",
+        "ini": 98.76,
+        "fin": 99.28
+       },
+       {
+        "t": "sabía",
+        "ini": 99.48,
+        "fin": 100.04
+       },
+       {
+        "t": "cantar!",
+        "ini": 100.16,
+        "fin": 100.64
+       }
+      ],
+      "trad": "She said that he said that his cat could sing!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "¡Pásalo, pásalo! La historia crece y crece,",
+      "ini": 100.64,
+      "fin": 104.4,
+      "palabras": [
+       {
+        "t": "¡Pásalo,",
+        "ini": 100.64,
+        "fin": 101.26
+       },
+       {
+        "t": "pásalo!",
+        "ini": 101.36,
+        "fin": 101.78
+       },
+       {
+        "t": "La",
+        "ini": 101.86,
+        "fin": 101.92
+       },
+       {
+        "t": "historia",
+        "ini": 101.96,
+        "fin": 102.56
+       },
+       {
+        "t": "crece",
+        "ini": 103.06,
+        "fin": 103.4
+       },
+       {
+        "t": "y",
+        "ini": 103.42,
+        "fin": 103.48
+       },
+       {
+        "t": "crece,",
+        "ini": 103.58,
+        "fin": 104.4
+       }
+      ],
+      "trad": "Pass it on, pass it on! The story grows and grows,"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "pero ¿qué dijo de verdad? ¡Nadie lo sabe!",
+      "ini": 104.78,
+      "fin": 107.9,
+      "palabras": [
+       {
+        "t": "pero",
+        "ini": 104.78,
+        "fin": 104.96
+       },
+       {
+        "t": "¿qué",
+        "ini": 105.0,
+        "fin": 105.2
+       },
+       {
+        "t": "dijo",
+        "ini": 105.24,
+        "fin": 105.46
+       },
+       {
+        "t": "de",
+        "ini": 105.52,
+        "fin": 105.6
+       },
+       {
+        "t": "verdad?",
+        "ini": 105.64,
+        "fin": 106.06
+       },
+       {
+        "t": "¡Nadie",
+        "ini": 106.06,
+        "fin": 107.14
+       },
+       {
+        "t": "lo",
+        "ini": 107.18,
+        "fin": 107.28
+       },
+       {
+        "t": "sabe!",
+        "ini": 107.46,
+        "fin": 107.9
+       }
+      ],
+      "trad": "but what did he really say? Nobody knows!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "¡Pásalo, pásalo! ¿Qué dijo él? ¿Qué dijo ella?",
+      "ini": 108.62,
+      "fin": 111.96,
+      "palabras": [
+       {
+        "t": "¡Pásalo,",
+        "ini": 108.62,
+        "fin": 109.0
+       },
+       {
+        "t": "pásalo!",
+        "ini": 109.1,
+        "fin": 109.5
+       },
+       {
+        "t": "¿Qué",
+        "ini": 109.58,
+        "fin": 109.82
+       },
+       {
+        "t": "dijo",
+        "ini": 109.88,
+        "fin": 110.28
+       },
+       {
+        "t": "él?",
+        "ini": 110.38,
+        "fin": 110.48
+       },
+       {
+        "t": "¿Qué",
+        "ini": 110.56,
+        "fin": 110.76
+       },
+       {
+        "t": "dijo",
+        "ini": 110.84,
+        "fin": 111.28
+       },
+       {
+        "t": "ella?",
+        "ini": 111.4,
+        "fin": 111.96
+       }
+      ],
+      "trad": "Pass it on, pass it on! What did he say? What did she say?"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "¡Ella dijo que él dijo que su gato sabía cantar!",
+      "ini": 112.52,
+      "fin": 116.12,
+      "palabras": [
+       {
+        "t": "¡Ella",
+        "ini": 112.52,
+        "fin": 112.72
+       },
+       {
+        "t": "dijo",
+        "ini": 112.76,
+        "fin": 112.94
+       },
+       {
+        "t": "que",
+        "ini": 112.98,
+        "fin": 113.06
+       },
+       {
+        "t": "él",
+        "ini": 113.1,
+        "fin": 113.2
+       },
+       {
+        "t": "dijo",
+        "ini": 113.26,
+        "fin": 113.56
+       },
+       {
+        "t": "que",
+        "ini": 113.7,
+        "fin": 113.82
+       },
+       {
+        "t": "su",
+        "ini": 113.96,
+        "fin": 114.14
+       },
+       {
+        "t": "gato",
+        "ini": 114.22,
+        "fin": 114.68
+       },
+       {
+        "t": "sabía",
+        "ini": 114.94,
+        "fin": 115.52
+       },
+       {
+        "t": "cantar!",
+        "ini": 115.66,
+        "fin": 116.12
+       }
+      ],
+      "trad": "She said that he said that his cat could sing!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "¡Pásalo, pásalo! La historia crece y crece,",
+      "ini": 116.36,
+      "fin": 119.72,
+      "palabras": [
+       {
+        "t": "¡Pásalo,",
+        "ini": 116.36,
+        "fin": 116.74
+       },
+       {
+        "t": "pásalo!",
+        "ini": 116.86,
+        "fin": 117.26
+       },
+       {
+        "t": "La",
+        "ini": 117.34,
+        "fin": 117.4
+       },
+       {
+        "t": "historia",
+        "ini": 117.44,
+        "fin": 118.04
+       },
+       {
+        "t": "crece",
+        "ini": 118.54,
+        "fin": 118.88
+       },
+       {
+        "t": "y",
+        "ini": 118.9,
+        "fin": 119.0
+       },
+       {
+        "t": "crece,",
+        "ini": 119.04,
+        "fin": 119.72
+       }
+      ],
+      "trad": "Pass it on, pass it on! The story grows and grows,"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "pero ¿qué dijo de verdad? ¡Nadie lo sabe!",
+      "ini": 120.26,
+      "fin": 123.38,
+      "palabras": [
+       {
+        "t": "pero",
+        "ini": 120.26,
+        "fin": 120.44
+       },
+       {
+        "t": "¿qué",
+        "ini": 120.46,
+        "fin": 120.68
+       },
+       {
+        "t": "dijo",
+        "ini": 120.72,
+        "fin": 120.94
+       },
+       {
+        "t": "de",
+        "ini": 121.0,
+        "fin": 121.08
+       },
+       {
+        "t": "verdad?",
+        "ini": 121.14,
+        "fin": 121.56
+       },
+       {
+        "t": "¡Nadie",
+        "ini": 121.56,
+        "fin": 122.62
+       },
+       {
+        "t": "lo",
+        "ini": 122.68,
+        "fin": 122.78
+       },
+       {
+        "t": "sabe!",
+        "ini": 122.9,
+        "fin": 123.38
+       }
+      ],
+      "trad": "but what did he really say? Nobody knows!"
+     },
+     {
+      "seccion": "Outro",
+      "texto": "—Leo, ¿qué dijo tu gato? —¡Dijo que quería… un micrófono!",
+      "ini": 123.62,
+      "fin": 127.8,
+      "palabras": [
+       {
+        "t": "—Leo,",
+        "ini": 123.62,
+        "fin": 124.48
+       },
+       {
+        "t": "¿qué",
+        "ini": 124.7,
+        "fin": 124.82
+       },
+       {
+        "t": "dijo",
+        "ini": 124.88,
+        "fin": 125.14
+       },
+       {
+        "t": "tu",
+        "ini": 125.2,
+        "fin": 125.3
+       },
+       {
+        "t": "gato?",
+        "ini": 125.36,
+        "fin": 125.66
+       },
+       {
+        "t": "—¡Dijo",
+        "ini": 125.8,
+        "fin": 126.16
+       },
+       {
+        "t": "que",
+        "ini": 126.28,
+        "fin": 126.42
+       },
+       {
+        "t": "quería…",
+        "ini": 126.5,
+        "fin": 126.96
+       },
+       {
+        "t": "un",
+        "ini": 127.02,
+        "fin": 127.1
+       },
+       {
+        "t": "micrófono!",
+        "ini": 127.14,
+        "fin": 127.8
+       }
+      ],
+      "trad": "—Leo, what did your cat say? —He said he wanted… a microphone!"
+     }
+    ],
+    "duracion": 131.64
+   },
+   "preguntas": [
+    {
+     "en": "What did Leo really say?",
+     "en_op": [
+      "That he had a cat",
+      "That his cat could drive",
+      "That his cat was on TV"
+     ],
+     "es": "¿Qué dijo Leo de verdad?",
+     "es_op": [
+      "Que tenía un gato",
+      "Que su gato sabía conducir",
+      "Que su gato salía en la tele"
+     ]
+    },
+    {
+     "en": "Who came to the window?",
+     "en_op": [
+      "Leo's cat",
+      "A dinosaur",
+      "Ms. Rosa"
+     ],
+     "es": "¿Quién apareció en la ventana?",
+     "es_op": [
+      "El gato de Leo",
+      "Un dinosaurio",
+      "La seño Rosa"
+     ]
+    },
+    {
+     "en": "«I have a cat.» → He said that he ___ a cat.",
+     "en_op": [
+      "had",
+      "has",
+      "have"
+     ],
+     "es": "«Tengo un gato.» → Dijo que ___ un gato.",
+     "es_op": [
+      "tenía",
+      "tengo",
+      "tenemos"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "25-los-has-visto",
+   "titulo_en": "Have You Seen Them?",
+   "titulo_es": "¿Los has visto?",
+   "ensena_en": "object pronouns (it, them, her, him, me, you: Have you seen them? I saw them! I'll call you! He gives them to me) and «look for», inside a funny Monday morning when Dad can't find anything",
+   "ensena_es": "los pronombres de complemento (lo, la, los, las, me, te, os: ¿los has visto? ¡las vi! ¡te llamo! me las da) y «buscar», en una mañana de lunes de risa en la que papá no encuentra nada",
+   "en": {
+    "lineas": [
+     {
+      "seccion": "Verse 1",
+      "texto": "It's Monday, it's half past eight, and I'm running late again,",
+      "ini": 9.74,
+      "fin": 13.64,
+      "palabras": [
+       {
+        "t": "It's",
+        "ini": 9.74,
+        "fin": 9.94
+       },
+       {
+        "t": "Monday,",
+        "ini": 10.02,
+        "fin": 10.52
+       },
+       {
+        "t": "it's",
+        "ini": 10.9,
+        "fin": 11.04
+       },
+       {
+        "t": "half",
+        "ini": 11.08,
+        "fin": 11.28
+       },
+       {
+        "t": "past",
+        "ini": 11.36,
+        "fin": 11.66
+       },
+       {
+        "t": "eight,",
+        "ini": 11.7,
+        "fin": 11.88
+       },
+       {
+        "t": "and",
+        "ini": 11.98,
+        "fin": 12.08
+       },
+       {
+        "t": "I'm",
+        "ini": 12.16,
+        "fin": 12.32
+       },
+       {
+        "t": "running",
+        "ini": 12.4,
+        "fin": 12.78
+       },
+       {
+        "t": "late",
+        "ini": 12.96,
+        "fin": 13.26
+       },
+       {
+        "t": "again,",
+        "ini": 13.32,
+        "fin": 13.64
+       }
+      ],
+      "trad": "Es lunes, son las ocho y media, y llego tarde otra vez,"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "my keys, my glasses and my phone… they're gone! Where are they? Where?",
+      "ini": 13.72,
+      "fin": 18.4,
+      "palabras": [
+       {
+        "t": "my",
+        "ini": 13.72,
+        "fin": 13.88
+       },
+       {
+        "t": "keys,",
+        "ini": 13.98,
+        "fin": 14.36
+       },
+       {
+        "t": "my",
+        "ini": 14.46,
+        "fin": 14.62
+       },
+       {
+        "t": "glasses",
+        "ini": 14.7,
+        "fin": 15.18
+       },
+       {
+        "t": "and",
+        "ini": 15.22,
+        "fin": 15.42
+       },
+       {
+        "t": "my",
+        "ini": 15.48,
+        "fin": 15.66
+       },
+       {
+        "t": "phone…",
+        "ini": 15.74,
+        "fin": 16.02
+       },
+       {
+        "t": "they're",
+        "ini": 16.08,
+        "fin": 16.28
+       },
+       {
+        "t": "gone!",
+        "ini": 16.36,
+        "fin": 16.76
+       },
+       {
+        "t": "Where",
+        "ini": 17.52,
+        "fin": 17.66
+       },
+       {
+        "t": "are",
+        "ini": 17.74,
+        "fin": 17.9
+       },
+       {
+        "t": "they?",
+        "ini": 17.94,
+        "fin": 18.06
+       },
+       {
+        "t": "Where?",
+        "ini": 18.14,
+        "fin": 18.4
+       }
+      ],
+      "trad": "mis llaves, mis gafas y mi móvil… ¡han desaparecido! ¿Dónde están? ¿Dónde?"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "I asked my son: «Have you seen my keys?» He said: «Yes, I saw them!»",
+      "ini": 19.28,
+      "fin": 23.48,
+      "palabras": [
+       {
+        "t": "I",
+        "ini": 19.28,
+        "fin": 19.38
+       },
+       {
+        "t": "asked",
+        "ini": 19.46,
+        "fin": 19.7
+       },
+       {
+        "t": "my",
+        "ini": 19.76,
+        "fin": 19.92
+       },
+       {
+        "t": "son:",
+        "ini": 20.0,
+        "fin": 20.4
+       },
+       {
+        "t": "«Have",
+        "ini": 20.86,
+        "fin": 21.02
+       },
+       {
+        "t": "you",
+        "ini": 21.06,
+        "fin": 21.12
+       },
+       {
+        "t": "seen",
+        "ini": 21.18,
+        "fin": 21.42
+       },
+       {
+        "t": "my",
+        "ini": 21.48,
+        "fin": 21.6
+       },
+       {
+        "t": "keys?»",
+        "ini": 21.64,
+        "fin": 21.9
+       },
+       {
+        "t": "He",
+        "ini": 21.94,
+        "fin": 22.02
+       },
+       {
+        "t": "said:",
+        "ini": 22.06,
+        "fin": 22.26
+       },
+       {
+        "t": "«Yes,",
+        "ini": 22.34,
+        "fin": 22.62
+       },
+       {
+        "t": "I",
+        "ini": 22.74,
+        "fin": 22.8
+       },
+       {
+        "t": "saw",
+        "ini": 22.94,
+        "fin": 23.22
+       },
+       {
+        "t": "them!»",
+        "ini": 23.3,
+        "fin": 23.48
+       }
+      ],
+      "trad": "Le pregunté a mi hijo: «¿Has visto mis llaves?» Él dijo: «¡Sí, las vi!»"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "— Where did you see them? — On Saturday! — Wow… that's a big help, son!",
+      "ini": 23.48,
+      "fin": 28.22,
+      "palabras": [
+       {
+        "t": "—",
+        "ini": 23.48,
+        "fin": 23.48
+       },
+       {
+        "t": "Where",
+        "ini": 23.84,
+        "fin": 23.98
+       },
+       {
+        "t": "did",
+        "ini": 24.04,
+        "fin": 24.26
+       },
+       {
+        "t": "you",
+        "ini": 24.32,
+        "fin": 24.42
+       },
+       {
+        "t": "see",
+        "ini": 24.58,
+        "fin": 24.82
+       },
+       {
+        "t": "them?",
+        "ini": 24.88,
+        "fin": 24.96
+       },
+       {
+        "t": "—",
+        "ini": 25.02,
+        "fin": 25.02
+       },
+       {
+        "t": "On",
+        "ini": 25.06,
+        "fin": 25.16
+       },
+       {
+        "t": "Saturday!",
+        "ini": 25.28,
+        "fin": 25.78
+       },
+       {
+        "t": "—",
+        "ini": 25.88,
+        "fin": 25.88
+       },
+       {
+        "t": "Wow…",
+        "ini": 25.9,
+        "fin": 26.28
+       },
+       {
+        "t": "that's",
+        "ini": 27.08,
+        "fin": 27.24
+       },
+       {
+        "t": "a",
+        "ini": 27.28,
+        "fin": 27.34
+       },
+       {
+        "t": "big",
+        "ini": 27.38,
+        "fin": 27.6
+       },
+       {
+        "t": "help,",
+        "ini": 27.66,
+        "fin": 27.86
+       },
+       {
+        "t": "son!",
+        "ini": 27.98,
+        "fin": 28.22
+       }
+      ],
+      "trad": "—¿Dónde las viste? —¡El sábado! —Vaya… ¡qué gran ayuda, hijo!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "Have you seen them? Have you seen it? Tell me, where can they be?",
+      "ini": 28.3,
+      "fin": 32.04,
+      "palabras": [
+       {
+        "t": "Have",
+        "ini": 28.3,
+        "fin": 28.52
+       },
+       {
+        "t": "you",
+        "ini": 28.56,
+        "fin": 28.62
+       },
+       {
+        "t": "seen",
+        "ini": 28.7,
+        "fin": 28.96
+       },
+       {
+        "t": "them?",
+        "ini": 29.0,
+        "fin": 29.18
+       },
+       {
+        "t": "Have",
+        "ini": 29.46,
+        "fin": 29.68
+       },
+       {
+        "t": "you",
+        "ini": 29.72,
+        "fin": 29.8
+       },
+       {
+        "t": "seen",
+        "ini": 29.9,
+        "fin": 30.14
+       },
+       {
+        "t": "it?",
+        "ini": 30.18,
+        "fin": 30.26
+       },
+       {
+        "t": "Tell",
+        "ini": 30.3,
+        "fin": 30.44
+       },
+       {
+        "t": "me,",
+        "ini": 30.48,
+        "fin": 30.54
+       },
+       {
+        "t": "where",
+        "ini": 30.64,
+        "fin": 30.94
+       },
+       {
+        "t": "can",
+        "ini": 31.06,
+        "fin": 31.32
+       },
+       {
+        "t": "they",
+        "ini": 31.38,
+        "fin": 31.58
+       },
+       {
+        "t": "be?",
+        "ini": 31.68,
+        "fin": 32.04
+       }
+      ],
+      "trad": "¿Los has visto? ¿Lo has visto? Dime, ¿dónde estarán?"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "I look for it, I look for them, but they're hiding from me!",
+      "ini": 32.72,
+      "fin": 36.72,
+      "palabras": [
+       {
+        "t": "I",
+        "ini": 32.72,
+        "fin": 32.82
+       },
+       {
+        "t": "look",
+        "ini": 32.94,
+        "fin": 33.16
+       },
+       {
+        "t": "for",
+        "ini": 33.24,
+        "fin": 33.42
+       },
+       {
+        "t": "it,",
+        "ini": 33.52,
+        "fin": 33.82
+       },
+       {
+        "t": "I",
+        "ini": 33.96,
+        "fin": 34.02
+       },
+       {
+        "t": "look",
+        "ini": 34.14,
+        "fin": 34.34
+       },
+       {
+        "t": "for",
+        "ini": 34.4,
+        "fin": 34.52
+       },
+       {
+        "t": "them,",
+        "ini": 34.6,
+        "fin": 34.8
+       },
+       {
+        "t": "but",
+        "ini": 34.86,
+        "fin": 34.98
+       },
+       {
+        "t": "they're",
+        "ini": 35.02,
+        "fin": 35.26
+       },
+       {
+        "t": "hiding",
+        "ini": 35.3,
+        "fin": 35.98
+       },
+       {
+        "t": "from",
+        "ini": 36.06,
+        "fin": 36.28
+       },
+       {
+        "t": "me!",
+        "ini": 36.36,
+        "fin": 36.72
+       }
+      ],
+      "trad": "Lo busco, los busco, ¡pero se esconden de mí!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "Help me find them, please, please, please! I'm late, I'm late, oh no!",
+      "ini": 37.66,
+      "fin": 42.04,
+      "palabras": [
+       {
+        "t": "Help",
+        "ini": 37.66,
+        "fin": 37.88
+       },
+       {
+        "t": "me",
+        "ini": 37.92,
+        "fin": 38.04
+       },
+       {
+        "t": "find",
+        "ini": 38.14,
+        "fin": 38.5
+       },
+       {
+        "t": "them,",
+        "ini": 38.56,
+        "fin": 38.72
+       },
+       {
+        "t": "please,",
+        "ini": 38.82,
+        "fin": 39.18
+       },
+       {
+        "t": "please,",
+        "ini": 39.28,
+        "fin": 39.6
+       },
+       {
+        "t": "please!",
+        "ini": 39.72,
+        "fin": 40.28
+       },
+       {
+        "t": "I'm",
+        "ini": 40.4,
+        "fin": 40.56
+       },
+       {
+        "t": "late,",
+        "ini": 40.62,
+        "fin": 40.88
+       },
+       {
+        "t": "I'm",
+        "ini": 40.98,
+        "fin": 41.14
+       },
+       {
+        "t": "late,",
+        "ini": 41.2,
+        "fin": 41.46
+       },
+       {
+        "t": "oh",
+        "ini": 41.54,
+        "fin": 41.66
+       },
+       {
+        "t": "no!",
+        "ini": 41.78,
+        "fin": 42.04
+       }
+      ],
+      "trad": "¡Ayudadme a encontrarlos, por favor, por favor, por favor! ¡Llego tarde, llego tarde, oh, no!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "— We'll help you, Dad! We'll find them for you! Here we go!",
+      "ini": 42.06,
+      "fin": 46.76,
+      "palabras": [
+       {
+        "t": "—",
+        "ini": 42.06,
+        "fin": 42.06
+       },
+       {
+        "t": "We'll",
+        "ini": 42.68,
+        "fin": 42.88
+       },
+       {
+        "t": "help",
+        "ini": 42.96,
+        "fin": 43.24
+       },
+       {
+        "t": "you,",
+        "ini": 43.28,
+        "fin": 43.32
+       },
+       {
+        "t": "Dad!",
+        "ini": 43.42,
+        "fin": 43.74
+       },
+       {
+        "t": "We'll",
+        "ini": 43.84,
+        "fin": 44.02
+       },
+       {
+        "t": "find",
+        "ini": 44.12,
+        "fin": 44.28
+       },
+       {
+        "t": "them",
+        "ini": 44.3,
+        "fin": 44.38
+       },
+       {
+        "t": "for",
+        "ini": 44.42,
+        "fin": 44.54
+       },
+       {
+        "t": "you!",
+        "ini": 44.64,
+        "fin": 44.94
+       },
+       {
+        "t": "Here",
+        "ini": 46.18,
+        "fin": 46.3
+       },
+       {
+        "t": "we",
+        "ini": 46.34,
+        "fin": 46.44
+       },
+       {
+        "t": "go!",
+        "ini": 46.5,
+        "fin": 46.76
+       }
+      ],
+      "trad": "—¡Te ayudaremos, papá! ¡Te los encontraremos! ¡Allá vamos!"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "— Mom, have you seen my glasses? — Yes, I can see them right now, son!",
+      "ini": 46.78,
+      "fin": 51.86,
+      "palabras": [
+       {
+        "t": "—",
+        "ini": 46.78,
+        "fin": 46.78
+       },
+       {
+        "t": "Mom,",
+        "ini": 47.38,
+        "fin": 47.8
+       },
+       {
+        "t": "have",
+        "ini": 47.94,
+        "fin": 48.06
+       },
+       {
+        "t": "you",
+        "ini": 48.1,
+        "fin": 48.18
+       },
+       {
+        "t": "seen",
+        "ini": 48.24,
+        "fin": 48.5
+       },
+       {
+        "t": "my",
+        "ini": 48.54,
+        "fin": 48.66
+       },
+       {
+        "t": "glasses?",
+        "ini": 48.7,
+        "fin": 49.58
+       },
+       {
+        "t": "—",
+        "ini": 49.6,
+        "fin": 49.6
+       },
+       {
+        "t": "Yes,",
+        "ini": 49.74,
+        "fin": 49.94
+       },
+       {
+        "t": "I",
+        "ini": 50.08,
+        "fin": 50.12
+       },
+       {
+        "t": "can",
+        "ini": 50.16,
+        "fin": 50.26
+       },
+       {
+        "t": "see",
+        "ini": 50.32,
+        "fin": 50.44
+       },
+       {
+        "t": "them",
+        "ini": 50.48,
+        "fin": 50.7
+       },
+       {
+        "t": "right",
+        "ini": 50.78,
+        "fin": 51.0
+       },
+       {
+        "t": "now,",
+        "ini": 51.06,
+        "fin": 51.3
+       },
+       {
+        "t": "son!",
+        "ini": 51.46,
+        "fin": 51.86
+       }
+      ],
+      "trad": "—Mamá, ¿has visto mis gafas? —¡Sí, las veo ahora mismo, hijo!"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "— Where? — On your head! — On my head? Oh… I'm wearing them right here!",
+      "ini": 51.86,
+      "fin": 56.48,
+      "palabras": [
+       {
+        "t": "—",
+        "ini": 51.86,
+        "fin": 51.86
+       },
+       {
+        "t": "Where?",
+        "ini": 52.1,
+        "fin": 52.46
+       },
+       {
+        "t": "—",
+        "ini": 52.66,
+        "fin": 52.66
+       },
+       {
+        "t": "On",
+        "ini": 52.7,
+        "fin": 52.78
+       },
+       {
+        "t": "your",
+        "ini": 52.84,
+        "fin": 52.92
+       },
+       {
+        "t": "head!",
+        "ini": 53.0,
+        "fin": 53.24
+       },
+       {
+        "t": "—",
+        "ini": 53.68,
+        "fin": 53.68
+       },
+       {
+        "t": "On",
+        "ini": 53.7,
+        "fin": 53.8
+       },
+       {
+        "t": "my",
+        "ini": 53.86,
+        "fin": 54.04
+       },
+       {
+        "t": "head?",
+        "ini": 54.12,
+        "fin": 54.38
+       },
+       {
+        "t": "Oh…",
+        "ini": 54.54,
+        "fin": 54.94
+       },
+       {
+        "t": "I'm",
+        "ini": 55.18,
+        "fin": 55.28
+       },
+       {
+        "t": "wearing",
+        "ini": 55.34,
+        "fin": 55.58
+       },
+       {
+        "t": "them",
+        "ini": 55.62,
+        "fin": 55.82
+       },
+       {
+        "t": "right",
+        "ini": 55.92,
+        "fin": 56.16
+       },
+       {
+        "t": "here!",
+        "ini": 56.24,
+        "fin": 56.48
+       }
+      ],
+      "trad": "—¿Dónde? —¡En tu cabeza! —¿En mi cabeza? Ay… ¡las llevo puestas aquí!"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "— Lola, have you seen my phone? — No, but I'll call you, Dad!",
+      "ini": 56.48,
+      "fin": 61.02,
+      "palabras": [
+       {
+        "t": "—",
+        "ini": 56.48,
+        "fin": 56.48
+       },
+       {
+        "t": "Lola,",
+        "ini": 56.78,
+        "fin": 57.28
+       },
+       {
+        "t": "have",
+        "ini": 57.36,
+        "fin": 57.5
+       },
+       {
+        "t": "you",
+        "ini": 57.52,
+        "fin": 57.6
+       },
+       {
+        "t": "seen",
+        "ini": 57.66,
+        "fin": 57.9
+       },
+       {
+        "t": "my",
+        "ini": 57.96,
+        "fin": 58.14
+       },
+       {
+        "t": "phone?",
+        "ini": 58.24,
+        "fin": 58.82
+       },
+       {
+        "t": "—",
+        "ini": 58.82,
+        "fin": 58.82
+       },
+       {
+        "t": "No,",
+        "ini": 59.14,
+        "fin": 59.38
+       },
+       {
+        "t": "but",
+        "ini": 59.6,
+        "fin": 59.7
+       },
+       {
+        "t": "I'll",
+        "ini": 59.76,
+        "fin": 59.92
+       },
+       {
+        "t": "call",
+        "ini": 60.0,
+        "fin": 60.3
+       },
+       {
+        "t": "you,",
+        "ini": 60.36,
+        "fin": 60.46
+       },
+       {
+        "t": "Dad!",
+        "ini": 60.6,
+        "fin": 61.02
+       }
+      ],
+      "trad": "—Lola, ¿has visto mi móvil? —No, ¡pero te llamaré, papá!"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "Ring, ring, ring! We hear it… in the fridge! Who put it there? Not me!",
+      "ini": 61.5,
+      "fin": 65.66,
+      "palabras": [
+       {
+        "t": "Ring,",
+        "ini": 61.5,
+        "fin": 61.7
+       },
+       {
+        "t": "ring,",
+        "ini": 61.8,
+        "fin": 61.98
+       },
+       {
+        "t": "ring!",
+        "ini": 62.12,
+        "fin": 62.44
+       },
+       {
+        "t": "We",
+        "ini": 62.54,
+        "fin": 62.62
+       },
+       {
+        "t": "hear",
+        "ini": 62.68,
+        "fin": 62.84
+       },
+       {
+        "t": "it…",
+        "ini": 62.88,
+        "fin": 63.02
+       },
+       {
+        "t": "in",
+        "ini": 63.28,
+        "fin": 63.36
+       },
+       {
+        "t": "the",
+        "ini": 63.38,
+        "fin": 63.46
+       },
+       {
+        "t": "fridge!",
+        "ini": 63.52,
+        "fin": 63.96
+       },
+       {
+        "t": "Who",
+        "ini": 64.26,
+        "fin": 64.36
+       },
+       {
+        "t": "put",
+        "ini": 64.42,
+        "fin": 64.54
+       },
+       {
+        "t": "it",
+        "ini": 64.58,
+        "fin": 64.68
+       },
+       {
+        "t": "there?",
+        "ini": 64.74,
+        "fin": 64.92
+       },
+       {
+        "t": "Not",
+        "ini": 65.02,
+        "fin": 65.24
+       },
+       {
+        "t": "me!",
+        "ini": 65.32,
+        "fin": 65.66
+       }
+      ],
+      "trad": "¡Ring, ring, ring! Lo oímos… ¡en la nevera! ¿Quién lo puso ahí? ¡Yo no!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "Have you seen them? Have you seen it? Tell me, where can they be?",
+      "ini": 65.94,
+      "fin": 69.64,
+      "palabras": [
+       {
+        "t": "Have",
+        "ini": 65.94,
+        "fin": 66.16
+       },
+       {
+        "t": "you",
+        "ini": 66.2,
+        "fin": 66.26
+       },
+       {
+        "t": "seen",
+        "ini": 66.36,
+        "fin": 66.6
+       },
+       {
+        "t": "them?",
+        "ini": 66.66,
+        "fin": 66.84
+       },
+       {
+        "t": "Have",
+        "ini": 67.1,
+        "fin": 67.32
+       },
+       {
+        "t": "you",
+        "ini": 67.36,
+        "fin": 67.46
+       },
+       {
+        "t": "seen",
+        "ini": 67.54,
+        "fin": 67.78
+       },
+       {
+        "t": "it?",
+        "ini": 67.82,
+        "fin": 67.9
+       },
+       {
+        "t": "Tell",
+        "ini": 67.96,
+        "fin": 68.08
+       },
+       {
+        "t": "me,",
+        "ini": 68.12,
+        "fin": 68.2
+       },
+       {
+        "t": "where",
+        "ini": 68.28,
+        "fin": 68.56
+       },
+       {
+        "t": "can",
+        "ini": 68.7,
+        "fin": 68.96
+       },
+       {
+        "t": "they",
+        "ini": 69.02,
+        "fin": 69.22
+       },
+       {
+        "t": "be?",
+        "ini": 69.32,
+        "fin": 69.64
+       }
+      ],
+      "trad": "¿Los has visto? ¿Lo has visto? Dime, ¿dónde estarán?"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "I look for it, I look for them, but they're hiding from me!",
+      "ini": 70.38,
+      "fin": 74.34,
+      "palabras": [
+       {
+        "t": "I",
+        "ini": 70.38,
+        "fin": 70.48
+       },
+       {
+        "t": "look",
+        "ini": 70.6,
+        "fin": 70.8
+       },
+       {
+        "t": "for",
+        "ini": 70.9,
+        "fin": 71.08
+       },
+       {
+        "t": "it,",
+        "ini": 71.18,
+        "fin": 71.48
+       },
+       {
+        "t": "I",
+        "ini": 71.6,
+        "fin": 71.66
+       },
+       {
+        "t": "look",
+        "ini": 71.78,
+        "fin": 71.98
+       },
+       {
+        "t": "for",
+        "ini": 72.04,
+        "fin": 72.16
+       },
+       {
+        "t": "them,",
+        "ini": 72.24,
+        "fin": 72.44
+       },
+       {
+        "t": "but",
+        "ini": 72.5,
+        "fin": 72.64
+       },
+       {
+        "t": "they're",
+        "ini": 72.68,
+        "fin": 72.9
+       },
+       {
+        "t": "hiding",
+        "ini": 72.98,
+        "fin": 73.6
+       },
+       {
+        "t": "from",
+        "ini": 73.7,
+        "fin": 73.94
+       },
+       {
+        "t": "me!",
+        "ini": 74.02,
+        "fin": 74.34
+       }
+      ],
+      "trad": "Lo busco, los busco, ¡pero se esconden de mí!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "Help me find them, please, please, please! I'm late, I'm late, oh no!",
+      "ini": 75.32,
+      "fin": 79.7,
+      "palabras": [
+       {
+        "t": "Help",
+        "ini": 75.32,
+        "fin": 75.54
+       },
+       {
+        "t": "me",
+        "ini": 75.58,
+        "fin": 75.7
+       },
+       {
+        "t": "find",
+        "ini": 75.78,
+        "fin": 76.16
+       },
+       {
+        "t": "them,",
+        "ini": 76.2,
+        "fin": 76.38
+       },
+       {
+        "t": "please,",
+        "ini": 76.48,
+        "fin": 76.84
+       },
+       {
+        "t": "please,",
+        "ini": 76.94,
+        "fin": 77.26
+       },
+       {
+        "t": "please!",
+        "ini": 77.36,
+        "fin": 77.94
+       },
+       {
+        "t": "I'm",
+        "ini": 78.04,
+        "fin": 78.2
+       },
+       {
+        "t": "late,",
+        "ini": 78.26,
+        "fin": 78.52
+       },
+       {
+        "t": "I'm",
+        "ini": 78.64,
+        "fin": 78.74
+       },
+       {
+        "t": "late,",
+        "ini": 78.84,
+        "fin": 79.1
+       },
+       {
+        "t": "oh",
+        "ini": 79.18,
+        "fin": 79.3
+       },
+       {
+        "t": "no!",
+        "ini": 79.42,
+        "fin": 79.7
+       }
+      ],
+      "trad": "¡Ayudadme a encontrarlos, por favor, por favor, por favor! ¡Llego tarde, llego tarde, oh, no!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "— We'll help you, Dad! We'll find them for you! Here we go!",
+      "ini": 79.7,
+      "fin": 84.4,
+      "palabras": [
+       {
+        "t": "—",
+        "ini": 79.7,
+        "fin": 79.7
+       },
+       {
+        "t": "We'll",
+        "ini": 80.32,
+        "fin": 80.54
+       },
+       {
+        "t": "help",
+        "ini": 80.6,
+        "fin": 80.86
+       },
+       {
+        "t": "you,",
+        "ini": 80.9,
+        "fin": 80.96
+       },
+       {
+        "t": "Dad!",
+        "ini": 81.06,
+        "fin": 81.38
+       },
+       {
+        "t": "We'll",
+        "ini": 81.48,
+        "fin": 81.66
+       },
+       {
+        "t": "find",
+        "ini": 81.78,
+        "fin": 81.92
+       },
+       {
+        "t": "them",
+        "ini": 81.94,
+        "fin": 82.02
+       },
+       {
+        "t": "for",
+        "ini": 82.08,
+        "fin": 82.18
+       },
+       {
+        "t": "you!",
+        "ini": 82.3,
+        "fin": 82.6
+       },
+       {
+        "t": "Here",
+        "ini": 83.82,
+        "fin": 83.96
+       },
+       {
+        "t": "we",
+        "ini": 84.0,
+        "fin": 84.08
+       },
+       {
+        "t": "go!",
+        "ini": 84.14,
+        "fin": 84.4
+       }
+      ],
+      "trad": "—¡Te ayudaremos, papá! ¡Te los encontraremos! ¡Allá vamos!"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "But my keys, my keys… nobody's seen them, and it's nine o'clock!",
+      "ini": 84.86,
+      "fin": 89.08,
+      "palabras": [
+       {
+        "t": "But",
+        "ini": 84.86,
+        "fin": 84.98
+       },
+       {
+        "t": "my",
+        "ini": 85.04,
+        "fin": 85.2
+       },
+       {
+        "t": "keys,",
+        "ini": 85.3,
+        "fin": 85.56
+       },
+       {
+        "t": "my",
+        "ini": 85.64,
+        "fin": 85.84
+       },
+       {
+        "t": "keys…",
+        "ini": 85.9,
+        "fin": 86.4
+       },
+       {
+        "t": "nobody's",
+        "ini": 86.64,
+        "fin": 87.04
+       },
+       {
+        "t": "seen",
+        "ini": 87.08,
+        "fin": 87.32
+       },
+       {
+        "t": "them,",
+        "ini": 87.4,
+        "fin": 87.64
+       },
+       {
+        "t": "and",
+        "ini": 87.88,
+        "fin": 87.96
+       },
+       {
+        "t": "it's",
+        "ini": 88.0,
+        "fin": 88.2
+       },
+       {
+        "t": "nine",
+        "ini": 88.26,
+        "fin": 88.52
+       },
+       {
+        "t": "o'clock!",
+        "ini": 88.56,
+        "fin": 89.08
+       }
+      ],
+      "trad": "Pero mis llaves, mis llaves… nadie las ha visto, ¡y son las nueve!"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "Then our dog Toby walks right in… and he's got them in his mouth!",
+      "ini": 89.72,
+      "fin": 93.24,
+      "palabras": [
+       {
+        "t": "Then",
+        "ini": 89.72,
+        "fin": 89.86
+       },
+       {
+        "t": "our",
+        "ini": 89.88,
+        "fin": 89.98
+       },
+       {
+        "t": "dog",
+        "ini": 90.02,
+        "fin": 90.24
+       },
+       {
+        "t": "Toby",
+        "ini": 90.3,
+        "fin": 90.56
+       },
+       {
+        "t": "walks",
+        "ini": 90.62,
+        "fin": 90.86
+       },
+       {
+        "t": "right",
+        "ini": 90.94,
+        "fin": 91.22
+       },
+       {
+        "t": "in…",
+        "ini": 91.3,
+        "fin": 91.48
+       },
+       {
+        "t": "and",
+        "ini": 91.52,
+        "fin": 91.6
+       },
+       {
+        "t": "he's",
+        "ini": 91.62,
+        "fin": 91.74
+       },
+       {
+        "t": "got",
+        "ini": 91.8,
+        "fin": 92.04
+       },
+       {
+        "t": "them",
+        "ini": 92.1,
+        "fin": 92.36
+       },
+       {
+        "t": "in",
+        "ini": 92.44,
+        "fin": 92.52
+       },
+       {
+        "t": "his",
+        "ini": 92.56,
+        "fin": 92.76
+       },
+       {
+        "t": "mouth!",
+        "ini": 92.82,
+        "fin": 93.24
+       }
+      ],
+      "trad": "Entonces nuestro perro Toby entra… ¡y las tiene en la boca!"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "He gives them to me, he looks at me, and then he looks at the door…",
+      "ini": 94.3,
+      "fin": 97.94,
+      "palabras": [
+       {
+        "t": "He",
+        "ini": 94.3,
+        "fin": 94.38
+       },
+       {
+        "t": "gives",
+        "ini": 94.46,
+        "fin": 94.7
+       },
+       {
+        "t": "them",
+        "ini": 94.76,
+        "fin": 94.96
+       },
+       {
+        "t": "to",
+        "ini": 95.02,
+        "fin": 95.12
+       },
+       {
+        "t": "me,",
+        "ini": 95.18,
+        "fin": 95.34
+       },
+       {
+        "t": "he",
+        "ini": 95.46,
+        "fin": 95.56
+       },
+       {
+        "t": "looks",
+        "ini": 95.62,
+        "fin": 95.86
+       },
+       {
+        "t": "at",
+        "ini": 95.94,
+        "fin": 96.14
+       },
+       {
+        "t": "me,",
+        "ini": 96.22,
+        "fin": 96.48
+       },
+       {
+        "t": "and",
+        "ini": 96.66,
+        "fin": 96.76
+       },
+       {
+        "t": "then",
+        "ini": 96.8,
+        "fin": 96.92
+       },
+       {
+        "t": "he",
+        "ini": 96.96,
+        "fin": 97.04
+       },
+       {
+        "t": "looks",
+        "ini": 97.08,
+        "fin": 97.22
+       },
+       {
+        "t": "at",
+        "ini": 97.26,
+        "fin": 97.34
+       },
+       {
+        "t": "the",
+        "ini": 97.38,
+        "fin": 97.44
+       },
+       {
+        "t": "door…",
+        "ini": 97.52,
+        "fin": 97.94
+       }
+      ],
+      "trad": "Me las da, me mira, y luego mira a la puerta…"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "— Okay, Toby, I get it… I'll take you for a walk first!",
+      "ini": 97.94,
+      "fin": 101.88,
+      "palabras": [
+       {
+        "t": "—",
+        "ini": 97.94,
+        "fin": 97.94
+       },
+       {
+        "t": "Okay,",
+        "ini": 98.72,
+        "fin": 98.9
+       },
+       {
+        "t": "Toby,",
+        "ini": 98.98,
+        "fin": 99.24
+       },
+       {
+        "t": "I",
+        "ini": 99.5,
+        "fin": 99.56
+       },
+       {
+        "t": "get",
+        "ini": 99.6,
+        "fin": 99.72
+       },
+       {
+        "t": "it…",
+        "ini": 99.76,
+        "fin": 99.86
+       },
+       {
+        "t": "I'll",
+        "ini": 100.46,
+        "fin": 100.54
+       },
+       {
+        "t": "take",
+        "ini": 100.6,
+        "fin": 100.74
+       },
+       {
+        "t": "you",
+        "ini": 100.76,
+        "fin": 100.84
+       },
+       {
+        "t": "for",
+        "ini": 100.9,
+        "fin": 101.02
+       },
+       {
+        "t": "a",
+        "ini": 101.08,
+        "fin": 101.12
+       },
+       {
+        "t": "walk",
+        "ini": 101.18,
+        "fin": 101.42
+       },
+       {
+        "t": "first!",
+        "ini": 101.48,
+        "fin": 101.88
+       }
+      ],
+      "trad": "—Vale, Toby, lo entiendo… ¡primero te sacaré a pasear!"
+     },
+     {
+      "seccion": "Bridge",
+      "texto": "My keys? I found them. My phone? I found it. My glasses? I'm wearing them!",
+      "ini": 105.62,
+      "fin": 112.5,
+      "palabras": [
+       {
+        "t": "My",
+        "ini": 105.62,
+        "fin": 105.74
+       },
+       {
+        "t": "keys?",
+        "ini": 105.86,
+        "fin": 106.4
+       },
+       {
+        "t": "I",
+        "ini": 106.8,
+        "fin": 106.84
+       },
+       {
+        "t": "found",
+        "ini": 106.94,
+        "fin": 107.22
+       },
+       {
+        "t": "them.",
+        "ini": 107.24,
+        "fin": 107.48
+       },
+       {
+        "t": "My",
+        "ini": 107.96,
+        "fin": 108.1
+       },
+       {
+        "t": "phone?",
+        "ini": 108.22,
+        "fin": 108.64
+       },
+       {
+        "t": "I",
+        "ini": 109.16,
+        "fin": 109.22
+       },
+       {
+        "t": "found",
+        "ini": 109.3,
+        "fin": 109.56
+       },
+       {
+        "t": "it.",
+        "ini": 109.62,
+        "fin": 109.82
+       },
+       {
+        "t": "My",
+        "ini": 110.32,
+        "fin": 110.44
+       },
+       {
+        "t": "glasses?",
+        "ini": 110.54,
+        "fin": 111.18
+       },
+       {
+        "t": "I'm",
+        "ini": 111.54,
+        "fin": 111.72
+       },
+       {
+        "t": "wearing",
+        "ini": 111.8,
+        "fin": 112.2
+       },
+       {
+        "t": "them!",
+        "ini": 112.26,
+        "fin": 112.5
+       }
+      ],
+      "trad": "¿Mis llaves? Las encontré. ¿Mi móvil? Lo encontré. ¿Mis gafas? ¡Las llevo puestas!"
+     },
+     {
+      "seccion": "Bridge",
+      "texto": "And Mom? I'll call her. And Toby? I'll walk him. And you? I love you!",
+      "ini": 115.04,
+      "fin": 121.74,
+      "palabras": [
+       {
+        "t": "And",
+        "ini": 115.04,
+        "fin": 115.2
+       },
+       {
+        "t": "Mom?",
+        "ini": 115.3,
+        "fin": 115.72
+       },
+       {
+        "t": "I'll",
+        "ini": 116.22,
+        "fin": 116.38
+       },
+       {
+        "t": "call",
+        "ini": 116.46,
+        "fin": 116.72
+       },
+       {
+        "t": "her.",
+        "ini": 116.78,
+        "fin": 116.98
+       },
+       {
+        "t": "And",
+        "ini": 117.38,
+        "fin": 117.54
+       },
+       {
+        "t": "Toby?",
+        "ini": 117.64,
+        "fin": 118.1
+       },
+       {
+        "t": "I'll",
+        "ini": 118.6,
+        "fin": 118.78
+       },
+       {
+        "t": "walk",
+        "ini": 118.84,
+        "fin": 119.1
+       },
+       {
+        "t": "him.",
+        "ini": 119.14,
+        "fin": 119.36
+       },
+       {
+        "t": "And",
+        "ini": 119.76,
+        "fin": 119.94
+       },
+       {
+        "t": "you?",
+        "ini": 120.08,
+        "fin": 120.3
+       },
+       {
+        "t": "I",
+        "ini": 121.02,
+        "fin": 121.06
+       },
+       {
+        "t": "love",
+        "ini": 121.18,
+        "fin": 121.46
+       },
+       {
+        "t": "you!",
+        "ini": 121.54,
+        "fin": 121.74
+       }
+      ],
+      "trad": "¿Y mamá? La llamaré. ¿Y Toby? Lo sacaré a pasear. ¿Y vosotros? ¡Os quiero!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "Have you seen them? Have you seen it? Tell me, where can they be?",
+      "ini": 123.58,
+      "fin": 126.14,
+      "palabras": [
+       {
+        "t": "Have",
+        "ini": 123.58,
+        "fin": 123.8
+       },
+       {
+        "t": "you",
+        "ini": 123.84,
+        "fin": 123.9
+       },
+       {
+        "t": "seen",
+        "ini": 124.0,
+        "fin": 124.0
+       },
+       {
+        "t": "them?",
+        "ini": 124.0,
+        "fin": 124.0
+       },
+       {
+        "t": "Have",
+        "ini": 124.0,
+        "fin": 124.0
+       },
+       {
+        "t": "you",
+        "ini": 124.0,
+        "fin": 124.0
+       },
+       {
+        "t": "seen",
+        "ini": 124.02,
+        "fin": 124.26
+       },
+       {
+        "t": "it?",
+        "ini": 124.3,
+        "fin": 124.36
+       },
+       {
+        "t": "Tell",
+        "ini": 124.44,
+        "fin": 124.56
+       },
+       {
+        "t": "me,",
+        "ini": 124.6,
+        "fin": 124.66
+       },
+       {
+        "t": "where",
+        "ini": 124.76,
+        "fin": 125.1
+       },
+       {
+        "t": "can",
+        "ini": 125.2,
+        "fin": 125.44
+       },
+       {
+        "t": "they",
+        "ini": 125.5,
+        "fin": 125.7
+       },
+       {
+        "t": "be?",
+        "ini": 125.78,
+        "fin": 126.14
+       }
+      ],
+      "trad": "¿Los has visto? ¿Lo has visto? Dime, ¿dónde estarán?"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "I look for it, I look for them, but they're hiding from me!",
+      "ini": 126.9,
+      "fin": 130.88,
+      "palabras": [
+       {
+        "t": "I",
+        "ini": 126.9,
+        "fin": 126.98
+       },
+       {
+        "t": "look",
+        "ini": 127.08,
+        "fin": 127.28
+       },
+       {
+        "t": "for",
+        "ini": 127.38,
+        "fin": 127.54
+       },
+       {
+        "t": "it,",
+        "ini": 127.64,
+        "fin": 127.94
+       },
+       {
+        "t": "I",
+        "ini": 128.08,
+        "fin": 128.18
+       },
+       {
+        "t": "look",
+        "ini": 128.26,
+        "fin": 128.46
+       },
+       {
+        "t": "for",
+        "ini": 128.54,
+        "fin": 128.66
+       },
+       {
+        "t": "them,",
+        "ini": 128.74,
+        "fin": 128.92
+       },
+       {
+        "t": "but",
+        "ini": 128.98,
+        "fin": 129.1
+       },
+       {
+        "t": "they're",
+        "ini": 129.14,
+        "fin": 129.36
+       },
+       {
+        "t": "hiding",
+        "ini": 129.46,
+        "fin": 130.1
+       },
+       {
+        "t": "from",
+        "ini": 130.18,
+        "fin": 130.4
+       },
+       {
+        "t": "me!",
+        "ini": 130.5,
+        "fin": 130.88
+       }
+      ],
+      "trad": "Lo busco, los busco, ¡pero se esconden de mí!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "Help me find them, please, please, please! I'm late, I'm late, oh no!",
+      "ini": 131.8,
+      "fin": 136.18,
+      "palabras": [
+       {
+        "t": "Help",
+        "ini": 131.8,
+        "fin": 132.02
+       },
+       {
+        "t": "me",
+        "ini": 132.06,
+        "fin": 132.16
+       },
+       {
+        "t": "find",
+        "ini": 132.26,
+        "fin": 132.64
+       },
+       {
+        "t": "them,",
+        "ini": 132.68,
+        "fin": 132.84
+       },
+       {
+        "t": "please,",
+        "ini": 132.94,
+        "fin": 133.3
+       },
+       {
+        "t": "please,",
+        "ini": 133.4,
+        "fin": 133.74
+       },
+       {
+        "t": "please!",
+        "ini": 133.84,
+        "fin": 134.4
+       },
+       {
+        "t": "I'm",
+        "ini": 134.52,
+        "fin": 134.68
+       },
+       {
+        "t": "late,",
+        "ini": 134.74,
+        "fin": 135.0
+       },
+       {
+        "t": "I'm",
+        "ini": 135.12,
+        "fin": 135.26
+       },
+       {
+        "t": "late,",
+        "ini": 135.32,
+        "fin": 135.56
+       },
+       {
+        "t": "oh",
+        "ini": 135.66,
+        "fin": 135.8
+       },
+       {
+        "t": "no!",
+        "ini": 135.92,
+        "fin": 136.18
+       }
+      ],
+      "trad": "¡Ayudadme a encontrarlos, por favor, por favor, por favor! ¡Llego tarde, llego tarde, oh, no!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "— We'll help you, Dad! We'll find them for you! Here we go!",
+      "ini": 136.18,
+      "fin": 140.88,
+      "palabras": [
+       {
+        "t": "—",
+        "ini": 136.18,
+        "fin": 136.18
+       },
+       {
+        "t": "We'll",
+        "ini": 136.8,
+        "fin": 136.98
+       },
+       {
+        "t": "help",
+        "ini": 137.06,
+        "fin": 137.3
+       },
+       {
+        "t": "you,",
+        "ini": 137.36,
+        "fin": 137.42
+       },
+       {
+        "t": "Dad!",
+        "ini": 137.52,
+        "fin": 137.84
+       },
+       {
+        "t": "We'll",
+        "ini": 137.96,
+        "fin": 138.12
+       },
+       {
+        "t": "find",
+        "ini": 138.24,
+        "fin": 138.4
+       },
+       {
+        "t": "them",
+        "ini": 138.42,
+        "fin": 138.5
+       },
+       {
+        "t": "for",
+        "ini": 138.54,
+        "fin": 138.66
+       },
+       {
+        "t": "you!",
+        "ini": 138.76,
+        "fin": 139.08
+       },
+       {
+        "t": "Here",
+        "ini": 140.3,
+        "fin": 140.42
+       },
+       {
+        "t": "we",
+        "ini": 140.46,
+        "fin": 140.56
+       },
+       {
+        "t": "go!",
+        "ini": 140.62,
+        "fin": 140.88
+       }
+      ],
+      "trad": "—¡Te ayudaremos, papá! ¡Te los encontraremos! ¡Allá vamos!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "Have you seen them? Have you seen it? Tell me, where can they be?",
+      "ini": 141.22,
+      "fin": 144.94,
+      "palabras": [
+       {
+        "t": "Have",
+        "ini": 141.22,
+        "fin": 141.46
+       },
+       {
+        "t": "you",
+        "ini": 141.5,
+        "fin": 141.56
+       },
+       {
+        "t": "seen",
+        "ini": 141.66,
+        "fin": 141.94
+       },
+       {
+        "t": "them?",
+        "ini": 141.98,
+        "fin": 142.14
+       },
+       {
+        "t": "Have",
+        "ini": 142.42,
+        "fin": 142.64
+       },
+       {
+        "t": "you",
+        "ini": 142.66,
+        "fin": 142.74
+       },
+       {
+        "t": "seen",
+        "ini": 142.84,
+        "fin": 143.08
+       },
+       {
+        "t": "it?",
+        "ini": 143.12,
+        "fin": 143.2
+       },
+       {
+        "t": "Tell",
+        "ini": 143.26,
+        "fin": 143.38
+       },
+       {
+        "t": "me,",
+        "ini": 143.44,
+        "fin": 143.5
+       },
+       {
+        "t": "where",
+        "ini": 143.58,
+        "fin": 143.84
+       },
+       {
+        "t": "can",
+        "ini": 144.02,
+        "fin": 144.26
+       },
+       {
+        "t": "they",
+        "ini": 144.32,
+        "fin": 144.54
+       },
+       {
+        "t": "be?",
+        "ini": 144.62,
+        "fin": 144.94
+       }
+      ],
+      "trad": "¿Los has visto? ¿Lo has visto? Dime, ¿dónde estarán?"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "I look for it, I look for them, but they're hiding from me!",
+      "ini": 145.7,
+      "fin": 149.66,
+      "palabras": [
+       {
+        "t": "I",
+        "ini": 145.7,
+        "fin": 145.78
+       },
+       {
+        "t": "look",
+        "ini": 145.88,
+        "fin": 146.1
+       },
+       {
+        "t": "for",
+        "ini": 146.18,
+        "fin": 146.36
+       },
+       {
+        "t": "it,",
+        "ini": 146.46,
+        "fin": 146.76
+       },
+       {
+        "t": "I",
+        "ini": 146.92,
+        "fin": 146.98
+       },
+       {
+        "t": "look",
+        "ini": 147.08,
+        "fin": 147.28
+       },
+       {
+        "t": "for",
+        "ini": 147.34,
+        "fin": 147.48
+       },
+       {
+        "t": "them,",
+        "ini": 147.54,
+        "fin": 147.76
+       },
+       {
+        "t": "but",
+        "ini": 147.82,
+        "fin": 147.94
+       },
+       {
+        "t": "they're",
+        "ini": 147.98,
+        "fin": 148.18
+       },
+       {
+        "t": "hiding",
+        "ini": 148.28,
+        "fin": 148.92
+       },
+       {
+        "t": "from",
+        "ini": 149.0,
+        "fin": 149.24
+       },
+       {
+        "t": "me!",
+        "ini": 149.32,
+        "fin": 149.66
+       }
+      ],
+      "trad": "Lo busco, los busco, ¡pero se esconden de mí!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "Help me find them, please, please, please! I'm late, I'm late, oh no!",
+      "ini": 150.62,
+      "fin": 155.0,
+      "palabras": [
+       {
+        "t": "Help",
+        "ini": 150.62,
+        "fin": 150.84
+       },
+       {
+        "t": "me",
+        "ini": 150.88,
+        "fin": 150.98
+       },
+       {
+        "t": "find",
+        "ini": 151.08,
+        "fin": 151.46
+       },
+       {
+        "t": "them,",
+        "ini": 151.5,
+        "fin": 151.66
+       },
+       {
+        "t": "please,",
+        "ini": 151.76,
+        "fin": 152.12
+       },
+       {
+        "t": "please,",
+        "ini": 152.24,
+        "fin": 152.56
+       },
+       {
+        "t": "please!",
+        "ini": 152.64,
+        "fin": 153.24
+       },
+       {
+        "t": "I'm",
+        "ini": 153.34,
+        "fin": 153.5
+       },
+       {
+        "t": "late,",
+        "ini": 153.58,
+        "fin": 153.82
+       },
+       {
+        "t": "I'm",
+        "ini": 153.94,
+        "fin": 154.08
+       },
+       {
+        "t": "late,",
+        "ini": 154.14,
+        "fin": 154.4
+       },
+       {
+        "t": "oh",
+        "ini": 154.48,
+        "fin": 154.58
+       },
+       {
+        "t": "no!",
+        "ini": 154.72,
+        "fin": 155.0
+       }
+      ],
+      "trad": "¡Ayudadme a encontrarlos, por favor, por favor, por favor! ¡Llego tarde, llego tarde, oh, no!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "— We'll help you, Dad! We'll find them for you! Here we go!",
+      "ini": 155.0,
+      "fin": 159.7,
+      "palabras": [
+       {
+        "t": "—",
+        "ini": 155.0,
+        "fin": 155.0
+       },
+       {
+        "t": "We'll",
+        "ini": 155.62,
+        "fin": 155.84
+       },
+       {
+        "t": "help",
+        "ini": 155.9,
+        "fin": 156.12
+       },
+       {
+        "t": "you,",
+        "ini": 156.16,
+        "fin": 156.24
+       },
+       {
+        "t": "Dad!",
+        "ini": 156.34,
+        "fin": 156.68
+       },
+       {
+        "t": "We'll",
+        "ini": 156.76,
+        "fin": 156.94
+       },
+       {
+        "t": "find",
+        "ini": 157.06,
+        "fin": 157.2
+       },
+       {
+        "t": "them",
+        "ini": 157.22,
+        "fin": 157.3
+       },
+       {
+        "t": "for",
+        "ini": 157.34,
+        "fin": 157.46
+       },
+       {
+        "t": "you!",
+        "ini": 157.58,
+        "fin": 157.9
+       },
+       {
+        "t": "Here",
+        "ini": 159.12,
+        "fin": 159.24
+       },
+       {
+        "t": "we",
+        "ini": 159.28,
+        "fin": 159.38
+       },
+       {
+        "t": "go!",
+        "ini": 159.44,
+        "fin": 159.7
+       }
+      ],
+      "trad": "—¡Te ayudaremos, papá! ¡Te los encontraremos! ¡Allá vamos!"
+     },
+     {
+      "seccion": "Outro",
+      "texto": "— Toby… have you seen my shoe? — Woof!",
+      "ini": 159.7,
+      "fin": 163.02,
+      "palabras": [
+       {
+        "t": "—",
+        "ini": 159.7,
+        "fin": 159.7
+       },
+       {
+        "t": "Toby…",
+        "ini": 160.6,
+        "fin": 160.92
+       },
+       {
+        "t": "have",
+        "ini": 161.62,
+        "fin": 161.7
+       },
+       {
+        "t": "you",
+        "ini": 161.74,
+        "fin": 161.8
+       },
+       {
+        "t": "seen",
+        "ini": 161.86,
+        "fin": 161.98
+       },
+       {
+        "t": "my",
+        "ini": 162.02,
+        "fin": 162.14
+       },
+       {
+        "t": "shoe?",
+        "ini": 162.2,
+        "fin": 162.42
+       },
+       {
+        "t": "—",
+        "ini": 162.42,
+        "fin": 162.42
+       },
+       {
+        "t": "Woof!",
+        "ini": 162.82,
+        "fin": 163.02
+       }
+      ],
+      "trad": "—Toby… ¿has visto mi zapato? —¡Guau!"
+     }
+    ],
+    "duracion": 164.83
+   },
+   "es": {
+    "lineas": [
+     {
+      "seccion": "Verse 1",
+      "texto": "Es lunes, son las ocho y media, y llego tarde otra vez,",
+      "ini": 9.58,
+      "fin": 13.8,
+      "palabras": [
+       {
+        "t": "Es",
+        "ini": 9.58,
+        "fin": 9.68
+       },
+       {
+        "t": "lunes,",
+        "ini": 9.72,
+        "fin": 9.96
+       },
+       {
+        "t": "son",
+        "ini": 10.02,
+        "fin": 10.22
+       },
+       {
+        "t": "las",
+        "ini": 10.28,
+        "fin": 10.48
+       },
+       {
+        "t": "ocho",
+        "ini": 10.54,
+        "fin": 10.86
+       },
+       {
+        "t": "y",
+        "ini": 10.9,
+        "fin": 10.98
+       },
+       {
+        "t": "media,",
+        "ini": 11.06,
+        "fin": 11.54
+       },
+       {
+        "t": "y",
+        "ini": 11.98,
+        "fin": 12.04
+       },
+       {
+        "t": "llego",
+        "ini": 12.08,
+        "fin": 12.3
+       },
+       {
+        "t": "tarde",
+        "ini": 12.38,
+        "fin": 12.84
+       },
+       {
+        "t": "otra",
+        "ini": 12.92,
+        "fin": 13.34
+       },
+       {
+        "t": "vez,",
+        "ini": 13.42,
+        "fin": 13.8
+       }
+      ],
+      "trad": "It's Monday, it's eight thirty, and I'm late again,"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "mis llaves, mis gafas y mi móvil… ¡no están! ¿Dónde están? ¿Dónde?",
+      "ini": 14.28,
+      "fin": 18.74,
+      "palabras": [
+       {
+        "t": "mis",
+        "ini": 14.28,
+        "fin": 14.38
+       },
+       {
+        "t": "llaves,",
+        "ini": 14.42,
+        "fin": 14.68
+       },
+       {
+        "t": "mis",
+        "ini": 14.74,
+        "fin": 14.94
+       },
+       {
+        "t": "gafas",
+        "ini": 14.98,
+        "fin": 15.3
+       },
+       {
+        "t": "y",
+        "ini": 15.38,
+        "fin": 15.48
+       },
+       {
+        "t": "mi",
+        "ini": 15.58,
+        "fin": 15.7
+       },
+       {
+        "t": "móvil…",
+        "ini": 15.78,
+        "fin": 16.24
+       },
+       {
+        "t": "¡no",
+        "ini": 16.28,
+        "fin": 16.34
+       },
+       {
+        "t": "están!",
+        "ini": 16.38,
+        "fin": 16.72
+       },
+       {
+        "t": "¿Dónde",
+        "ini": 16.74,
+        "fin": 17.82
+       },
+       {
+        "t": "están?",
+        "ini": 17.84,
+        "fin": 18.18
+       },
+       {
+        "t": "¿Dónde?",
+        "ini": 18.22,
+        "fin": 18.74
+       }
+      ],
+      "trad": "my keys, my glasses, and my phone… they're not here! Where are they? Where?"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "Le pregunté a mi hijo: «¿Has visto mis llaves?» Y dijo: «¡Sí, las vi!»",
+      "ini": 18.98,
+      "fin": 23.2,
+      "palabras": [
+       {
+        "t": "Le",
+        "ini": 18.98,
+        "fin": 19.06
+       },
+       {
+        "t": "pregunté",
+        "ini": 19.1,
+        "fin": 19.48
+       },
+       {
+        "t": "a",
+        "ini": 19.5,
+        "fin": 19.56
+       },
+       {
+        "t": "mi",
+        "ini": 19.64,
+        "fin": 19.78
+       },
+       {
+        "t": "hijo:",
+        "ini": 19.96,
+        "fin": 20.24
+       },
+       {
+        "t": "«¿Has",
+        "ini": 20.26,
+        "fin": 20.42
+       },
+       {
+        "t": "visto",
+        "ini": 20.5,
+        "fin": 20.88
+       },
+       {
+        "t": "mis",
+        "ini": 21.02,
+        "fin": 21.16
+       },
+       {
+        "t": "llaves?»",
+        "ini": 21.18,
+        "fin": 21.6
+       },
+       {
+        "t": "Y",
+        "ini": 21.68,
+        "fin": 21.76
+       },
+       {
+        "t": "dijo:",
+        "ini": 21.82,
+        "fin": 22.18
+       },
+       {
+        "t": "«¡Sí,",
+        "ini": 22.32,
+        "fin": 22.56
+       },
+       {
+        "t": "las",
+        "ini": 22.66,
+        "fin": 22.9
+       },
+       {
+        "t": "vi!»",
+        "ini": 22.96,
+        "fin": 23.2
+       }
+      ],
+      "trad": "I asked my son: \"Have you seen my keys?\" And he said: \"Yes, I saw them!\""
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "—¿Dónde las viste? —¡El sábado! —Vaya… ¡qué gran ayuda, hijo!",
+      "ini": 23.7,
+      "fin": 27.94,
+      "palabras": [
+       {
+        "t": "—¿Dónde",
+        "ini": 23.7,
+        "fin": 23.92
+       },
+       {
+        "t": "las",
+        "ini": 23.96,
+        "fin": 24.1
+       },
+       {
+        "t": "viste?",
+        "ini": 24.14,
+        "fin": 24.58
+       },
+       {
+        "t": "—¡El",
+        "ini": 25.0,
+        "fin": 25.16
+       },
+       {
+        "t": "sábado!",
+        "ini": 25.28,
+        "fin": 25.76
+       },
+       {
+        "t": "—Vaya…",
+        "ini": 25.86,
+        "fin": 26.18
+       },
+       {
+        "t": "¡qué",
+        "ini": 26.6,
+        "fin": 26.74
+       },
+       {
+        "t": "gran",
+        "ini": 26.76,
+        "fin": 26.94
+       },
+       {
+        "t": "ayuda,",
+        "ini": 27.0,
+        "fin": 27.48
+       },
+       {
+        "t": "hijo!",
+        "ini": 27.58,
+        "fin": 27.94
+       }
+      ],
+      "trad": "—Where did you see them? —On Saturday! —Wow… what a great help, son!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¿Los has visto? ¿Lo has visto? Dime, ¿dónde estarán?",
+      "ini": 28.14,
+      "fin": 32.0,
+      "palabras": [
+       {
+        "t": "¿Los",
+        "ini": 28.14,
+        "fin": 28.66
+       },
+       {
+        "t": "has",
+        "ini": 28.7,
+        "fin": 28.8
+       },
+       {
+        "t": "visto?",
+        "ini": 28.86,
+        "fin": 29.16
+       },
+       {
+        "t": "¿Lo",
+        "ini": 29.22,
+        "fin": 29.28
+       },
+       {
+        "t": "has",
+        "ini": 29.3,
+        "fin": 29.38
+       },
+       {
+        "t": "visto?",
+        "ini": 29.44,
+        "fin": 29.84
+       },
+       {
+        "t": "Dime,",
+        "ini": 30.02,
+        "fin": 30.3
+       },
+       {
+        "t": "¿dónde",
+        "ini": 30.58,
+        "fin": 31.02
+       },
+       {
+        "t": "estarán?",
+        "ini": 31.26,
+        "fin": 32.0
+       }
+      ],
+      "trad": "Have you seen them? Have you seen it? Tell me, where can they be?"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "Lo busco, los busco, ¡pero se esconden de mí!",
+      "ini": 33.24,
+      "fin": 36.7,
+      "palabras": [
+       {
+        "t": "Lo",
+        "ini": 33.24,
+        "fin": 33.36
+       },
+       {
+        "t": "busco,",
+        "ini": 33.42,
+        "fin": 33.78
+       },
+       {
+        "t": "los",
+        "ini": 33.96,
+        "fin": 34.08
+       },
+       {
+        "t": "busco,",
+        "ini": 34.14,
+        "fin": 34.46
+       },
+       {
+        "t": "¡pero",
+        "ini": 34.56,
+        "fin": 34.84
+       },
+       {
+        "t": "se",
+        "ini": 34.98,
+        "fin": 35.06
+       },
+       {
+        "t": "esconden",
+        "ini": 35.1,
+        "fin": 36.12
+       },
+       {
+        "t": "de",
+        "ini": 36.18,
+        "fin": 36.26
+       },
+       {
+        "t": "mí!",
+        "ini": 36.34,
+        "fin": 36.7
+       }
+      ],
+      "trad": "I look for it, I look for them, but they're hiding from me!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¡Ayudadme a encontrarlos, por favor! ¡Que llego tarde, oh, no!",
+      "ini": 37.95,
+      "fin": 42.28,
+      "palabras": [
+       {
+        "t": "¡Ayudadme",
+        "ini": 37.95,
+        "fin": 38.4
+       },
+       {
+        "t": "a",
+        "ini": 38.4,
+        "fin": 38.4
+       },
+       {
+        "t": "encontrarlos,",
+        "ini": 38.42,
+        "fin": 39.3
+       },
+       {
+        "t": "por",
+        "ini": 39.42,
+        "fin": 39.58
+       },
+       {
+        "t": "favor!",
+        "ini": 39.7,
+        "fin": 40.16
+       },
+       {
+        "t": "¡Que",
+        "ini": 40.44,
+        "fin": 40.54
+       },
+       {
+        "t": "llego",
+        "ini": 40.58,
+        "fin": 40.9
+       },
+       {
+        "t": "tarde,",
+        "ini": 41.04,
+        "fin": 41.46
+       },
+       {
+        "t": "oh,",
+        "ini": 41.82,
+        "fin": 41.98
+       },
+       {
+        "t": "no!",
+        "ini": 42.06,
+        "fin": 42.28
+       }
+      ],
+      "trad": "Help me find them, please! I'm late, oh, no!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "—¡Te ayudamos, papá! ¡Te los encontramos! ¡Vamos allá!",
+      "ini": 42.32,
+      "fin": 46.12,
+      "palabras": [
+       {
+        "t": "—¡Te",
+        "ini": 42.32,
+        "fin": 42.68
+       },
+       {
+        "t": "ayudamos,",
+        "ini": 42.72,
+        "fin": 43.16
+       },
+       {
+        "t": "papá!",
+        "ini": 43.24,
+        "fin": 43.6
+       },
+       {
+        "t": "¡Te",
+        "ini": 43.82,
+        "fin": 43.92
+       },
+       {
+        "t": "los",
+        "ini": 43.96,
+        "fin": 44.12
+       },
+       {
+        "t": "encontramos!",
+        "ini": 44.18,
+        "fin": 45.24
+       },
+       {
+        "t": "¡Vamos",
+        "ini": 45.3,
+        "fin": 45.58
+       },
+       {
+        "t": "allá!",
+        "ini": 45.64,
+        "fin": 46.12
+       }
+      ],
+      "trad": "—We'll help you, Dad! We'll find them for you! Let's go!"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "—Mamá, ¿has visto mis gafas? —¡Sí, ahora mismo las veo, hijo!",
+      "ini": 47.27,
+      "fin": 51.46,
+      "palabras": [
+       {
+        "t": "—Mamá,",
+        "ini": 47.27,
+        "fin": 47.72
+       },
+       {
+        "t": "¿has",
+        "ini": 48.06,
+        "fin": 48.18
+       },
+       {
+        "t": "visto",
+        "ini": 48.24,
+        "fin": 48.48
+       },
+       {
+        "t": "mis",
+        "ini": 48.52,
+        "fin": 48.66
+       },
+       {
+        "t": "gafas?",
+        "ini": 48.72,
+        "fin": 49.22
+       },
+       {
+        "t": "—¡Sí,",
+        "ini": 49.36,
+        "fin": 49.58
+       },
+       {
+        "t": "ahora",
+        "ini": 49.74,
+        "fin": 49.94
+       },
+       {
+        "t": "mismo",
+        "ini": 50.02,
+        "fin": 50.36
+       },
+       {
+        "t": "las",
+        "ini": 50.4,
+        "fin": 50.56
+       },
+       {
+        "t": "veo,",
+        "ini": 50.64,
+        "fin": 50.98
+       },
+       {
+        "t": "hijo!",
+        "ini": 51.08,
+        "fin": 51.46
+       }
+      ],
+      "trad": "—Mom, have you seen my glasses? —Yes, I see them right now, son!"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "—¿Dónde? —¡En tu cabeza! —¿En mi cabeza? Ay… ¡las llevo puestas aquí!",
+      "ini": 51.48,
+      "fin": 55.96,
+      "palabras": [
+       {
+        "t": "—¿Dónde?",
+        "ini": 51.48,
+        "fin": 52.06
+       },
+       {
+        "t": "—¡En",
+        "ini": 52.22,
+        "fin": 52.32
+       },
+       {
+        "t": "tu",
+        "ini": 52.38,
+        "fin": 52.44
+       },
+       {
+        "t": "cabeza!",
+        "ini": 52.5,
+        "fin": 52.94
+       },
+       {
+        "t": "—¿En",
+        "ini": 53.1,
+        "fin": 53.18
+       },
+       {
+        "t": "mi",
+        "ini": 53.22,
+        "fin": 53.32
+       },
+       {
+        "t": "cabeza?",
+        "ini": 53.38,
+        "fin": 53.94
+       },
+       {
+        "t": "Ay…",
+        "ini": 54.14,
+        "fin": 54.36
+       },
+       {
+        "t": "¡las",
+        "ini": 54.54,
+        "fin": 54.68
+       },
+       {
+        "t": "llevo",
+        "ini": 54.72,
+        "fin": 54.94
+       },
+       {
+        "t": "puestas",
+        "ini": 55.04,
+        "fin": 55.54
+       },
+       {
+        "t": "aquí!",
+        "ini": 55.6,
+        "fin": 55.96
+       }
+      ],
+      "trad": "—Where? —On your head! —On my head? Oh… I'm wearing them right here!"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "—Lola, ¿has visto mi móvil? —No, ¡pero yo te llamo, papá!",
+      "ini": 56.02,
+      "fin": 60.82,
+      "palabras": [
+       {
+        "t": "—Lola,",
+        "ini": 56.02,
+        "fin": 57.2
+       },
+       {
+        "t": "¿has",
+        "ini": 57.5,
+        "fin": 57.62
+       },
+       {
+        "t": "visto",
+        "ini": 57.66,
+        "fin": 57.96
+       },
+       {
+        "t": "mi",
+        "ini": 58.04,
+        "fin": 58.14
+       },
+       {
+        "t": "móvil?",
+        "ini": 58.24,
+        "fin": 58.6
+       },
+       {
+        "t": "—No,",
+        "ini": 58.78,
+        "fin": 58.94
+       },
+       {
+        "t": "¡pero",
+        "ini": 59.08,
+        "fin": 59.36
+       },
+       {
+        "t": "yo",
+        "ini": 59.42,
+        "fin": 59.56
+       },
+       {
+        "t": "te",
+        "ini": 59.72,
+        "fin": 59.88
+       },
+       {
+        "t": "llamo,",
+        "ini": 59.94,
+        "fin": 60.3
+       },
+       {
+        "t": "papá!",
+        "ini": 60.44,
+        "fin": 60.82
+       }
+      ],
+      "trad": "—Lola, have you seen my phone? —No, but I'll call you, Dad!"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "¡Ring, ring, ring! Lo oímos… ¡en la nevera! ¿Quién lo puso ahí? ¡Yo no!",
+      "ini": 61.14,
+      "fin": 65.76,
+      "palabras": [
+       {
+        "t": "¡Ring,",
+        "ini": 61.14,
+        "fin": 61.4
+       },
+       {
+        "t": "ring,",
+        "ini": 61.5,
+        "fin": 61.68
+       },
+       {
+        "t": "ring!",
+        "ini": 61.78,
+        "fin": 62.04
+       },
+       {
+        "t": "Lo",
+        "ini": 62.22,
+        "fin": 62.32
+       },
+       {
+        "t": "oímos…",
+        "ini": 62.36,
+        "fin": 62.9
+       },
+       {
+        "t": "¡en",
+        "ini": 62.94,
+        "fin": 63.14
+       },
+       {
+        "t": "la",
+        "ini": 63.22,
+        "fin": 63.32
+       },
+       {
+        "t": "nevera!",
+        "ini": 63.4,
+        "fin": 63.94
+       },
+       {
+        "t": "¿Quién",
+        "ini": 63.94,
+        "fin": 64.82
+       },
+       {
+        "t": "lo",
+        "ini": 64.86,
+        "fin": 64.92
+       },
+       {
+        "t": "puso",
+        "ini": 64.98,
+        "fin": 65.2
+       },
+       {
+        "t": "ahí?",
+        "ini": 65.24,
+        "fin": 65.38
+       },
+       {
+        "t": "¡Yo",
+        "ini": 65.42,
+        "fin": 65.54
+       },
+       {
+        "t": "no!",
+        "ini": 65.6,
+        "fin": 65.76
+       }
+      ],
+      "trad": "Ring, ring, ring! We hear it… in the fridge! Who put it there? Not me!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¿Los has visto? ¿Lo has visto? Dime, ¿dónde estarán?",
+      "ini": 65.76,
+      "fin": 69.64,
+      "palabras": [
+       {
+        "t": "¿Los",
+        "ini": 65.76,
+        "fin": 66.3
+       },
+       {
+        "t": "has",
+        "ini": 66.34,
+        "fin": 66.46
+       },
+       {
+        "t": "visto?",
+        "ini": 66.5,
+        "fin": 66.82
+       },
+       {
+        "t": "¿Lo",
+        "ini": 66.88,
+        "fin": 66.94
+       },
+       {
+        "t": "has",
+        "ini": 66.94,
+        "fin": 67.04
+       },
+       {
+        "t": "visto?",
+        "ini": 67.08,
+        "fin": 67.48
+       },
+       {
+        "t": "Dime,",
+        "ini": 67.66,
+        "fin": 67.94
+       },
+       {
+        "t": "¿dónde",
+        "ini": 68.22,
+        "fin": 68.7
+       },
+       {
+        "t": "estarán?",
+        "ini": 68.8,
+        "fin": 69.64
+       }
+      ],
+      "trad": "Have you seen them? Have you seen it? Tell me, where can they be?"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "Lo busco, los busco, ¡pero se esconden de mí!",
+      "ini": 70.88,
+      "fin": 74.3,
+      "palabras": [
+       {
+        "t": "Lo",
+        "ini": 70.88,
+        "fin": 71.0
+       },
+       {
+        "t": "busco,",
+        "ini": 71.06,
+        "fin": 71.44
+       },
+       {
+        "t": "los",
+        "ini": 71.6,
+        "fin": 71.72
+       },
+       {
+        "t": "busco,",
+        "ini": 71.8,
+        "fin": 72.12
+       },
+       {
+        "t": "¡pero",
+        "ini": 72.2,
+        "fin": 72.5
+       },
+       {
+        "t": "se",
+        "ini": 72.62,
+        "fin": 72.72
+       },
+       {
+        "t": "esconden",
+        "ini": 72.76,
+        "fin": 73.76
+       },
+       {
+        "t": "de",
+        "ini": 73.84,
+        "fin": 73.92
+       },
+       {
+        "t": "mí!",
+        "ini": 74.0,
+        "fin": 74.3
+       }
+      ],
+      "trad": "I look for it, I look for them, but they're hiding from me!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¡Ayudadme a encontrarlos, por favor! ¡Que llego tarde, oh, no!",
+      "ini": 75.59,
+      "fin": 79.9,
+      "palabras": [
+       {
+        "t": "¡Ayudadme",
+        "ini": 75.59,
+        "fin": 76.04
+       },
+       {
+        "t": "a",
+        "ini": 76.04,
+        "fin": 76.06
+       },
+       {
+        "t": "encontrarlos,",
+        "ini": 76.08,
+        "fin": 76.96
+       },
+       {
+        "t": "por",
+        "ini": 77.06,
+        "fin": 77.2
+       },
+       {
+        "t": "favor!",
+        "ini": 77.36,
+        "fin": 77.82
+       },
+       {
+        "t": "¡Que",
+        "ini": 78.08,
+        "fin": 78.2
+       },
+       {
+        "t": "llego",
+        "ini": 78.24,
+        "fin": 78.54
+       },
+       {
+        "t": "tarde,",
+        "ini": 78.68,
+        "fin": 79.12
+       },
+       {
+        "t": "oh,",
+        "ini": 79.48,
+        "fin": 79.62
+       },
+       {
+        "t": "no!",
+        "ini": 79.7,
+        "fin": 79.9
+       }
+      ],
+      "trad": "Help me find them, please! I'm late, oh, no!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "—¡Te ayudamos, papá! ¡Te los encontramos! ¡Vamos allá!",
+      "ini": 79.96,
+      "fin": 83.76,
+      "palabras": [
+       {
+        "t": "—¡Te",
+        "ini": 79.96,
+        "fin": 80.34
+       },
+       {
+        "t": "ayudamos,",
+        "ini": 80.38,
+        "fin": 80.82
+       },
+       {
+        "t": "papá!",
+        "ini": 80.88,
+        "fin": 81.26
+       },
+       {
+        "t": "¡Te",
+        "ini": 81.46,
+        "fin": 81.56
+       },
+       {
+        "t": "los",
+        "ini": 81.6,
+        "fin": 81.76
+       },
+       {
+        "t": "encontramos!",
+        "ini": 81.84,
+        "fin": 82.88
+       },
+       {
+        "t": "¡Vamos",
+        "ini": 82.94,
+        "fin": 83.22
+       },
+       {
+        "t": "allá!",
+        "ini": 83.3,
+        "fin": 83.76
+       }
+      ],
+      "trad": "—We'll help you, Dad! We'll find them for you! Let's go!"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "Pero mis llaves, mis llaves… nadie las ha visto, ¡y son las nueve!",
+      "ini": 85.46,
+      "fin": 89.18,
+      "palabras": [
+       {
+        "t": "Pero",
+        "ini": 85.46,
+        "fin": 85.68
+       },
+       {
+        "t": "mis",
+        "ini": 85.72,
+        "fin": 85.86
+       },
+       {
+        "t": "llaves,",
+        "ini": 85.88,
+        "fin": 86.26
+       },
+       {
+        "t": "mis",
+        "ini": 86.32,
+        "fin": 86.46
+       },
+       {
+        "t": "llaves…",
+        "ini": 86.48,
+        "fin": 86.96
+       },
+       {
+        "t": "nadie",
+        "ini": 87.08,
+        "fin": 87.32
+       },
+       {
+        "t": "las",
+        "ini": 87.34,
+        "fin": 87.48
+       },
+       {
+        "t": "ha",
+        "ini": 87.54,
+        "fin": 87.6
+       },
+       {
+        "t": "visto,",
+        "ini": 87.64,
+        "fin": 88.0
+       },
+       {
+        "t": "¡y",
+        "ini": 88.02,
+        "fin": 88.46
+       },
+       {
+        "t": "son",
+        "ini": 88.52,
+        "fin": 88.62
+       },
+       {
+        "t": "las",
+        "ini": 88.66,
+        "fin": 88.78
+       },
+       {
+        "t": "nueve!",
+        "ini": 88.84,
+        "fin": 89.18
+       }
+      ],
+      "trad": "But my keys, my keys… nobody's seen them, and it's nine o'clock!"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "Entonces entra nuestro perro Toby… ¡y las lleva en la boca!",
+      "ini": 89.88,
+      "fin": 93.94,
+      "palabras": [
+       {
+        "t": "Entonces",
+        "ini": 89.88,
+        "fin": 90.44
+       },
+       {
+        "t": "entra",
+        "ini": 90.52,
+        "fin": 90.88
+       },
+       {
+        "t": "nuestro",
+        "ini": 91.06,
+        "fin": 91.42
+       },
+       {
+        "t": "perro",
+        "ini": 91.52,
+        "fin": 91.82
+       },
+       {
+        "t": "Toby…",
+        "ini": 91.92,
+        "fin": 92.26
+       },
+       {
+        "t": "¡y",
+        "ini": 92.62,
+        "fin": 92.74
+       },
+       {
+        "t": "las",
+        "ini": 92.78,
+        "fin": 92.92
+       },
+       {
+        "t": "lleva",
+        "ini": 92.96,
+        "fin": 93.2
+       },
+       {
+        "t": "en",
+        "ini": 93.24,
+        "fin": 93.32
+       },
+       {
+        "t": "la",
+        "ini": 93.38,
+        "fin": 93.46
+       },
+       {
+        "t": "boca!",
+        "ini": 93.52,
+        "fin": 93.94
+       }
+      ],
+      "trad": "Then our dog Toby comes in… and he's carrying them in his mouth!"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "Me las da, me mira, y luego mira la puerta…",
+      "ini": 94.72,
+      "fin": 98.76,
+      "palabras": [
+       {
+        "t": "Me",
+        "ini": 94.72,
+        "fin": 94.82
+       },
+       {
+        "t": "las",
+        "ini": 94.88,
+        "fin": 95.1
+       },
+       {
+        "t": "da,",
+        "ini": 95.16,
+        "fin": 95.3
+       },
+       {
+        "t": "me",
+        "ini": 95.74,
+        "fin": 95.84
+       },
+       {
+        "t": "mira,",
+        "ini": 95.88,
+        "fin": 96.18
+       },
+       {
+        "t": "y",
+        "ini": 96.94,
+        "fin": 97.0
+       },
+       {
+        "t": "luego",
+        "ini": 97.04,
+        "fin": 97.36
+       },
+       {
+        "t": "mira",
+        "ini": 97.52,
+        "fin": 97.94
+       },
+       {
+        "t": "la",
+        "ini": 98.06,
+        "fin": 98.14
+       },
+       {
+        "t": "puerta…",
+        "ini": 98.24,
+        "fin": 98.76
+       }
+      ],
+      "trad": "He gives them to me, looks at me, and then looks at the door…"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "—Vale, Toby, lo entiendo… ¡primero te saco a pasear!",
+      "ini": 98.78,
+      "fin": 103.3,
+      "palabras": [
+       {
+        "t": "—Vale,",
+        "ini": 98.78,
+        "fin": 99.32
+       },
+       {
+        "t": "Toby,",
+        "ini": 99.42,
+        "fin": 99.78
+       },
+       {
+        "t": "lo",
+        "ini": 100.26,
+        "fin": 100.34
+       },
+       {
+        "t": "entiendo…",
+        "ini": 100.38,
+        "fin": 101.04
+       },
+       {
+        "t": "¡primero",
+        "ini": 101.6,
+        "fin": 102.06
+       },
+       {
+        "t": "te",
+        "ini": 102.18,
+        "fin": 102.26
+       },
+       {
+        "t": "saco",
+        "ini": 102.32,
+        "fin": 102.52
+       },
+       {
+        "t": "a",
+        "ini": 102.54,
+        "fin": 102.56
+       },
+       {
+        "t": "pasear!",
+        "ini": 102.64,
+        "fin": 103.3
+       }
+      ],
+      "trad": "—Okay, Toby, I understand… first I'll take you for a walk!"
+     },
+     {
+      "seccion": "Bridge",
+      "texto": "¿Mis llaves? Las encontré. ¿Mi móvil? Lo encontré. ¿Mis gafas? ¡Las llevo puestas!",
+      "ini": 103.32,
+      "fin": 112.94,
+      "palabras": [
+       {
+        "t": "¿Mis",
+        "ini": 103.32,
+        "fin": 104.06
+       },
+       {
+        "t": "llaves?",
+        "ini": 104.12,
+        "fin": 104.8
+       },
+       {
+        "t": "Las",
+        "ini": 106.18,
+        "fin": 106.44
+       },
+       {
+        "t": "encontré.",
+        "ini": 106.54,
+        "fin": 107.32
+       },
+       {
+        "t": "¿Mi",
+        "ini": 107.92,
+        "fin": 108.1
+       },
+       {
+        "t": "móvil?",
+        "ini": 108.22,
+        "fin": 108.76
+       },
+       {
+        "t": "Lo",
+        "ini": 109.4,
+        "fin": 109.48
+       },
+       {
+        "t": "encontré.",
+        "ini": 109.52,
+        "fin": 110.14
+       },
+       {
+        "t": "¿Mis",
+        "ini": 110.28,
+        "fin": 110.52
+       },
+       {
+        "t": "gafas?",
+        "ini": 110.58,
+        "fin": 111.16
+       },
+       {
+        "t": "¡Las",
+        "ini": 111.58,
+        "fin": 111.76
+       },
+       {
+        "t": "llevo",
+        "ini": 111.8,
+        "fin": 112.08
+       },
+       {
+        "t": "puestas!",
+        "ini": 112.22,
+        "fin": 112.94
+       }
+      ],
+      "trad": "My keys? I found them. My phone? I found it. My glasses? I'm wearing them!"
+     },
+     {
+      "seccion": "Bridge",
+      "texto": "¿Y mamá? La llamaré. ¿Y Toby? Lo pasearé. ¿Y vosotros? ¡Os quiero!",
+      "ini": 113.06,
+      "fin": 122.08,
+      "palabras": [
+       {
+        "t": "¿Y",
+        "ini": 113.06,
+        "fin": 113.72
+       },
+       {
+        "t": "mamá?",
+        "ini": 113.82,
+        "fin": 114.12
+       },
+       {
+        "t": "La",
+        "ini": 115.6,
+        "fin": 115.78
+       },
+       {
+        "t": "llamaré.",
+        "ini": 115.86,
+        "fin": 116.68
+       },
+       {
+        "t": "¿Y",
+        "ini": 116.78,
+        "fin": 116.92
+       },
+       {
+        "t": "Toby?",
+        "ini": 117.08,
+        "fin": 117.58
+       },
+       {
+        "t": "Lo",
+        "ini": 117.94,
+        "fin": 118.08
+       },
+       {
+        "t": "pasearé.",
+        "ini": 118.24,
+        "fin": 119.12
+       },
+       {
+        "t": "¿Y",
+        "ini": 119.12,
+        "fin": 120.24
+       },
+       {
+        "t": "vosotros?",
+        "ini": 120.3,
+        "fin": 121.14
+       },
+       {
+        "t": "¡Os",
+        "ini": 121.46,
+        "fin": 121.68
+       },
+       {
+        "t": "quiero!",
+        "ini": 121.76,
+        "fin": 122.08
+       }
+      ],
+      "trad": "And Mom? I'll call her. And Toby? I'll walk him. And you guys? I love you!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "¿Los has visto? ¿Lo has visto? Dime, ¿dónde estarán?",
+      "ini": 122.24,
+      "fin": 126.14,
+      "palabras": [
+       {
+        "t": "¿Los",
+        "ini": 122.24,
+        "fin": 122.78
+       },
+       {
+        "t": "has",
+        "ini": 122.82,
+        "fin": 122.92
+       },
+       {
+        "t": "visto?",
+        "ini": 122.98,
+        "fin": 123.3
+       },
+       {
+        "t": "¿Lo",
+        "ini": 123.36,
+        "fin": 123.42
+       },
+       {
+        "t": "has",
+        "ini": 123.44,
+        "fin": 123.52
+       },
+       {
+        "t": "visto?",
+        "ini": 123.58,
+        "fin": 123.96
+       },
+       {
+        "t": "Dime,",
+        "ini": 124.16,
+        "fin": 124.42
+       },
+       {
+        "t": "¿dónde",
+        "ini": 124.68,
+        "fin": 125.16
+       },
+       {
+        "t": "estarán?",
+        "ini": 125.38,
+        "fin": 126.14
+       }
+      ],
+      "trad": "Have you seen them? Have you seen it? Tell me, where can they be?"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "Lo busco, los busco, ¡pero se esconden de mí!",
+      "ini": 127.36,
+      "fin": 130.76,
+      "palabras": [
+       {
+        "t": "Lo",
+        "ini": 127.36,
+        "fin": 127.48
+       },
+       {
+        "t": "busco,",
+        "ini": 127.54,
+        "fin": 127.92
+       },
+       {
+        "t": "los",
+        "ini": 128.1,
+        "fin": 128.22
+       },
+       {
+        "t": "busco,",
+        "ini": 128.3,
+        "fin": 128.6
+       },
+       {
+        "t": "¡pero",
+        "ini": 128.68,
+        "fin": 128.98
+       },
+       {
+        "t": "se",
+        "ini": 129.1,
+        "fin": 129.18
+       },
+       {
+        "t": "esconden",
+        "ini": 129.24,
+        "fin": 130.24
+       },
+       {
+        "t": "de",
+        "ini": 130.32,
+        "fin": 130.4
+       },
+       {
+        "t": "mí!",
+        "ini": 130.48,
+        "fin": 130.76
+       }
+      ],
+      "trad": "I look for it, I look for them, but they're hiding from me!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "¡Ayudadme a encontrarlos, por favor! ¡Que llego tarde, oh, no!",
+      "ini": 132.07,
+      "fin": 136.4,
+      "palabras": [
+       {
+        "t": "¡Ayudadme",
+        "ini": 132.07,
+        "fin": 132.52
+       },
+       {
+        "t": "a",
+        "ini": 132.52,
+        "fin": 132.54
+       },
+       {
+        "t": "encontrarlos,",
+        "ini": 132.56,
+        "fin": 133.42
+       },
+       {
+        "t": "por",
+        "ini": 133.56,
+        "fin": 133.72
+       },
+       {
+        "t": "favor!",
+        "ini": 133.86,
+        "fin": 134.3
+       },
+       {
+        "t": "¡Que",
+        "ini": 134.58,
+        "fin": 134.66
+       },
+       {
+        "t": "llego",
+        "ini": 134.7,
+        "fin": 135.02
+       },
+       {
+        "t": "tarde,",
+        "ini": 135.2,
+        "fin": 135.58
+       },
+       {
+        "t": "oh,",
+        "ini": 135.94,
+        "fin": 136.06
+       },
+       {
+        "t": "no!",
+        "ini": 136.18,
+        "fin": 136.4
+       }
+      ],
+      "trad": "Help me find them, please! I'm late, oh, no!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "—¡Te ayudamos, papá! ¡Te los encontramos! ¡Vamos allá!",
+      "ini": 136.46,
+      "fin": 140.0,
+      "palabras": [
+       {
+        "t": "—¡Te",
+        "ini": 136.46,
+        "fin": 136.82
+       },
+       {
+        "t": "ayudamos,",
+        "ini": 136.86,
+        "fin": 137.28
+       },
+       {
+        "t": "papá!",
+        "ini": 137.36,
+        "fin": 137.74
+       },
+       {
+        "t": "¡Te",
+        "ini": 137.92,
+        "fin": 138.04
+       },
+       {
+        "t": "los",
+        "ini": 138.08,
+        "fin": 138.22
+       },
+       {
+        "t": "encontramos!",
+        "ini": 138.34,
+        "fin": 139.34
+       },
+       {
+        "t": "¡Vamos",
+        "ini": 139.4,
+        "fin": 139.7
+       },
+       {
+        "t": "allá!",
+        "ini": 139.76,
+        "fin": 140.0
+       }
+      ],
+      "trad": "—We'll help you, Dad! We'll find them for you! Let's go!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "¿Los has visto? ¿Lo has visto? Dime, ¿dónde estarán?",
+      "ini": 140.24,
+      "fin": 144.94,
+      "palabras": [
+       {
+        "t": "¿Los",
+        "ini": 140.24,
+        "fin": 141.6
+       },
+       {
+        "t": "has",
+        "ini": 141.64,
+        "fin": 141.74
+       },
+       {
+        "t": "visto?",
+        "ini": 141.8,
+        "fin": 142.12
+       },
+       {
+        "t": "¿Lo",
+        "ini": 142.18,
+        "fin": 142.24
+       },
+       {
+        "t": "has",
+        "ini": 142.24,
+        "fin": 142.34
+       },
+       {
+        "t": "visto?",
+        "ini": 142.4,
+        "fin": 142.82
+       },
+       {
+        "t": "Dime,",
+        "ini": 142.98,
+        "fin": 143.24
+       },
+       {
+        "t": "¿dónde",
+        "ini": 143.52,
+        "fin": 143.98
+       },
+       {
+        "t": "estarán?",
+        "ini": 144.12,
+        "fin": 144.94
+       }
+      ],
+      "trad": "Have you seen them? Have you seen it? Tell me, where can they be?"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "Lo busco, los busco, ¡pero se esconden de mí!",
+      "ini": 146.18,
+      "fin": 149.6,
+      "palabras": [
+       {
+        "t": "Lo",
+        "ini": 146.18,
+        "fin": 146.32
+       },
+       {
+        "t": "busco,",
+        "ini": 146.38,
+        "fin": 146.76
+       },
+       {
+        "t": "los",
+        "ini": 146.92,
+        "fin": 147.02
+       },
+       {
+        "t": "busco,",
+        "ini": 147.1,
+        "fin": 147.42
+       },
+       {
+        "t": "¡pero",
+        "ini": 147.5,
+        "fin": 147.78
+       },
+       {
+        "t": "se",
+        "ini": 147.94,
+        "fin": 148.0
+       },
+       {
+        "t": "esconden",
+        "ini": 148.06,
+        "fin": 149.06
+       },
+       {
+        "t": "de",
+        "ini": 149.14,
+        "fin": 149.22
+       },
+       {
+        "t": "mí!",
+        "ini": 149.3,
+        "fin": 149.6
+       }
+      ],
+      "trad": "I look for it, I look for them, but they're hiding from me!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "¡Ayudadme a encontrarlos, por favor! ¡Que llego tarde, oh, no!",
+      "ini": 150.89,
+      "fin": 155.22,
+      "palabras": [
+       {
+        "t": "¡Ayudadme",
+        "ini": 150.89,
+        "fin": 151.34
+       },
+       {
+        "t": "a",
+        "ini": 151.36,
+        "fin": 151.38
+       },
+       {
+        "t": "encontrarlos,",
+        "ini": 151.4,
+        "fin": 152.24
+       },
+       {
+        "t": "por",
+        "ini": 152.38,
+        "fin": 152.52
+       },
+       {
+        "t": "favor!",
+        "ini": 152.66,
+        "fin": 153.14
+       },
+       {
+        "t": "¡Que",
+        "ini": 153.38,
+        "fin": 153.48
+       },
+       {
+        "t": "llego",
+        "ini": 153.52,
+        "fin": 153.82
+       },
+       {
+        "t": "tarde,",
+        "ini": 154.0,
+        "fin": 154.4
+       },
+       {
+        "t": "oh,",
+        "ini": 154.76,
+        "fin": 154.92
+       },
+       {
+        "t": "no!",
+        "ini": 155.0,
+        "fin": 155.22
+       }
+      ],
+      "trad": "Help me find them, please! I'm late, oh, no!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "—¡Te ayudamos, papá! ¡Te los encontramos! ¡Vamos allá!",
+      "ini": 155.26,
+      "fin": 158.82,
+      "palabras": [
+       {
+        "t": "—¡Te",
+        "ini": 155.26,
+        "fin": 155.64
+       },
+       {
+        "t": "ayudamos,",
+        "ini": 155.68,
+        "fin": 156.1
+       },
+       {
+        "t": "papá!",
+        "ini": 156.18,
+        "fin": 156.56
+       },
+       {
+        "t": "¡Te",
+        "ini": 156.76,
+        "fin": 156.86
+       },
+       {
+        "t": "los",
+        "ini": 156.9,
+        "fin": 157.06
+       },
+       {
+        "t": "encontramos!",
+        "ini": 157.16,
+        "fin": 158.16
+       },
+       {
+        "t": "¡Vamos",
+        "ini": 158.22,
+        "fin": 158.52
+       },
+       {
+        "t": "allá!",
+        "ini": 158.56,
+        "fin": 158.82
+       }
+      ],
+      "trad": "—We'll help you, Dad! We'll find them for you! Let's go!"
+     },
+     {
+      "seccion": "Outro",
+      "texto": "—Toby… ¿has visto mi zapato? —¡Guau!",
+      "ini": 160.83,
+      "fin": 163.4,
+      "palabras": [
+       {
+        "t": "—Toby…",
+        "ini": 160.83,
+        "fin": 161.28
+       },
+       {
+        "t": "¿has",
+        "ini": 161.56,
+        "fin": 161.68
+       },
+       {
+        "t": "visto",
+        "ini": 161.74,
+        "fin": 161.96
+       },
+       {
+        "t": "mi",
+        "ini": 162.0,
+        "fin": 162.08
+       },
+       {
+        "t": "zapato?",
+        "ini": 162.14,
+        "fin": 162.58
+       },
+       {
+        "t": "—¡Guau!",
+        "ini": 162.92,
+        "fin": 163.4
+       }
+      ],
+      "trad": "—Toby… have you seen my shoe? —Woof!"
+     }
+    ],
+    "duracion": 164.83
+   },
+   "preguntas": [
+    {
+     "en": "Where were Dad's glasses?",
+     "en_op": [
+      "On his head",
+      "In the fridge",
+      "In the dog's mouth"
+     ],
+     "es": "¿Dónde estaban las gafas de papá?",
+     "es_op": [
+      "En su cabeza",
+      "En la nevera",
+      "En la boca del perro"
+     ]
+    },
+    {
+     "en": "Who had the keys?",
+     "en_op": [
+      "Toby, the dog",
+      "Lola",
+      "Grandma"
+     ],
+     "es": "¿Quién tenía las llaves?",
+     "es_op": [
+      "Toby, el perro",
+      "Lola",
+      "La abuela"
+     ]
+    },
+    {
+     "en": "«My keys? I found ___.»",
+     "en_op": [
+      "them",
+      "it",
+      "her"
+     ],
+     "es": "«¿Mis llaves? ___ encontré.»",
+     "es_op": [
+      "Las",
+      "Lo",
+      "La"
+     ]
+    }
+   ]
   }
  ]
 }
