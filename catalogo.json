@@ -9138,7 +9138,7 @@
     "p9.jpg",
     "portada.jpg"
    ],
-   "bytes": 6497956,
+   "bytes": 6552693,
    "semilla": {
     "protagonista": "Lía, la hija del cuidador del acuario",
     "lugar": "el acuario y el muelle de Puerto Suma",
@@ -9207,7 +9207,7 @@
     "p9.jpg:152446:99a03920fdc3",
     "portada.jpg:118506:ea9e5ba32d7a"
    ],
-   "huellas_bytes": 6497956
+   "huellas_bytes": 6552693
   },
   {
    "id": "2026-11-30-shhh-que-duerme-lila",
@@ -9275,7 +9275,7 @@
     "p8.jpg",
     "portada.jpg"
    ],
-   "bytes": 3895032,
+   "bytes": 3867428,
    "semilla": {
     "protagonista": "Coco, un monito que tiene que cuidar el sueño de su hermanita",
     "lugar": "la selva de la isla",
@@ -9338,7 +9338,7 @@
     "p8.jpg:162487:657603fe606c",
     "portada.jpg:150183:9fd75433b7c7"
    ],
-   "huellas_bytes": 3895032
+   "huellas_bytes": 3867428
   },
   {
    "id": "2026-11-30-se-busca-a-trueno",
@@ -9417,7 +9417,7 @@
     "p7.jpg",
     "portada.jpg"
    ],
-   "bytes": 9175091,
+   "bytes": 9134190,
    "semilla": {
     "protagonista": "Marcos, un chico de trece años, y su perro viejo, Trueno, que les tiene pánico a los petardos",
     "lugar": "las fiestas de Puerto Suma, de noche",
@@ -9491,7 +9491,7 @@
     "p7.jpg:128225:a910ba4f953b",
     "portada.jpg:149610:29acceb4163c"
    ],
-   "huellas_bytes": 9175091
+   "huellas_bytes": 9134190
   }
  ],
  "actualizado": "2026-11-30"
