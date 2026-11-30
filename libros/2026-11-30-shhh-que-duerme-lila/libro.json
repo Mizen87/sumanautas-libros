@@ -1,0 +1,98 @@
+{
+ "id": "2026-11-30-shhh-que-duerme-lila",
+ "fecha": "2026-11-30",
+ "tramo": "peques",
+ "edad": 5,
+ "dibujos": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "titulo": [
+  "¡Shhh, que duerme Lila!",
+  "Shhh, Lila's Asleep!"
+ ],
+ "paginas": [
+  {
+   "es": "El monito Coco tiene una misión: que su hermanita Lila no se despierte. ¡Cuando llora, se caen hasta los cocos! —¡Shhh, que duerme Lila!",
+   "en": "Coco the little monkey has a mission: his baby sister Lila must not wake up. When she cries, even the coconuts fall down! “Shhh, Lila's asleep!”"
+  },
+  {
+   "es": "Mamá ha ido a por plátanos. ¡TOC, TOC, TOC! Un pájaro carpintero pica el árbol de Lila. Coco se pone nerviosísimo. —¡Shhh, que duerme Lila!",
+   "en": "Mum has gone to get bananas. TAP, TAP, TAP! A woodpecker is pecking Lila's tree. Coco gets very, very nervous. “Shhh, Lila's asleep!”"
+  },
+  {
+   "es": "El pájaro carpintero, ni caso. Coco arranca musgo de una roca y tapa el tronco. Ahora suena flojito, flojito: pof, pof, pof.",
+   "en": "The woodpecker takes no notice. Coco pulls some moss off a rock and covers the trunk. Now it only goes softly, softly: pff, pff, pff."
+  },
+  {
+   "es": "¡Crac! Un mango cae… ¡directo a Lila! Coco salta y lo para con la barriga: ¡CHOF! Pringado de mango, susurra: —¡Shhh, que duerme Lila!",
+   "en": "Crack! A mango falls… straight towards Lila! Coco jumps and stops it with his tummy: SPLAT! Covered in mango, he whispers: “Shhh, Lila's asleep!”"
+  },
+  {
+   "es": "¡CROAC, CROAC, CROAC!, cantan las ranas. Lila se mueve… ¡uy, uy, uy! Coco les enseña una nana muy bajito: croac… croac… Lila sigue dormida.",
+   "en": "CROAK, CROAK, CROAK!, sing the frogs. Lila stirs… uh-oh, uh-oh! Coco teaches them a lullaby, very softly: croak… croak… Lila stays asleep."
+  },
+  {
+   "es": "Entonces llega un loro copión que grita: —¡SHHH, QUE DUERME LILA! Coco le da el mango. Con el pico lleno, el loro solo dice: —Mmmm.",
+   "en": "Then along comes a copycat parrot, shouting: “SHHH, LILA'S ASLEEP!” Coco gives him the mango. With his beak full, the parrot can only say: “Mmmm.”"
+  },
+  {
+   "es": "Por fin, la selva calla. Coco está agotado… pero orgulloso. Se tumba junto a Lila y se duerme. Y entonces: ¡RRRONC! ¿Quién ronca así, sumanauta?",
+   "en": "At last, the jungle is quiet. Coco is worn out… but proud. He lies down next to Lila and falls asleep. And then: SNOOORE! Who's snoring like that, Sumanaut?"
+  },
+  {
+   "es": "¡Coco! Ronca tanto que… ¡se caen hasta los cocos! ¡POC, POC! Lila no llora: ¡se ríe! Cuando vuelve mamá, todos susurran: —¡Shhh, que duerme Coco!",
+   "en": "Coco! He snores so loudly that… even the coconuts fall down! BONK, BONK! Lila doesn't cry: she laughs! When Mum comes back, everybody whispers: “Shhh, Coco's asleep!”"
+  }
+ ],
+ "preguntas": [
+  {
+   "es": [
+    "¿Qué pasa si Lila se despierta?",
+    "Llora tan fuerte que se caen los cocos",
+    "Se pone a bailar",
+    "Se va a buscar plátanos"
+   ],
+   "en": [
+    "What happens if Lila wakes up?",
+    "She cries so loudly that coconuts fall down",
+    "She starts dancing",
+    "She goes to look for bananas"
+   ]
+  },
+  {
+   "es": [
+    "¿Qué hace Coco para que no suene el pájaro carpintero?",
+    "Tapa el tronco con musgo",
+    "Le da un plátano",
+    "Le canta una canción"
+   ],
+   "en": [
+    "What does Coco do so the woodpecker isn't noisy?",
+    "He covers the trunk with moss",
+    "He gives it a banana",
+    "He sings it a song"
+   ]
+  },
+  {
+   "es": [
+    "¿Quién despierta a Lila al final?",
+    "Coco, roncando",
+    "Las ranas",
+    "El pájaro carpintero"
+   ],
+   "en": [
+    "Who wakes Lila up in the end?",
+    "Coco, snoring",
+    "The frogs",
+    "The woodpecker"
+   ]
+  }
+ ]
+}
