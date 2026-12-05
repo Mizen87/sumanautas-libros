@@ -17,6 +17,8 @@ juego y a mi página web»]. Lee catalogo.json y cada libros/<id>/libro.json y e
   · web/cuentos/<id>.json    lo que el lector puede enseñar: título, edad, nº de páginas y SOLO las páginas legibles en la web
                              (texto es/en y su dibujo, como Libro.Dibujo del juego). Sin las preguntas del final.
   · web/paginas/<id>/pN.jpg  los dibujos de esas páginas, 600×800 (≈60 KB).
+TODO GRATIS (5-dic-2026, ver TODO_GRATIS): todos los cuentos ENTEROS y todas las canciones ENTERAS, también los que vayan saliendo.
+Lo de abajo (lista fija y muestras) queda solo como historia, por si algún día se quiere volver atrás (TODO_GRATIS = False).
 ENTEROS O MUESTRA: [19-oct, él: «que se lean enteros en la web los que hay ahora, pero los que vayan saliendo a partir de
 ahora, esos no»] web/enteros.json es una lista FIJA (los 40 del 19-oct-2026; este script NUNCA la amplía): los que están, enteros;
 los demás, las MUESTRA primeras páginas y después «¿Quieres saber cómo sigue? Léelo entero en Sumanautas» (App Store).
@@ -40,7 +42,11 @@ APP_ID = "6820056090"
 APP_STORE = f"https://apps.apple.com/app/id{APP_ID}"
 GOOGLE_PLAY = "https://play.google.com/store/apps/details?id=com.jucabime.sumanautas&referrer=utm_source%3Dweb%26utm_medium%3Dweb%26utm_campaign%3Dweb_libros"   # [20-nov] el botón de Google al lado del de Apple
 JUCABIME = "https://jucabime.com"
-MUESTRA = 3                   # páginas que se pueden leer en la web de los cuentos que NO están en web/enteros.json
+# [5-dic-2026, él: «quiero hacer que la web de Sumanautas, los cuentos y canciones sean gratis, querría quitar lo de que solo se
+# pueden escuchar/leer un número determinado»] → todo entero en la web, también lo nuevo. Manda sobre la lista fija del 19-oct
+# (web/enteros.json) y sobre las 20 canciones enteras del 30-oct (ENTERAS_CANCIONES).
+TODO_GRATIS = True
+MUESTRA = 3                   # páginas que se pueden leer en la web de los cuentos que NO están en web/enteros.json (sin TODO_GRATIS)
 ENTEROS = os.path.join(WEB, "enteros.json")
 CORTE = "2026-10-08"          # TiendaCuentos.Corte: desde ese día, los cuentos nuevos van a la tienda del castillo (puntos)
 
@@ -387,7 +393,7 @@ def canciones():
         inf = bool(c.get("infantil"))
         if not inf: n += 1
         d = os.path.join(CANCIONES, c["id"])
-        entera = inf or n < ENTERAS_CANCIONES
+        entera = TODO_GRATIS or inf or n < ENTERAS_CANCIONES      # [5-dic] TODO_GRATIS: todas enteras
         if not all(os.path.exists(os.path.join(d, f)) for f in (["en.mp3", "es.mp3"] if entera else ["en_muestra.mp3", "es_muestra.mp3"]) + ["portada.jpg"]):
             aviso("canción sin sus archivos, no sale:", c["id"]); continue
         mini = os.path.join(WEB, "canciones", c["id"] + ".jpg")
@@ -720,7 +726,7 @@ def main():
         p1 = (lj.get("paginas") or [{}])[0]
         b = dict(b, _trozo_es=trozo(p1.get("es", "")), _trozo_en=trozo(p1.get("en", "") or p1.get("es", "")))
         nuevas += miniatura(os.path.join(d, "portada.jpg"), os.path.join(WEB, "portadas", b["id"] + ".jpg"))
-        b["_entero"] = b["id"] in lista_enteros
+        b["_entero"] = TODO_GRATIS or b["id"] in lista_enteros      # [5-dic] TODO_GRATIS: todos enteros
         datos = datos_lector(b, lj, b["_entero"])
         escribe_si_cambia(os.path.join(WEB, "cuentos", b["id"] + ".json"), json.dumps(datos, ensure_ascii=False, separators=(",", ":")) + "\n")
         dp = os.path.join(WEB, "paginas", b["id"])
