@@ -91946,6 +91946,8258 @@
      ]
     }
    ]
+  },
+  {
+   "id": "26-el-sabado-a-las-cinco",
+   "titulo_en": "On Saturday, at Five!",
+   "titulo_es": "¡El sábado, a las cinco!",
+   "ensena_en": "prepositions of time: on for days and dates (on Saturday, on December twelfth), at for the time (at five o'clock, at midnight, at night), in for months and parts of the day (in December, in the morning, in the afternoon), with «When's the party? What time?», inside a funny birthday where the rain smudges the invitations",
+   "ensena_es": "cómo se dice cuándo: el día va con «el» y sin preposición (el sábado, el doce de diciembre), la hora con «a las» (a las cinco, a medianoche), el mes con «en» (en diciembre) y las partes del día con «por» (por la mañana, por la tarde, por la noche), con «¿Cuándo es la fiesta? ¿A qué hora?», en un cumpleaños de risa en el que la lluvia emborrona las invitaciones",
+   "en": {
+    "lineas": [
+     {
+      "seccion": "Chorus",
+      "texto": "When's the party? — On Saturday! What time? — At five o'clock!",
+      "ini": 0.3,
+      "fin": 4.16,
+      "palabras": [
+       {
+        "t": "When's",
+        "ini": 0.3,
+        "fin": 0.54
+       },
+       {
+        "t": "the",
+        "ini": 0.58,
+        "fin": 0.68
+       },
+       {
+        "t": "party?",
+        "ini": 0.84,
+        "fin": 1.3
+       },
+       {
+        "t": "—",
+        "ini": 1.34,
+        "fin": 1.34
+       },
+       {
+        "t": "On",
+        "ini": 1.44,
+        "fin": 1.58
+       },
+       {
+        "t": "Saturday!",
+        "ini": 1.66,
+        "fin": 2.42
+       },
+       {
+        "t": "What",
+        "ini": 2.54,
+        "fin": 2.68
+       },
+       {
+        "t": "time?",
+        "ini": 2.8,
+        "fin": 3.06
+       },
+       {
+        "t": "—",
+        "ini": 3.1,
+        "fin": 3.1
+       },
+       {
+        "t": "At",
+        "ini": 3.14,
+        "fin": 3.28
+       },
+       {
+        "t": "five",
+        "ini": 3.38,
+        "fin": 3.64
+       },
+       {
+        "t": "o'clock!",
+        "ini": 3.7,
+        "fin": 4.16
+       }
+      ],
+      "trad": "¿Cuándo es la fiesta? — ¡El sábado! ¿A qué hora? — ¡A las cinco!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "In the afternoon! Bring your smile and your dancing socks!",
+      "ini": 4.78,
+      "fin": 8.76,
+      "palabras": [
+       {
+        "t": "In",
+        "ini": 4.78,
+        "fin": 4.86
+       },
+       {
+        "t": "the",
+        "ini": 4.92,
+        "fin": 5.04
+       },
+       {
+        "t": "afternoon!",
+        "ini": 5.08,
+        "fin": 6.04
+       },
+       {
+        "t": "Bring",
+        "ini": 6.14,
+        "fin": 6.36
+       },
+       {
+        "t": "your",
+        "ini": 6.42,
+        "fin": 6.52
+       },
+       {
+        "t": "smile",
+        "ini": 6.66,
+        "fin": 7.02
+       },
+       {
+        "t": "and",
+        "ini": 7.3,
+        "fin": 7.48
+       },
+       {
+        "t": "your",
+        "ini": 7.56,
+        "fin": 7.74
+       },
+       {
+        "t": "dancing",
+        "ini": 7.82,
+        "fin": 8.24
+       },
+       {
+        "t": "socks!",
+        "ini": 8.36,
+        "fin": 8.76
+       }
+      ],
+      "trad": "¡Por la tarde! ¡Trae tu sonrisa y tus calcetines de baile!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "On Saturday, at five o'clock, in the afternoon,",
+      "ini": 9.22,
+      "fin": 13.28,
+      "palabras": [
+       {
+        "t": "On",
+        "ini": 9.22,
+        "fin": 9.36
+       },
+       {
+        "t": "Saturday,",
+        "ini": 9.46,
+        "fin": 10.16
+       },
+       {
+        "t": "at",
+        "ini": 10.32,
+        "fin": 10.48
+       },
+       {
+        "t": "five",
+        "ini": 10.6,
+        "fin": 10.86
+       },
+       {
+        "t": "o'clock,",
+        "ini": 10.9,
+        "fin": 11.3
+       },
+       {
+        "t": "in",
+        "ini": 11.74,
+        "fin": 11.9
+       },
+       {
+        "t": "the",
+        "ini": 12.0,
+        "fin": 12.2
+       },
+       {
+        "t": "afternoon,",
+        "ini": 12.32,
+        "fin": 13.28
+       }
+      ],
+      "trad": "El sábado, a las cinco, por la tarde,"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "come to my party, come on time, we're dancing very soon!",
+      "ini": 13.64,
+      "fin": 17.68,
+      "palabras": [
+       {
+        "t": "come",
+        "ini": 13.64,
+        "fin": 13.82
+       },
+       {
+        "t": "to",
+        "ini": 13.9,
+        "fin": 14.12
+       },
+       {
+        "t": "my",
+        "ini": 14.2,
+        "fin": 14.36
+       },
+       {
+        "t": "party,",
+        "ini": 14.46,
+        "fin": 14.84
+       },
+       {
+        "t": "come",
+        "ini": 15.04,
+        "fin": 15.3
+       },
+       {
+        "t": "on",
+        "ini": 15.36,
+        "fin": 15.48
+       },
+       {
+        "t": "time,",
+        "ini": 15.58,
+        "fin": 15.78
+       },
+       {
+        "t": "we're",
+        "ini": 15.88,
+        "fin": 16.06
+       },
+       {
+        "t": "dancing",
+        "ini": 16.14,
+        "fin": 16.62
+       },
+       {
+        "t": "very",
+        "ini": 16.72,
+        "fin": 17.08
+       },
+       {
+        "t": "soon!",
+        "ini": 17.22,
+        "fin": 17.68
+       }
+      ],
+      "trad": "¡ven a mi fiesta, ven puntual, vamos a bailar muy pronto!"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "My birthday is in December, on the twelfth, and I'll be nine!",
+      "ini": 17.94,
+      "fin": 22.14,
+      "palabras": [
+       {
+        "t": "My",
+        "ini": 17.94,
+        "fin": 18.06
+       },
+       {
+        "t": "birthday",
+        "ini": 18.1,
+        "fin": 18.64
+       },
+       {
+        "t": "is",
+        "ini": 18.72,
+        "fin": 18.88
+       },
+       {
+        "t": "in",
+        "ini": 19.0,
+        "fin": 19.14
+       },
+       {
+        "t": "December,",
+        "ini": 19.22,
+        "fin": 19.88
+       },
+       {
+        "t": "on",
+        "ini": 20.2,
+        "fin": 20.3
+       },
+       {
+        "t": "the",
+        "ini": 20.36,
+        "fin": 20.44
+       },
+       {
+        "t": "twelfth,",
+        "ini": 20.52,
+        "fin": 20.84
+       },
+       {
+        "t": "and",
+        "ini": 20.9,
+        "fin": 21.12
+       },
+       {
+        "t": "I'll",
+        "ini": 21.2,
+        "fin": 21.38
+       },
+       {
+        "t": "be",
+        "ini": 21.44,
+        "fin": 21.6
+       },
+       {
+        "t": "nine!",
+        "ini": 21.72,
+        "fin": 22.14
+       }
+      ],
+      "trad": "¡Mi cumpleaños es en diciembre, el doce, y cumpliré nueve!"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "I made ten invitations, glitter, stickers, oh, so fine!",
+      "ini": 22.58,
+      "fin": 26.6,
+      "palabras": [
+       {
+        "t": "I",
+        "ini": 22.58,
+        "fin": 22.64
+       },
+       {
+        "t": "made",
+        "ini": 22.82,
+        "fin": 23.02
+       },
+       {
+        "t": "ten",
+        "ini": 23.1,
+        "fin": 23.38
+       },
+       {
+        "t": "invitations,",
+        "ini": 23.46,
+        "fin": 24.38
+       },
+       {
+        "t": "glitter,",
+        "ini": 24.46,
+        "fin": 24.84
+       },
+       {
+        "t": "stickers,",
+        "ini": 25.0,
+        "fin": 25.5
+       },
+       {
+        "t": "oh,",
+        "ini": 25.62,
+        "fin": 25.72
+       },
+       {
+        "t": "so",
+        "ini": 25.86,
+        "fin": 25.98
+       },
+       {
+        "t": "fine!",
+        "ini": 26.16,
+        "fin": 26.6
+       }
+      ],
+      "trad": "¡Hice diez invitaciones, purpurina, pegatinas, oh, qué bonitas!"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "But I left them in the garden, and at night it rained and rained…",
+      "ini": 27.26,
+      "fin": 31.08,
+      "palabras": [
+       {
+        "t": "But",
+        "ini": 27.26,
+        "fin": 27.54
+       },
+       {
+        "t": "I",
+        "ini": 27.64,
+        "fin": 27.74
+       },
+       {
+        "t": "left",
+        "ini": 27.82,
+        "fin": 28.06
+       },
+       {
+        "t": "them",
+        "ini": 28.12,
+        "fin": 28.34
+       },
+       {
+        "t": "in",
+        "ini": 28.44,
+        "fin": 28.58
+       },
+       {
+        "t": "the",
+        "ini": 28.64,
+        "fin": 28.76
+       },
+       {
+        "t": "garden,",
+        "ini": 28.82,
+        "fin": 29.2
+       },
+       {
+        "t": "and",
+        "ini": 29.26,
+        "fin": 29.3
+       },
+       {
+        "t": "at",
+        "ini": 29.3,
+        "fin": 29.42
+       },
+       {
+        "t": "night",
+        "ini": 29.5,
+        "fin": 29.76
+       },
+       {
+        "t": "it",
+        "ini": 29.84,
+        "fin": 29.98
+       },
+       {
+        "t": "rained",
+        "ini": 30.06,
+        "fin": 30.34
+       },
+       {
+        "t": "and",
+        "ini": 30.36,
+        "fin": 30.5
+       },
+       {
+        "t": "rained…",
+        "ini": 30.62,
+        "fin": 31.08
+       }
+      ],
+      "trad": "Pero las dejé en el jardín, y por la noche llovió y llovió…"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "and in the morning, days and times were blurry, wet and stained!",
+      "ini": 31.46,
+      "fin": 35.5,
+      "palabras": [
+       {
+        "t": "and",
+        "ini": 31.46,
+        "fin": 31.7
+       },
+       {
+        "t": "in",
+        "ini": 31.76,
+        "fin": 31.9
+       },
+       {
+        "t": "the",
+        "ini": 32.0,
+        "fin": 32.1
+       },
+       {
+        "t": "morning,",
+        "ini": 32.26,
+        "fin": 32.7
+       },
+       {
+        "t": "days",
+        "ini": 32.82,
+        "fin": 33.08
+       },
+       {
+        "t": "and",
+        "ini": 33.12,
+        "fin": 33.26
+       },
+       {
+        "t": "times",
+        "ini": 33.36,
+        "fin": 33.64
+       },
+       {
+        "t": "were",
+        "ini": 33.68,
+        "fin": 33.82
+       },
+       {
+        "t": "blurry,",
+        "ini": 33.9,
+        "fin": 34.36
+       },
+       {
+        "t": "wet",
+        "ini": 34.48,
+        "fin": 34.72
+       },
+       {
+        "t": "and",
+        "ini": 34.76,
+        "fin": 34.88
+       },
+       {
+        "t": "stained!",
+        "ini": 35.0,
+        "fin": 35.5
+       }
+      ],
+      "trad": "¡y por la mañana, los días y las horas estaban borrosos, mojados y manchados!"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "On Friday, at seven in the morning: ding-dong! It's Grandpa Juan,",
+      "ini": 35.88,
+      "fin": 39.96,
+      "palabras": [
+       {
+        "t": "On",
+        "ini": 35.88,
+        "fin": 36.04
+       },
+       {
+        "t": "Friday,",
+        "ini": 36.12,
+        "fin": 36.5
+       },
+       {
+        "t": "at",
+        "ini": 36.52,
+        "fin": 36.62
+       },
+       {
+        "t": "seven",
+        "ini": 36.7,
+        "fin": 36.96
+       },
+       {
+        "t": "in",
+        "ini": 37.02,
+        "fin": 37.08
+       },
+       {
+        "t": "the",
+        "ini": 37.14,
+        "fin": 37.18
+       },
+       {
+        "t": "morning:",
+        "ini": 37.28,
+        "fin": 37.68
+       },
+       {
+        "t": "ding-dong!",
+        "ini": 38.06,
+        "fin": 38.64
+       },
+       {
+        "t": "It's",
+        "ini": 38.7,
+        "fin": 38.86
+       },
+       {
+        "t": "Grandpa",
+        "ini": 38.9,
+        "fin": 39.3
+       },
+       {
+        "t": "Juan,",
+        "ini": 39.48,
+        "fin": 39.96
+       }
+      ],
+      "trad": "El viernes, a las siete de la mañana: ¡din-don! Es el abuelo Juan,"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "with a cake and his pajamas: «Happy birthday! Where's the fun?»",
+      "ini": 40.3,
+      "fin": 44.36,
+      "palabras": [
+       {
+        "t": "with",
+        "ini": 40.3,
+        "fin": 40.42
+       },
+       {
+        "t": "a",
+        "ini": 40.46,
+        "fin": 40.52
+       },
+       {
+        "t": "cake",
+        "ini": 40.6,
+        "fin": 40.84
+       },
+       {
+        "t": "and",
+        "ini": 40.9,
+        "fin": 41.1
+       },
+       {
+        "t": "his",
+        "ini": 41.16,
+        "fin": 41.38
+       },
+       {
+        "t": "pajamas:",
+        "ini": 41.44,
+        "fin": 42.18
+       },
+       {
+        "t": "«Happy",
+        "ini": 42.48,
+        "fin": 42.74
+       },
+       {
+        "t": "birthday!",
+        "ini": 42.82,
+        "fin": 43.26
+       },
+       {
+        "t": "Where's",
+        "ini": 43.36,
+        "fin": 43.62
+       },
+       {
+        "t": "the",
+        "ini": 43.66,
+        "fin": 43.74
+       },
+       {
+        "t": "fun?»",
+        "ini": 43.92,
+        "fin": 44.36
+       }
+      ],
+      "trad": "con una tarta y en pijama: «¡Feliz cumpleaños! ¿Dónde está la diversión?»"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "And at midnight: ding-dong! The clown, with a horn and a balloon!",
+      "ini": 44.76,
+      "fin": 48.82,
+      "palabras": [
+       {
+        "t": "And",
+        "ini": 44.76,
+        "fin": 44.86
+       },
+       {
+        "t": "at",
+        "ini": 44.9,
+        "fin": 44.98
+       },
+       {
+        "t": "midnight:",
+        "ini": 45.04,
+        "fin": 45.5
+       },
+       {
+        "t": "ding-dong!",
+        "ini": 45.6,
+        "fin": 46.34
+       },
+       {
+        "t": "The",
+        "ini": 46.4,
+        "fin": 46.48
+       },
+       {
+        "t": "clown,",
+        "ini": 46.56,
+        "fin": 47.0
+       },
+       {
+        "t": "with",
+        "ini": 47.54,
+        "fin": 47.66
+       },
+       {
+        "t": "a",
+        "ini": 47.7,
+        "fin": 47.76
+       },
+       {
+        "t": "horn",
+        "ini": 47.8,
+        "fin": 47.98
+       },
+       {
+        "t": "and",
+        "ini": 48.0,
+        "fin": 48.08
+       },
+       {
+        "t": "a",
+        "ini": 48.12,
+        "fin": 48.18
+       },
+       {
+        "t": "balloon!",
+        "ini": 48.22,
+        "fin": 48.82
+       }
+      ],
+      "trad": "Y a medianoche: ¡din-don! ¡El payaso, con una bocina y un globo!"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "— Not at night! In the afternoon! — Oops, I read it by the moon!",
+      "ini": 48.88,
+      "fin": 53.16,
+      "palabras": [
+       {
+        "t": "—",
+        "ini": 48.88,
+        "fin": 48.88
+       },
+       {
+        "t": "Not",
+        "ini": 48.94,
+        "fin": 49.18
+       },
+       {
+        "t": "at",
+        "ini": 49.22,
+        "fin": 49.38
+       },
+       {
+        "t": "night!",
+        "ini": 49.46,
+        "fin": 49.72
+       },
+       {
+        "t": "In",
+        "ini": 50.08,
+        "fin": 50.22
+       },
+       {
+        "t": "the",
+        "ini": 50.28,
+        "fin": 50.38
+       },
+       {
+        "t": "afternoon!",
+        "ini": 50.48,
+        "fin": 51.36
+       },
+       {
+        "t": "—",
+        "ini": 51.36,
+        "fin": 51.36
+       },
+       {
+        "t": "Oops,",
+        "ini": 51.92,
+        "fin": 52.08
+       },
+       {
+        "t": "I",
+        "ini": 52.16,
+        "fin": 52.2
+       },
+       {
+        "t": "read",
+        "ini": 52.26,
+        "fin": 52.38
+       },
+       {
+        "t": "it",
+        "ini": 52.42,
+        "fin": 52.48
+       },
+       {
+        "t": "by",
+        "ini": 52.52,
+        "fin": 52.62
+       },
+       {
+        "t": "the",
+        "ini": 52.68,
+        "fin": 52.74
+       },
+       {
+        "t": "moon!",
+        "ini": 52.82,
+        "fin": 53.16
+       }
+      ],
+      "trad": "— ¡No por la noche! ¡Por la tarde! — ¡Ups, lo leí a la luz de la luna!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "When's the party? — On Saturday! What time? — At five o'clock!",
+      "ini": 53.64,
+      "fin": 57.5,
+      "palabras": [
+       {
+        "t": "When's",
+        "ini": 53.64,
+        "fin": 53.88
+       },
+       {
+        "t": "the",
+        "ini": 53.92,
+        "fin": 54.02
+       },
+       {
+        "t": "party?",
+        "ini": 54.18,
+        "fin": 54.68
+       },
+       {
+        "t": "—",
+        "ini": 54.74,
+        "fin": 54.74
+       },
+       {
+        "t": "On",
+        "ini": 54.76,
+        "fin": 54.92
+       },
+       {
+        "t": "Saturday!",
+        "ini": 55.0,
+        "fin": 55.7
+       },
+       {
+        "t": "What",
+        "ini": 55.86,
+        "fin": 56.04
+       },
+       {
+        "t": "time?",
+        "ini": 56.12,
+        "fin": 56.38
+       },
+       {
+        "t": "—",
+        "ini": 56.44,
+        "fin": 56.44
+       },
+       {
+        "t": "At",
+        "ini": 56.46,
+        "fin": 56.58
+       },
+       {
+        "t": "five",
+        "ini": 56.7,
+        "fin": 56.98
+       },
+       {
+        "t": "o'clock!",
+        "ini": 57.04,
+        "fin": 57.5
+       }
+      ],
+      "trad": "¿Cuándo es la fiesta? — ¡El sábado! ¿A qué hora? — ¡A las cinco!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "In the afternoon! Bring your smile and your dancing socks!",
+      "ini": 58.12,
+      "fin": 62.1,
+      "palabras": [
+       {
+        "t": "In",
+        "ini": 58.12,
+        "fin": 58.2
+       },
+       {
+        "t": "the",
+        "ini": 58.24,
+        "fin": 58.34
+       },
+       {
+        "t": "afternoon!",
+        "ini": 58.42,
+        "fin": 59.38
+       },
+       {
+        "t": "Bring",
+        "ini": 59.46,
+        "fin": 59.7
+       },
+       {
+        "t": "your",
+        "ini": 59.76,
+        "fin": 59.86
+       },
+       {
+        "t": "smile",
+        "ini": 59.98,
+        "fin": 60.36
+       },
+       {
+        "t": "and",
+        "ini": 60.62,
+        "fin": 60.82
+       },
+       {
+        "t": "your",
+        "ini": 60.9,
+        "fin": 61.06
+       },
+       {
+        "t": "dancing",
+        "ini": 61.14,
+        "fin": 61.58
+       },
+       {
+        "t": "socks!",
+        "ini": 61.66,
+        "fin": 62.1
+       }
+      ],
+      "trad": "¡Por la tarde! ¡Trae tu sonrisa y tus calcetines de baile!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "On Saturday, at five o'clock, in the afternoon,",
+      "ini": 62.54,
+      "fin": 66.6,
+      "palabras": [
+       {
+        "t": "On",
+        "ini": 62.54,
+        "fin": 62.7
+       },
+       {
+        "t": "Saturday,",
+        "ini": 62.78,
+        "fin": 63.52
+       },
+       {
+        "t": "at",
+        "ini": 63.66,
+        "fin": 63.82
+       },
+       {
+        "t": "five",
+        "ini": 63.92,
+        "fin": 64.16
+       },
+       {
+        "t": "o'clock,",
+        "ini": 64.24,
+        "fin": 64.66
+       },
+       {
+        "t": "in",
+        "ini": 65.08,
+        "fin": 65.22
+       },
+       {
+        "t": "the",
+        "ini": 65.32,
+        "fin": 65.54
+       },
+       {
+        "t": "afternoon,",
+        "ini": 65.62,
+        "fin": 66.6
+       }
+      ],
+      "trad": "El sábado, a las cinco, por la tarde,"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "come to my party, come on time, we're dancing very soon!",
+      "ini": 66.96,
+      "fin": 71.02,
+      "palabras": [
+       {
+        "t": "come",
+        "ini": 66.96,
+        "fin": 67.16
+       },
+       {
+        "t": "to",
+        "ini": 67.26,
+        "fin": 67.38
+       },
+       {
+        "t": "my",
+        "ini": 67.54,
+        "fin": 67.7
+       },
+       {
+        "t": "party,",
+        "ini": 67.78,
+        "fin": 68.18
+       },
+       {
+        "t": "come",
+        "ini": 68.38,
+        "fin": 68.64
+       },
+       {
+        "t": "on",
+        "ini": 68.7,
+        "fin": 68.8
+       },
+       {
+        "t": "time,",
+        "ini": 68.9,
+        "fin": 69.12
+       },
+       {
+        "t": "we're",
+        "ini": 69.22,
+        "fin": 69.4
+       },
+       {
+        "t": "dancing",
+        "ini": 69.46,
+        "fin": 69.94
+       },
+       {
+        "t": "very",
+        "ini": 70.04,
+        "fin": 70.4
+       },
+       {
+        "t": "soon!",
+        "ini": 70.56,
+        "fin": 71.02
+       }
+      ],
+      "trad": "¡ven a mi fiesta, ven puntual, vamos a bailar muy pronto!"
+     },
+     {
+      "seccion": "Bridge",
+      "texto": "What day? On Monday! On Friday! On my birthday, on the twelfth!",
+      "ini": 71.44,
+      "fin": 75.78,
+      "palabras": [
+       {
+        "t": "What",
+        "ini": 71.44,
+        "fin": 71.56
+       },
+       {
+        "t": "day?",
+        "ini": 71.72,
+        "fin": 71.92
+       },
+       {
+        "t": "On",
+        "ini": 72.02,
+        "fin": 72.18
+       },
+       {
+        "t": "Monday!",
+        "ini": 72.28,
+        "fin": 72.9
+       },
+       {
+        "t": "On",
+        "ini": 73.12,
+        "fin": 73.24
+       },
+       {
+        "t": "Friday!",
+        "ini": 73.34,
+        "fin": 74.02
+       },
+       {
+        "t": "On",
+        "ini": 74.22,
+        "fin": 74.3
+       },
+       {
+        "t": "my",
+        "ini": 74.34,
+        "fin": 74.44
+       },
+       {
+        "t": "birthday,",
+        "ini": 74.48,
+        "fin": 74.92
+       },
+       {
+        "t": "on",
+        "ini": 75.1,
+        "fin": 75.24
+       },
+       {
+        "t": "the",
+        "ini": 75.3,
+        "fin": 75.38
+       },
+       {
+        "t": "twelfth!",
+        "ini": 75.42,
+        "fin": 75.78
+       }
+      ],
+      "trad": "¿Qué día? ¡El lunes! ¡El viernes! ¡En mi cumpleaños, el doce!"
+     },
+     {
+      "seccion": "Bridge",
+      "texto": "What time? At seven! At midnight! At five o'clock, at five!",
+      "ini": 75.88,
+      "fin": 80.28,
+      "palabras": [
+       {
+        "t": "What",
+        "ini": 75.88,
+        "fin": 76.06
+       },
+       {
+        "t": "time?",
+        "ini": 76.16,
+        "fin": 76.4
+       },
+       {
+        "t": "At",
+        "ini": 76.46,
+        "fin": 76.6
+       },
+       {
+        "t": "seven!",
+        "ini": 76.72,
+        "fin": 77.34
+       },
+       {
+        "t": "At",
+        "ini": 77.58,
+        "fin": 77.74
+       },
+       {
+        "t": "midnight!",
+        "ini": 77.78,
+        "fin": 78.48
+       },
+       {
+        "t": "At",
+        "ini": 78.66,
+        "fin": 78.8
+       },
+       {
+        "t": "five",
+        "ini": 78.92,
+        "fin": 79.16
+       },
+       {
+        "t": "o'clock,",
+        "ini": 79.2,
+        "fin": 79.64
+       },
+       {
+        "t": "at",
+        "ini": 79.78,
+        "fin": 79.92
+       },
+       {
+        "t": "five!",
+        "ini": 80.04,
+        "fin": 80.28
+       }
+      ],
+      "trad": "¿A qué hora? ¡A las siete! ¡A medianoche! ¡A las cinco, a las cinco!"
+     },
+     {
+      "seccion": "Bridge",
+      "texto": "What month? In March! In December! And in the morning, too,",
+      "ini": 80.34,
+      "fin": 84.26,
+      "palabras": [
+       {
+        "t": "What",
+        "ini": 80.34,
+        "fin": 80.5
+       },
+       {
+        "t": "month?",
+        "ini": 80.6,
+        "fin": 80.84
+       },
+       {
+        "t": "In",
+        "ini": 80.92,
+        "fin": 81.06
+       },
+       {
+        "t": "March!",
+        "ini": 81.16,
+        "fin": 81.62
+       },
+       {
+        "t": "In",
+        "ini": 81.76,
+        "fin": 81.88
+       },
+       {
+        "t": "December!",
+        "ini": 81.94,
+        "fin": 82.46
+       },
+       {
+        "t": "And",
+        "ini": 82.58,
+        "fin": 82.82
+       },
+       {
+        "t": "in",
+        "ini": 82.88,
+        "fin": 83.02
+       },
+       {
+        "t": "the",
+        "ini": 83.1,
+        "fin": 83.18
+       },
+       {
+        "t": "morning,",
+        "ini": 83.34,
+        "fin": 83.76
+       },
+       {
+        "t": "too,",
+        "ini": 83.94,
+        "fin": 84.26
+       }
+      ],
+      "trad": "¿Qué mes? ¡En marzo! ¡En diciembre! Y por la mañana también,"
+     },
+     {
+      "seccion": "Bridge",
+      "texto": "in the afternoon… but at night! Now I know it, and so do you!",
+      "ini": 84.78,
+      "fin": 88.74,
+      "palabras": [
+       {
+        "t": "in",
+        "ini": 84.78,
+        "fin": 84.86
+       },
+       {
+        "t": "the",
+        "ini": 84.92,
+        "fin": 85.04
+       },
+       {
+        "t": "afternoon…",
+        "ini": 85.1,
+        "fin": 86.04
+       },
+       {
+        "t": "but",
+        "ini": 86.28,
+        "fin": 86.42
+       },
+       {
+        "t": "at",
+        "ini": 86.46,
+        "fin": 86.64
+       },
+       {
+        "t": "night!",
+        "ini": 86.72,
+        "fin": 86.92
+       },
+       {
+        "t": "Now",
+        "ini": 87.0,
+        "fin": 87.1
+       },
+       {
+        "t": "I",
+        "ini": 87.16,
+        "fin": 87.2
+       },
+       {
+        "t": "know",
+        "ini": 87.26,
+        "fin": 87.4
+       },
+       {
+        "t": "it,",
+        "ini": 87.44,
+        "fin": 87.52
+       },
+       {
+        "t": "and",
+        "ini": 87.56,
+        "fin": 87.7
+       },
+       {
+        "t": "so",
+        "ini": 87.8,
+        "fin": 87.98
+       },
+       {
+        "t": "do",
+        "ini": 88.12,
+        "fin": 88.32
+       },
+       {
+        "t": "you!",
+        "ini": 88.44,
+        "fin": 88.74
+       }
+      ],
+      "trad": "por la tarde… ¡pero por la noche! ¡Ahora lo sé, y tú también!"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "On Saturday, at five o'clock, the house was quiet… no one came.",
+      "ini": 89.2,
+      "fin": 93.3,
+      "palabras": [
+       {
+        "t": "On",
+        "ini": 89.2,
+        "fin": 89.34
+       },
+       {
+        "t": "Saturday,",
+        "ini": 89.44,
+        "fin": 90.24
+       },
+       {
+        "t": "at",
+        "ini": 90.32,
+        "fin": 90.48
+       },
+       {
+        "t": "five",
+        "ini": 90.6,
+        "fin": 90.82
+       },
+       {
+        "t": "o'clock,",
+        "ini": 90.88,
+        "fin": 91.22
+       },
+       {
+        "t": "the",
+        "ini": 91.3,
+        "fin": 91.36
+       },
+       {
+        "t": "house",
+        "ini": 91.4,
+        "fin": 91.54
+       },
+       {
+        "t": "was",
+        "ini": 91.56,
+        "fin": 91.66
+       },
+       {
+        "t": "quiet…",
+        "ini": 91.72,
+        "fin": 92.16
+       },
+       {
+        "t": "no",
+        "ini": 92.26,
+        "fin": 92.46
+       },
+       {
+        "t": "one",
+        "ini": 92.54,
+        "fin": 92.7
+       },
+       {
+        "t": "came.",
+        "ini": 92.82,
+        "fin": 93.3
+       }
+      ],
+      "trad": "El sábado, a las cinco, la casa estaba en silencio… no vino nadie."
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "But Grandpa had phoned everybody: «On Saturday, at five!»",
+      "ini": 93.76,
+      "fin": 97.68,
+      "palabras": [
+       {
+        "t": "But",
+        "ini": 93.76,
+        "fin": 93.86
+       },
+       {
+        "t": "Grandpa",
+        "ini": 93.9,
+        "fin": 94.28
+       },
+       {
+        "t": "had",
+        "ini": 94.32,
+        "fin": 94.44
+       },
+       {
+        "t": "phoned",
+        "ini": 94.48,
+        "fin": 94.92
+       },
+       {
+        "t": "everybody:",
+        "ini": 95.14,
+        "fin": 95.82
+       },
+       {
+        "t": "«On",
+        "ini": 95.88,
+        "fin": 96.04
+       },
+       {
+        "t": "Saturday,",
+        "ini": 96.16,
+        "fin": 96.76
+       },
+       {
+        "t": "at",
+        "ini": 97.0,
+        "fin": 97.14
+       },
+       {
+        "t": "five!»",
+        "ini": 97.26,
+        "fin": 97.68
+       }
+      ],
+      "trad": "Pero el abuelo había llamado a todos: «¡El sábado, a las cinco!»"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "Ding-dong! The clown, my cousins, my whole class, and Aunt Maribel,",
+      "ini": 98.06,
+      "fin": 102.08,
+      "palabras": [
+       {
+        "t": "Ding-dong!",
+        "ini": 98.06,
+        "fin": 98.88
+       },
+       {
+        "t": "The",
+        "ini": 99.18,
+        "fin": 99.26
+       },
+       {
+        "t": "clown,",
+        "ini": 99.3,
+        "fin": 99.56
+       },
+       {
+        "t": "my",
+        "ini": 99.64,
+        "fin": 99.8
+       },
+       {
+        "t": "cousins,",
+        "ini": 99.88,
+        "fin": 100.38
+       },
+       {
+        "t": "my",
+        "ini": 100.46,
+        "fin": 100.54
+       },
+       {
+        "t": "whole",
+        "ini": 100.58,
+        "fin": 100.7
+       },
+       {
+        "t": "class,",
+        "ini": 100.74,
+        "fin": 100.98
+       },
+       {
+        "t": "and",
+        "ini": 101.04,
+        "fin": 101.14
+       },
+       {
+        "t": "Aunt",
+        "ini": 101.2,
+        "fin": 101.36
+       },
+       {
+        "t": "Maribel,",
+        "ini": 101.42,
+        "fin": 102.08
+       }
+      ],
+      "trad": "¡Din-don! El payaso, mis primos, toda mi clase y la tía Maribel,"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "and Grandpa, on time at last… in his pajamas again, oh well!",
+      "ini": 102.66,
+      "fin": 106.54,
+      "palabras": [
+       {
+        "t": "and",
+        "ini": 102.66,
+        "fin": 102.74
+       },
+       {
+        "t": "Grandpa,",
+        "ini": 102.8,
+        "fin": 103.3
+       },
+       {
+        "t": "on",
+        "ini": 103.68,
+        "fin": 103.82
+       },
+       {
+        "t": "time",
+        "ini": 103.9,
+        "fin": 104.1
+       },
+       {
+        "t": "at",
+        "ini": 104.14,
+        "fin": 104.28
+       },
+       {
+        "t": "last…",
+        "ini": 104.34,
+        "fin": 104.58
+       },
+       {
+        "t": "in",
+        "ini": 104.64,
+        "fin": 104.7
+       },
+       {
+        "t": "his",
+        "ini": 104.74,
+        "fin": 104.84
+       },
+       {
+        "t": "pajamas",
+        "ini": 104.88,
+        "fin": 105.28
+       },
+       {
+        "t": "again,",
+        "ini": 105.36,
+        "fin": 105.62
+       },
+       {
+        "t": "oh",
+        "ini": 105.9,
+        "fin": 106.06
+       },
+       {
+        "t": "well!",
+        "ini": 106.16,
+        "fin": 106.54
+       }
+      ],
+      "trad": "y el abuelo, puntual por fin… ¡en pijama otra vez, vaya!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "When's the party? — On Saturday! What time? — At five o'clock!",
+      "ini": 106.98,
+      "fin": 110.84,
+      "palabras": [
+       {
+        "t": "When's",
+        "ini": 106.98,
+        "fin": 107.24
+       },
+       {
+        "t": "the",
+        "ini": 107.28,
+        "fin": 107.36
+       },
+       {
+        "t": "party?",
+        "ini": 107.52,
+        "fin": 108.02
+       },
+       {
+        "t": "—",
+        "ini": 108.06,
+        "fin": 108.06
+       },
+       {
+        "t": "On",
+        "ini": 108.12,
+        "fin": 108.24
+       },
+       {
+        "t": "Saturday!",
+        "ini": 108.36,
+        "fin": 109.04
+       },
+       {
+        "t": "What",
+        "ini": 109.2,
+        "fin": 109.38
+       },
+       {
+        "t": "time?",
+        "ini": 109.48,
+        "fin": 109.72
+       },
+       {
+        "t": "—",
+        "ini": 109.76,
+        "fin": 109.76
+       },
+       {
+        "t": "At",
+        "ini": 109.8,
+        "fin": 109.94
+       },
+       {
+        "t": "five",
+        "ini": 110.04,
+        "fin": 110.32
+       },
+       {
+        "t": "o'clock!",
+        "ini": 110.36,
+        "fin": 110.84
+       }
+      ],
+      "trad": "¿Cuándo es la fiesta? — ¡El sábado! ¿A qué hora? — ¡A las cinco!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "In the afternoon! Bring your smile and your dancing socks!",
+      "ini": 111.44,
+      "fin": 115.5,
+      "palabras": [
+       {
+        "t": "In",
+        "ini": 111.44,
+        "fin": 111.52
+       },
+       {
+        "t": "the",
+        "ini": 111.58,
+        "fin": 111.68
+       },
+       {
+        "t": "afternoon!",
+        "ini": 111.76,
+        "fin": 112.7
+       },
+       {
+        "t": "Bring",
+        "ini": 112.82,
+        "fin": 113.04
+       },
+       {
+        "t": "your",
+        "ini": 113.1,
+        "fin": 113.2
+       },
+       {
+        "t": "smile",
+        "ini": 113.32,
+        "fin": 113.66
+       },
+       {
+        "t": "and",
+        "ini": 113.96,
+        "fin": 114.16
+       },
+       {
+        "t": "your",
+        "ini": 114.24,
+        "fin": 114.4
+       },
+       {
+        "t": "dancing",
+        "ini": 114.48,
+        "fin": 114.92
+       },
+       {
+        "t": "socks!",
+        "ini": 115.04,
+        "fin": 115.5
+       }
+      ],
+      "trad": "¡Por la tarde! ¡Trae tu sonrisa y tus calcetines de baile!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "On Saturday, at five o'clock, in the afternoon,",
+      "ini": 115.9,
+      "fin": 119.94,
+      "palabras": [
+       {
+        "t": "On",
+        "ini": 115.9,
+        "fin": 116.04
+       },
+       {
+        "t": "Saturday,",
+        "ini": 116.14,
+        "fin": 116.82
+       },
+       {
+        "t": "at",
+        "ini": 117.0,
+        "fin": 117.16
+       },
+       {
+        "t": "five",
+        "ini": 117.28,
+        "fin": 117.52
+       },
+       {
+        "t": "o'clock,",
+        "ini": 117.58,
+        "fin": 117.98
+       },
+       {
+        "t": "in",
+        "ini": 118.42,
+        "fin": 118.56
+       },
+       {
+        "t": "the",
+        "ini": 118.68,
+        "fin": 118.88
+       },
+       {
+        "t": "afternoon,",
+        "ini": 119.0,
+        "fin": 119.94
+       }
+      ],
+      "trad": "El sábado, a las cinco, por la tarde,"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "come to my party, come on time, we're dancing very soon!",
+      "ini": 120.32,
+      "fin": 124.36,
+      "palabras": [
+       {
+        "t": "come",
+        "ini": 120.32,
+        "fin": 120.5
+       },
+       {
+        "t": "to",
+        "ini": 120.6,
+        "fin": 120.7
+       },
+       {
+        "t": "my",
+        "ini": 120.88,
+        "fin": 121.04
+       },
+       {
+        "t": "party,",
+        "ini": 121.16,
+        "fin": 121.52
+       },
+       {
+        "t": "come",
+        "ini": 121.7,
+        "fin": 121.98
+       },
+       {
+        "t": "on",
+        "ini": 122.04,
+        "fin": 122.14
+       },
+       {
+        "t": "time,",
+        "ini": 122.26,
+        "fin": 122.48
+       },
+       {
+        "t": "we're",
+        "ini": 122.56,
+        "fin": 122.74
+       },
+       {
+        "t": "dancing",
+        "ini": 122.82,
+        "fin": 123.28
+       },
+       {
+        "t": "very",
+        "ini": 123.4,
+        "fin": 123.74
+       },
+       {
+        "t": "soon!",
+        "ini": 123.94,
+        "fin": 124.36
+       }
+      ],
+      "trad": "¡ven a mi fiesta, ven puntual, vamos a bailar muy pronto!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "When's the party? — On Saturday! What time? — At five o'clock!",
+      "ini": 124.76,
+      "fin": 128.54,
+      "palabras": [
+       {
+        "t": "When's",
+        "ini": 124.76,
+        "fin": 125.0
+       },
+       {
+        "t": "the",
+        "ini": 125.06,
+        "fin": 125.14
+       },
+       {
+        "t": "party?",
+        "ini": 125.3,
+        "fin": 125.78
+       },
+       {
+        "t": "—",
+        "ini": 125.86,
+        "fin": 125.86
+       },
+       {
+        "t": "On",
+        "ini": 125.88,
+        "fin": 126.02
+       },
+       {
+        "t": "Saturday!",
+        "ini": 126.16,
+        "fin": 126.82
+       },
+       {
+        "t": "What",
+        "ini": 126.98,
+        "fin": 127.14
+       },
+       {
+        "t": "time?",
+        "ini": 127.26,
+        "fin": 127.5
+       },
+       {
+        "t": "—",
+        "ini": 127.56,
+        "fin": 127.56
+       },
+       {
+        "t": "At",
+        "ini": 127.58,
+        "fin": 127.74
+       },
+       {
+        "t": "five",
+        "ini": 127.82,
+        "fin": 128.1
+       },
+       {
+        "t": "o'clock!",
+        "ini": 128.14,
+        "fin": 128.54
+       }
+      ],
+      "trad": "¿Cuándo es la fiesta? — ¡El sábado! ¿A qué hora? — ¡A las cinco!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "In the afternoon! Bring your smile and your dancing socks!",
+      "ini": 129.22,
+      "fin": 133.28,
+      "palabras": [
+       {
+        "t": "In",
+        "ini": 129.22,
+        "fin": 129.3
+       },
+       {
+        "t": "the",
+        "ini": 129.36,
+        "fin": 129.46
+       },
+       {
+        "t": "afternoon!",
+        "ini": 129.54,
+        "fin": 130.48
+       },
+       {
+        "t": "Bring",
+        "ini": 130.58,
+        "fin": 130.82
+       },
+       {
+        "t": "your",
+        "ini": 130.88,
+        "fin": 130.96
+       },
+       {
+        "t": "smile",
+        "ini": 131.1,
+        "fin": 131.46
+       },
+       {
+        "t": "and",
+        "ini": 131.74,
+        "fin": 131.92
+       },
+       {
+        "t": "your",
+        "ini": 132.02,
+        "fin": 132.18
+       },
+       {
+        "t": "dancing",
+        "ini": 132.26,
+        "fin": 132.7
+       },
+       {
+        "t": "socks!",
+        "ini": 132.82,
+        "fin": 133.28
+       }
+      ],
+      "trad": "¡Por la tarde! ¡Trae tu sonrisa y tus calcetines de baile!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "On Saturday, at five o'clock, in the afternoon,",
+      "ini": 133.68,
+      "fin": 137.7,
+      "palabras": [
+       {
+        "t": "On",
+        "ini": 133.68,
+        "fin": 133.8
+       },
+       {
+        "t": "Saturday,",
+        "ini": 133.9,
+        "fin": 134.6
+       },
+       {
+        "t": "at",
+        "ini": 134.78,
+        "fin": 134.92
+       },
+       {
+        "t": "five",
+        "ini": 135.04,
+        "fin": 135.3
+       },
+       {
+        "t": "o'clock,",
+        "ini": 135.36,
+        "fin": 135.76
+       },
+       {
+        "t": "in",
+        "ini": 136.2,
+        "fin": 136.36
+       },
+       {
+        "t": "the",
+        "ini": 136.46,
+        "fin": 136.66
+       },
+       {
+        "t": "afternoon,",
+        "ini": 136.78,
+        "fin": 137.7
+       }
+      ],
+      "trad": "El sábado, a las cinco, por la tarde,"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "come to my party, come on time, we're dancing very soon!",
+      "ini": 138.08,
+      "fin": 142.22,
+      "palabras": [
+       {
+        "t": "come",
+        "ini": 138.08,
+        "fin": 138.28
+       },
+       {
+        "t": "to",
+        "ini": 138.36,
+        "fin": 138.48
+       },
+       {
+        "t": "my",
+        "ini": 138.66,
+        "fin": 138.8
+       },
+       {
+        "t": "party,",
+        "ini": 138.9,
+        "fin": 139.3
+       },
+       {
+        "t": "come",
+        "ini": 139.5,
+        "fin": 139.76
+       },
+       {
+        "t": "on",
+        "ini": 139.82,
+        "fin": 139.92
+       },
+       {
+        "t": "time,",
+        "ini": 140.02,
+        "fin": 140.24
+       },
+       {
+        "t": "we're",
+        "ini": 140.32,
+        "fin": 140.52
+       },
+       {
+        "t": "dancing",
+        "ini": 140.58,
+        "fin": 141.06
+       },
+       {
+        "t": "very",
+        "ini": 141.18,
+        "fin": 141.52
+       },
+       {
+        "t": "soon!",
+        "ini": 141.7,
+        "fin": 142.22
+       }
+      ],
+      "trad": "¡ven a mi fiesta, ven puntual, vamos a bailar muy pronto!"
+     },
+     {
+      "seccion": "Outro",
+      "texto": "— Grandpa, next year my party's on December twelfth! — Perfect! I'll come on the eleventh!",
+      "ini": 142.22,
+      "fin": 148.06,
+      "palabras": [
+       {
+        "t": "—",
+        "ini": 142.22,
+        "fin": 142.22
+       },
+       {
+        "t": "Grandpa,",
+        "ini": 142.52,
+        "fin": 142.98
+       },
+       {
+        "t": "next",
+        "ini": 143.94,
+        "fin": 144.14
+       },
+       {
+        "t": "year",
+        "ini": 144.2,
+        "fin": 144.3
+       },
+       {
+        "t": "my",
+        "ini": 144.34,
+        "fin": 144.48
+       },
+       {
+        "t": "party's",
+        "ini": 144.54,
+        "fin": 144.82
+       },
+       {
+        "t": "on",
+        "ini": 144.86,
+        "fin": 144.96
+       },
+       {
+        "t": "December",
+        "ini": 145.0,
+        "fin": 145.36
+       },
+       {
+        "t": "twelfth!",
+        "ini": 145.44,
+        "fin": 145.84
+       },
+       {
+        "t": "—",
+        "ini": 146.1,
+        "fin": 146.1
+       },
+       {
+        "t": "Perfect!",
+        "ini": 146.16,
+        "fin": 146.76
+       },
+       {
+        "t": "I'll",
+        "ini": 147.26,
+        "fin": 147.36
+       },
+       {
+        "t": "come",
+        "ini": 147.4,
+        "fin": 147.5
+       },
+       {
+        "t": "on",
+        "ini": 147.54,
+        "fin": 147.6
+       },
+       {
+        "t": "the",
+        "ini": 147.64,
+        "fin": 147.7
+       },
+       {
+        "t": "eleventh!",
+        "ini": 147.74,
+        "fin": 148.06
+       }
+      ],
+      "trad": "— Abuelo, ¡el año que viene mi fiesta es el doce de diciembre! — ¡Perfecto! ¡Vendré el once!"
+     }
+    ],
+    "duracion": 151.03
+   },
+   "es": {
+    "lineas": [
+     {
+      "seccion": "Chorus",
+      "texto": "¿Cuándo es la fiesta? —¡El sábado! ¿A qué hora? —¡A las cinco!",
+      "ini": 0.0,
+      "fin": 4.3,
+      "palabras": [
+       {
+        "t": "¿Cuándo",
+        "ini": 0.0,
+        "fin": 0.26
+       },
+       {
+        "t": "es",
+        "ini": 0.3,
+        "fin": 0.4
+       },
+       {
+        "t": "la",
+        "ini": 0.44,
+        "fin": 0.52
+       },
+       {
+        "t": "fiesta?",
+        "ini": 0.58,
+        "fin": 1.06
+       },
+       {
+        "t": "—¡El",
+        "ini": 1.38,
+        "fin": 1.46
+       },
+       {
+        "t": "sábado!",
+        "ini": 1.52,
+        "fin": 1.9
+       },
+       {
+        "t": "¿A",
+        "ini": 2.26,
+        "fin": 2.36
+       },
+       {
+        "t": "qué",
+        "ini": 2.64,
+        "fin": 2.78
+       },
+       {
+        "t": "hora?",
+        "ini": 2.86,
+        "fin": 3.28
+       },
+       {
+        "t": "—¡A",
+        "ini": 3.62,
+        "fin": 3.7
+       },
+       {
+        "t": "las",
+        "ini": 3.74,
+        "fin": 3.84
+       },
+       {
+        "t": "cinco!",
+        "ini": 3.92,
+        "fin": 4.3
+       }
+      ],
+      "trad": "When's the party? —On Saturday! What time? —At five o'clock!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¡Por la tarde! ¡Trae tu sonrisa y calcetines de bailar!",
+      "ini": 4.62,
+      "fin": 8.68,
+      "palabras": [
+       {
+        "t": "¡Por",
+        "ini": 4.62,
+        "fin": 4.82
+       },
+       {
+        "t": "la",
+        "ini": 4.86,
+        "fin": 4.96
+       },
+       {
+        "t": "tarde!",
+        "ini": 5.04,
+        "fin": 5.46
+       },
+       {
+        "t": "¡Trae",
+        "ini": 5.54,
+        "fin": 5.7
+       },
+       {
+        "t": "tu",
+        "ini": 5.74,
+        "fin": 5.84
+       },
+       {
+        "t": "sonrisa",
+        "ini": 5.96,
+        "fin": 6.52
+       },
+       {
+        "t": "y",
+        "ini": 6.56,
+        "fin": 6.6
+       },
+       {
+        "t": "calcetines",
+        "ini": 6.7,
+        "fin": 7.74
+       },
+       {
+        "t": "de",
+        "ini": 7.82,
+        "fin": 8.02
+       },
+       {
+        "t": "bailar!",
+        "ini": 8.08,
+        "fin": 8.68
+       }
+      ],
+      "trad": "In the afternoon! Bring your smile and dancing socks!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "El sábado, a las cinco, por la tarde,",
+      "ini": 8.92,
+      "fin": 12.18,
+      "palabras": [
+       {
+        "t": "El",
+        "ini": 8.92,
+        "fin": 9.02
+       },
+       {
+        "t": "sábado,",
+        "ini": 9.1,
+        "fin": 9.94
+       },
+       {
+        "t": "a",
+        "ini": 10.32,
+        "fin": 10.36
+       },
+       {
+        "t": "las",
+        "ini": 10.42,
+        "fin": 10.54
+       },
+       {
+        "t": "cinco,",
+        "ini": 10.6,
+        "fin": 10.96
+       },
+       {
+        "t": "por",
+        "ini": 11.16,
+        "fin": 11.48
+       },
+       {
+        "t": "la",
+        "ini": 11.54,
+        "fin": 11.62
+       },
+       {
+        "t": "tarde,",
+        "ini": 11.7,
+        "fin": 12.18
+       }
+      ],
+      "trad": "On Saturday, at five o'clock, in the afternoon,"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "ven a mi fiesta, ven puntual, ¡que pronto vamos a bailar!",
+      "ini": 13.36,
+      "fin": 17.64,
+      "palabras": [
+       {
+        "t": "ven",
+        "ini": 13.36,
+        "fin": 13.54
+       },
+       {
+        "t": "a",
+        "ini": 13.6,
+        "fin": 13.7
+       },
+       {
+        "t": "mi",
+        "ini": 13.74,
+        "fin": 13.86
+       },
+       {
+        "t": "fiesta,",
+        "ini": 13.9,
+        "fin": 14.36
+       },
+       {
+        "t": "ven",
+        "ini": 14.46,
+        "fin": 14.58
+       },
+       {
+        "t": "puntual,",
+        "ini": 14.66,
+        "fin": 15.28
+       },
+       {
+        "t": "¡que",
+        "ini": 15.54,
+        "fin": 15.68
+       },
+       {
+        "t": "pronto",
+        "ini": 15.74,
+        "fin": 16.1
+       },
+       {
+        "t": "vamos",
+        "ini": 16.16,
+        "fin": 16.66
+       },
+       {
+        "t": "a",
+        "ini": 16.72,
+        "fin": 16.92
+       },
+       {
+        "t": "bailar!",
+        "ini": 16.96,
+        "fin": 17.64
+       }
+      ],
+      "trad": "come to my party, come on time, soon we're going to dance!"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "¡Mi cumple es en diciembre, el día doce, y cumplo nueve!",
+      "ini": 17.64,
+      "fin": 22.08,
+      "palabras": [
+       {
+        "t": "¡Mi",
+        "ini": 17.64,
+        "fin": 18.02
+       },
+       {
+        "t": "cumple",
+        "ini": 18.06,
+        "fin": 18.24
+       },
+       {
+        "t": "es",
+        "ini": 18.28,
+        "fin": 18.38
+       },
+       {
+        "t": "en",
+        "ini": 18.44,
+        "fin": 18.58
+       },
+       {
+        "t": "diciembre,",
+        "ini": 18.66,
+        "fin": 19.92
+       },
+       {
+        "t": "el",
+        "ini": 20.18,
+        "fin": 20.26
+       },
+       {
+        "t": "día",
+        "ini": 20.32,
+        "fin": 20.52
+       },
+       {
+        "t": "doce,",
+        "ini": 20.58,
+        "fin": 21.04
+       },
+       {
+        "t": "y",
+        "ini": 21.3,
+        "fin": 21.34
+       },
+       {
+        "t": "cumplo",
+        "ini": 21.4,
+        "fin": 21.64
+       },
+       {
+        "t": "nueve!",
+        "ini": 21.72,
+        "fin": 22.08
+       }
+      ],
+      "trad": "My birthday is in December, on the twelfth, and I'm turning nine!"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "Hice diez invitaciones, purpurina, pegatinas, ¡qué monas!",
+      "ini": 22.24,
+      "fin": 26.66,
+      "palabras": [
+       {
+        "t": "Hice",
+        "ini": 22.24,
+        "fin": 22.44
+       },
+       {
+        "t": "diez",
+        "ini": 22.48,
+        "fin": 22.64
+       },
+       {
+        "t": "invitaciones,",
+        "ini": 22.7,
+        "fin": 23.8
+       },
+       {
+        "t": "purpurina,",
+        "ini": 23.94,
+        "fin": 24.64
+       },
+       {
+        "t": "pegatinas,",
+        "ini": 24.72,
+        "fin": 25.64
+       },
+       {
+        "t": "¡qué",
+        "ini": 25.8,
+        "fin": 25.98
+       },
+       {
+        "t": "monas!",
+        "ini": 26.16,
+        "fin": 26.66
+       }
+      ],
+      "trad": "I made ten invitations, glitter, stickers, how cute!"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "Pero las dejé en el jardín, y por la noche llovió y llovió…",
+      "ini": 26.84,
+      "fin": 30.82,
+      "palabras": [
+       {
+        "t": "Pero",
+        "ini": 26.84,
+        "fin": 27.04
+       },
+       {
+        "t": "las",
+        "ini": 27.08,
+        "fin": 27.22
+       },
+       {
+        "t": "dejé",
+        "ini": 27.28,
+        "fin": 27.64
+       },
+       {
+        "t": "en",
+        "ini": 27.72,
+        "fin": 27.82
+       },
+       {
+        "t": "el",
+        "ini": 27.88,
+        "fin": 27.98
+       },
+       {
+        "t": "jardín,",
+        "ini": 28.1,
+        "fin": 28.6
+       },
+       {
+        "t": "y",
+        "ini": 29.06,
+        "fin": 29.1
+       },
+       {
+        "t": "por",
+        "ini": 29.18,
+        "fin": 29.28
+       },
+       {
+        "t": "la",
+        "ini": 29.32,
+        "fin": 29.4
+       },
+       {
+        "t": "noche",
+        "ini": 29.46,
+        "fin": 29.88
+       },
+       {
+        "t": "llovió",
+        "ini": 29.98,
+        "fin": 30.3
+       },
+       {
+        "t": "y",
+        "ini": 30.34,
+        "fin": 30.38
+       },
+       {
+        "t": "llovió…",
+        "ini": 30.42,
+        "fin": 30.82
+       }
+      ],
+      "trad": "But I left them in the garden, and at night it rained and rained…"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "¡y por la mañana, días y horas, mojados y manchados!",
+      "ini": 30.82,
+      "fin": 35.24,
+      "palabras": [
+       {
+        "t": "¡y",
+        "ini": 30.82,
+        "fin": 31.2
+       },
+       {
+        "t": "por",
+        "ini": 31.26,
+        "fin": 31.36
+       },
+       {
+        "t": "la",
+        "ini": 31.4,
+        "fin": 31.48
+       },
+       {
+        "t": "mañana,",
+        "ini": 31.54,
+        "fin": 32.14
+       },
+       {
+        "t": "días",
+        "ini": 32.28,
+        "fin": 32.64
+       },
+       {
+        "t": "y",
+        "ini": 32.72,
+        "fin": 32.78
+       },
+       {
+        "t": "horas,",
+        "ini": 32.84,
+        "fin": 33.28
+       },
+       {
+        "t": "mojados",
+        "ini": 33.36,
+        "fin": 33.92
+       },
+       {
+        "t": "y",
+        "ini": 33.98,
+        "fin": 34.12
+       },
+       {
+        "t": "manchados!",
+        "ini": 34.18,
+        "fin": 35.24
+       }
+      ],
+      "trad": "and in the morning, days and hours, wet and stained!"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "El viernes, a las siete de la mañana: ¡din-don! ¡El abuelo Juan,",
+      "ini": 35.74,
+      "fin": 39.96,
+      "palabras": [
+       {
+        "t": "El",
+        "ini": 35.74,
+        "fin": 35.8
+       },
+       {
+        "t": "viernes,",
+        "ini": 35.84,
+        "fin": 36.14
+       },
+       {
+        "t": "a",
+        "ini": 36.22,
+        "fin": 36.32
+       },
+       {
+        "t": "las",
+        "ini": 36.4,
+        "fin": 36.6
+       },
+       {
+        "t": "siete",
+        "ini": 36.66,
+        "fin": 37.04
+       },
+       {
+        "t": "de",
+        "ini": 37.08,
+        "fin": 37.18
+       },
+       {
+        "t": "la",
+        "ini": 37.24,
+        "fin": 37.32
+       },
+       {
+        "t": "mañana:",
+        "ini": 37.48,
+        "fin": 38.0
+       },
+       {
+        "t": "¡din-don!",
+        "ini": 38.06,
+        "fin": 39.16
+       },
+       {
+        "t": "¡El",
+        "ini": 39.18,
+        "fin": 39.34
+       },
+       {
+        "t": "abuelo",
+        "ini": 39.4,
+        "fin": 39.68
+       },
+       {
+        "t": "Juan,",
+        "ini": 39.72,
+        "fin": 39.96
+       }
+      ],
+      "trad": "On Friday, at seven in the morning: ding-dong! Grandpa Juan,"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "con tarta y en pijama: «¡Feliz cumple! ¿Y la diversión?»",
+      "ini": 40.14,
+      "fin": 44.32,
+      "palabras": [
+       {
+        "t": "con",
+        "ini": 40.14,
+        "fin": 40.24
+       },
+       {
+        "t": "tarta",
+        "ini": 40.28,
+        "fin": 40.52
+       },
+       {
+        "t": "y",
+        "ini": 40.56,
+        "fin": 40.6
+       },
+       {
+        "t": "en",
+        "ini": 40.64,
+        "fin": 40.78
+       },
+       {
+        "t": "pijama:",
+        "ini": 40.84,
+        "fin": 41.5
+       },
+       {
+        "t": "«¡Feliz",
+        "ini": 41.64,
+        "fin": 42.14
+       },
+       {
+        "t": "cumple!",
+        "ini": 42.22,
+        "fin": 42.64
+       },
+       {
+        "t": "¿Y",
+        "ini": 42.64,
+        "fin": 43.44
+       },
+       {
+        "t": "la",
+        "ini": 43.48,
+        "fin": 43.58
+       },
+       {
+        "t": "diversión?»",
+        "ini": 43.62,
+        "fin": 44.32
+       }
+      ],
+      "trad": "with a cake and in his pajamas: «Happy birthday! So where's the fun?»"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "Y a medianoche: ¡din-don! El payaso, con bocina y un globo.",
+      "ini": 44.62,
+      "fin": 48.82,
+      "palabras": [
+       {
+        "t": "Y",
+        "ini": 44.62,
+        "fin": 44.64
+       },
+       {
+        "t": "a",
+        "ini": 44.66,
+        "fin": 44.7
+       },
+       {
+        "t": "medianoche:",
+        "ini": 44.74,
+        "fin": 45.48
+       },
+       {
+        "t": "¡din-don!",
+        "ini": 45.82,
+        "fin": 46.32
+       },
+       {
+        "t": "El",
+        "ini": 46.7,
+        "fin": 46.76
+       },
+       {
+        "t": "payaso,",
+        "ini": 46.82,
+        "fin": 47.16
+       },
+       {
+        "t": "con",
+        "ini": 47.24,
+        "fin": 47.42
+       },
+       {
+        "t": "bocina",
+        "ini": 47.5,
+        "fin": 48.14
+       },
+       {
+        "t": "y",
+        "ini": 48.2,
+        "fin": 48.24
+       },
+       {
+        "t": "un",
+        "ini": 48.28,
+        "fin": 48.34
+       },
+       {
+        "t": "globo.",
+        "ini": 48.36,
+        "fin": 48.82
+       }
+      ],
+      "trad": "And at midnight: ding-dong! The clown, with a horn and a balloon."
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "—¡Por la noche no! ¡Por la tarde! —¡Uy, lo leí a la luz de la luna!",
+      "ini": 49.14,
+      "fin": 53.02,
+      "palabras": [
+       {
+        "t": "—¡Por",
+        "ini": 49.14,
+        "fin": 49.28
+       },
+       {
+        "t": "la",
+        "ini": 49.32,
+        "fin": 49.4
+       },
+       {
+        "t": "noche",
+        "ini": 49.44,
+        "fin": 49.7
+       },
+       {
+        "t": "no!",
+        "ini": 49.76,
+        "fin": 49.92
+       },
+       {
+        "t": "¡Por",
+        "ini": 50.18,
+        "fin": 50.38
+       },
+       {
+        "t": "la",
+        "ini": 50.42,
+        "fin": 50.52
+       },
+       {
+        "t": "tarde!",
+        "ini": 50.6,
+        "fin": 51.04
+       },
+       {
+        "t": "—¡Uy,",
+        "ini": 51.26,
+        "fin": 51.38
+       },
+       {
+        "t": "lo",
+        "ini": 51.42,
+        "fin": 51.48
+       },
+       {
+        "t": "leí",
+        "ini": 51.54,
+        "fin": 51.8
+       },
+       {
+        "t": "a",
+        "ini": 51.96,
+        "fin": 52.04
+       },
+       {
+        "t": "la",
+        "ini": 52.08,
+        "fin": 52.14
+       },
+       {
+        "t": "luz",
+        "ini": 52.2,
+        "fin": 52.34
+       },
+       {
+        "t": "de",
+        "ini": 52.38,
+        "fin": 52.46
+       },
+       {
+        "t": "la",
+        "ini": 52.5,
+        "fin": 52.56
+       },
+       {
+        "t": "luna!",
+        "ini": 52.62,
+        "fin": 53.02
+       }
+      ],
+      "trad": "—Not at night! In the afternoon! —Oops, I read it by the light of the moon!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¿Cuándo es la fiesta? —¡El sábado! ¿A qué hora? —¡A las cinco!",
+      "ini": 53.34,
+      "fin": 57.62,
+      "palabras": [
+       {
+        "t": "¿Cuándo",
+        "ini": 53.34,
+        "fin": 53.6
+       },
+       {
+        "t": "es",
+        "ini": 53.62,
+        "fin": 53.74
+       },
+       {
+        "t": "la",
+        "ini": 53.76,
+        "fin": 53.84
+       },
+       {
+        "t": "fiesta?",
+        "ini": 53.92,
+        "fin": 54.3
+       },
+       {
+        "t": "—¡El",
+        "ini": 54.7,
+        "fin": 54.8
+       },
+       {
+        "t": "sábado!",
+        "ini": 54.86,
+        "fin": 55.22
+       },
+       {
+        "t": "¿A",
+        "ini": 55.58,
+        "fin": 55.68
+       },
+       {
+        "t": "qué",
+        "ini": 55.98,
+        "fin": 56.1
+       },
+       {
+        "t": "hora?",
+        "ini": 56.16,
+        "fin": 56.58
+       },
+       {
+        "t": "—¡A",
+        "ini": 56.94,
+        "fin": 57.02
+       },
+       {
+        "t": "las",
+        "ini": 57.06,
+        "fin": 57.18
+       },
+       {
+        "t": "cinco!",
+        "ini": 57.26,
+        "fin": 57.62
+       }
+      ],
+      "trad": "When's the party? —On Saturday! What time? —At five o'clock!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¡Por la tarde! ¡Trae tu sonrisa y calcetines de bailar!",
+      "ini": 57.94,
+      "fin": 62.0,
+      "palabras": [
+       {
+        "t": "¡Por",
+        "ini": 57.94,
+        "fin": 58.16
+       },
+       {
+        "t": "la",
+        "ini": 58.2,
+        "fin": 58.28
+       },
+       {
+        "t": "tarde!",
+        "ini": 58.36,
+        "fin": 58.8
+       },
+       {
+        "t": "¡Trae",
+        "ini": 58.88,
+        "fin": 59.04
+       },
+       {
+        "t": "tu",
+        "ini": 59.08,
+        "fin": 59.18
+       },
+       {
+        "t": "sonrisa",
+        "ini": 59.3,
+        "fin": 59.86
+       },
+       {
+        "t": "y",
+        "ini": 59.88,
+        "fin": 59.94
+       },
+       {
+        "t": "calcetines",
+        "ini": 60.04,
+        "fin": 61.08
+       },
+       {
+        "t": "de",
+        "ini": 61.14,
+        "fin": 61.36
+       },
+       {
+        "t": "bailar!",
+        "ini": 61.42,
+        "fin": 62.0
+       }
+      ],
+      "trad": "In the afternoon! Bring your smile and dancing socks!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "El sábado, a las cinco, por la tarde,",
+      "ini": 62.24,
+      "fin": 65.52,
+      "palabras": [
+       {
+        "t": "El",
+        "ini": 62.24,
+        "fin": 62.34
+       },
+       {
+        "t": "sábado,",
+        "ini": 62.42,
+        "fin": 63.3
+       },
+       {
+        "t": "a",
+        "ini": 63.64,
+        "fin": 63.7
+       },
+       {
+        "t": "las",
+        "ini": 63.76,
+        "fin": 63.88
+       },
+       {
+        "t": "cinco,",
+        "ini": 63.94,
+        "fin": 64.3
+       },
+       {
+        "t": "por",
+        "ini": 64.48,
+        "fin": 64.8
+       },
+       {
+        "t": "la",
+        "ini": 64.86,
+        "fin": 64.96
+       },
+       {
+        "t": "tarde,",
+        "ini": 65.04,
+        "fin": 65.52
+       }
+      ],
+      "trad": "On Saturday, at five o'clock, in the afternoon,"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "ven a mi fiesta, ven puntual, ¡que pronto vamos a bailar!",
+      "ini": 66.7,
+      "fin": 70.92,
+      "palabras": [
+       {
+        "t": "ven",
+        "ini": 66.7,
+        "fin": 66.88
+       },
+       {
+        "t": "a",
+        "ini": 66.92,
+        "fin": 67.02
+       },
+       {
+        "t": "mi",
+        "ini": 67.08,
+        "fin": 67.18
+       },
+       {
+        "t": "fiesta,",
+        "ini": 67.24,
+        "fin": 67.64
+       },
+       {
+        "t": "ven",
+        "ini": 67.8,
+        "fin": 67.92
+       },
+       {
+        "t": "puntual,",
+        "ini": 68.0,
+        "fin": 68.62
+       },
+       {
+        "t": "¡que",
+        "ini": 68.88,
+        "fin": 69.0
+       },
+       {
+        "t": "pronto",
+        "ini": 69.06,
+        "fin": 69.44
+       },
+       {
+        "t": "vamos",
+        "ini": 69.5,
+        "fin": 70.0
+       },
+       {
+        "t": "a",
+        "ini": 70.06,
+        "fin": 70.24
+       },
+       {
+        "t": "bailar!",
+        "ini": 70.32,
+        "fin": 70.92
+       }
+      ],
+      "trad": "come to my party, come on time, soon we're going to dance!"
+     },
+     {
+      "seccion": "Bridge",
+      "texto": "¿Qué día? ¡El lunes! ¡El viernes! ¡El día de mi cumple, el doce!",
+      "ini": 71.28,
+      "fin": 75.26,
+      "palabras": [
+       {
+        "t": "¿Qué",
+        "ini": 71.28,
+        "fin": 71.4
+       },
+       {
+        "t": "día?",
+        "ini": 71.44,
+        "fin": 71.58
+       },
+       {
+        "t": "¡El",
+        "ini": 71.58,
+        "fin": 71.68
+       },
+       {
+        "t": "lunes!",
+        "ini": 71.72,
+        "fin": 72.3
+       },
+       {
+        "t": "¡El",
+        "ini": 72.52,
+        "fin": 72.7
+       },
+       {
+        "t": "viernes!",
+        "ini": 72.78,
+        "fin": 73.16
+       },
+       {
+        "t": "¡El",
+        "ini": 73.22,
+        "fin": 73.3
+       },
+       {
+        "t": "día",
+        "ini": 73.38,
+        "fin": 73.58
+       },
+       {
+        "t": "de",
+        "ini": 73.64,
+        "fin": 73.72
+       },
+       {
+        "t": "mi",
+        "ini": 73.76,
+        "fin": 73.84
+       },
+       {
+        "t": "cumple,",
+        "ini": 73.92,
+        "fin": 74.36
+       },
+       {
+        "t": "el",
+        "ini": 74.78,
+        "fin": 74.92
+       },
+       {
+        "t": "doce!",
+        "ini": 75.0,
+        "fin": 75.26
+       }
+      ],
+      "trad": "What day? On Monday! On Friday! On my birthday, on the twelfth!"
+     },
+     {
+      "seccion": "Bridge",
+      "texto": "¿A qué hora? ¡A las siete! ¡A medianoche! ¡A las cinco, a las cinco!",
+      "ini": 75.28,
+      "fin": 79.86,
+      "palabras": [
+       {
+        "t": "¿A",
+        "ini": 75.28,
+        "fin": 75.36
+       },
+       {
+        "t": "qué",
+        "ini": 75.42,
+        "fin": 75.54
+       },
+       {
+        "t": "hora?",
+        "ini": 75.6,
+        "fin": 75.82
+       },
+       {
+        "t": "¡A",
+        "ini": 75.86,
+        "fin": 75.92
+       },
+       {
+        "t": "las",
+        "ini": 75.96,
+        "fin": 76.08
+       },
+       {
+        "t": "siete!",
+        "ini": 76.16,
+        "fin": 76.52
+       },
+       {
+        "t": "¡A",
+        "ini": 76.82,
+        "fin": 76.88
+       },
+       {
+        "t": "medianoche!",
+        "ini": 76.94,
+        "fin": 77.64
+       },
+       {
+        "t": "¡A",
+        "ini": 77.64,
+        "fin": 78.12
+       },
+       {
+        "t": "las",
+        "ini": 78.18,
+        "fin": 78.3
+       },
+       {
+        "t": "cinco,",
+        "ini": 78.36,
+        "fin": 78.72
+       },
+       {
+        "t": "a",
+        "ini": 79.18,
+        "fin": 79.24
+       },
+       {
+        "t": "las",
+        "ini": 79.28,
+        "fin": 79.42
+       },
+       {
+        "t": "cinco!",
+        "ini": 79.48,
+        "fin": 79.86
+       }
+      ],
+      "trad": "What time? At seven! At midnight! At five, at five!"
+     },
+     {
+      "seccion": "Bridge",
+      "texto": "¿Qué mes? ¡En marzo! ¡En diciembre! Y por la mañana también,",
+      "ini": 79.86,
+      "fin": 84.16,
+      "palabras": [
+       {
+        "t": "¿Qué",
+        "ini": 79.86,
+        "fin": 80.26
+       },
+       {
+        "t": "mes?",
+        "ini": 80.3,
+        "fin": 80.42
+       },
+       {
+        "t": "¡En",
+        "ini": 80.44,
+        "fin": 80.54
+       },
+       {
+        "t": "marzo!",
+        "ini": 80.6,
+        "fin": 81.04
+       },
+       {
+        "t": "¡En",
+        "ini": 81.32,
+        "fin": 81.48
+       },
+       {
+        "t": "diciembre!",
+        "ini": 81.52,
+        "fin": 82.08
+       },
+       {
+        "t": "Y",
+        "ini": 82.26,
+        "fin": 82.3
+       },
+       {
+        "t": "por",
+        "ini": 82.36,
+        "fin": 82.48
+       },
+       {
+        "t": "la",
+        "ini": 82.52,
+        "fin": 82.62
+       },
+       {
+        "t": "mañana",
+        "ini": 82.8,
+        "fin": 83.5
+       },
+       {
+        "t": "también,",
+        "ini": 83.62,
+        "fin": 84.16
+       }
+      ],
+      "trad": "What month? In March! In December! And in the morning too,"
+     },
+     {
+      "seccion": "Bridge",
+      "texto": "por la tarde… ¡y por la noche! Ya lo sé yo, ¡y tú también!",
+      "ini": 84.72,
+      "fin": 88.68,
+      "palabras": [
+       {
+        "t": "por",
+        "ini": 84.72,
+        "fin": 84.84
+       },
+       {
+        "t": "la",
+        "ini": 84.88,
+        "fin": 84.96
+       },
+       {
+        "t": "tarde…",
+        "ini": 85.04,
+        "fin": 85.48
+       },
+       {
+        "t": "¡y",
+        "ini": 85.76,
+        "fin": 85.78
+       },
+       {
+        "t": "por",
+        "ini": 85.78,
+        "fin": 85.94
+       },
+       {
+        "t": "la",
+        "ini": 85.98,
+        "fin": 86.08
+       },
+       {
+        "t": "noche!",
+        "ini": 86.14,
+        "fin": 86.52
+       },
+       {
+        "t": "Ya",
+        "ini": 86.68,
+        "fin": 86.8
+       },
+       {
+        "t": "lo",
+        "ini": 86.84,
+        "fin": 86.96
+       },
+       {
+        "t": "sé",
+        "ini": 87.06,
+        "fin": 87.2
+       },
+       {
+        "t": "yo,",
+        "ini": 87.26,
+        "fin": 87.4
+       },
+       {
+        "t": "¡y",
+        "ini": 87.64,
+        "fin": 87.72
+       },
+       {
+        "t": "tú",
+        "ini": 87.8,
+        "fin": 87.94
+       },
+       {
+        "t": "también!",
+        "ini": 88.06,
+        "fin": 88.68
+       }
+      ],
+      "trad": "in the afternoon… and at night! Now I know it, and so do you!"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "El sábado, a las cinco, la casa en silencio… no vino nadie.",
+      "ini": 89.08,
+      "fin": 92.62,
+      "palabras": [
+       {
+        "t": "El",
+        "ini": 89.08,
+        "fin": 89.14
+       },
+       {
+        "t": "sábado,",
+        "ini": 89.2,
+        "fin": 89.54
+       },
+       {
+        "t": "a",
+        "ini": 89.6,
+        "fin": 89.66
+       },
+       {
+        "t": "las",
+        "ini": 89.72,
+        "fin": 89.92
+       },
+       {
+        "t": "cinco,",
+        "ini": 90.02,
+        "fin": 90.34
+       },
+       {
+        "t": "la",
+        "ini": 90.42,
+        "fin": 90.5
+       },
+       {
+        "t": "casa",
+        "ini": 90.58,
+        "fin": 90.8
+       },
+       {
+        "t": "en",
+        "ini": 90.84,
+        "fin": 90.94
+       },
+       {
+        "t": "silencio…",
+        "ini": 91.0,
+        "fin": 91.48
+       },
+       {
+        "t": "no",
+        "ini": 91.54,
+        "fin": 91.64
+       },
+       {
+        "t": "vino",
+        "ini": 91.7,
+        "fin": 91.94
+       },
+       {
+        "t": "nadie.",
+        "ini": 92.12,
+        "fin": 92.62
+       }
+      ],
+      "trad": "On Saturday, at five o'clock, the house was silent… nobody came."
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "Pero el abuelo llamó a todos: «¡El sábado, a las cinco!»",
+      "ini": 93.52,
+      "fin": 96.94,
+      "palabras": [
+       {
+        "t": "Pero",
+        "ini": 93.52,
+        "fin": 93.68
+       },
+       {
+        "t": "el",
+        "ini": 93.7,
+        "fin": 93.78
+       },
+       {
+        "t": "abuelo",
+        "ini": 93.82,
+        "fin": 94.34
+       },
+       {
+        "t": "llamó",
+        "ini": 94.42,
+        "fin": 94.78
+       },
+       {
+        "t": "a",
+        "ini": 94.82,
+        "fin": 94.86
+       },
+       {
+        "t": "todos:",
+        "ini": 95.0,
+        "fin": 95.5
+       },
+       {
+        "t": "«¡El",
+        "ini": 95.7,
+        "fin": 95.8
+       },
+       {
+        "t": "sábado,",
+        "ini": 95.88,
+        "fin": 96.18
+       },
+       {
+        "t": "a",
+        "ini": 96.2,
+        "fin": 96.24
+       },
+       {
+        "t": "las",
+        "ini": 96.3,
+        "fin": 96.46
+       },
+       {
+        "t": "cinco!»",
+        "ini": 96.54,
+        "fin": 96.94
+       }
+      ],
+      "trad": "But Grandpa called everyone: «On Saturday, at five!»"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "¡Din-don! El payaso, mis primos, toda mi clase y la tía Maribel,",
+      "ini": 97.5,
+      "fin": 102.0,
+      "palabras": [
+       {
+        "t": "¡Din-don!",
+        "ini": 97.5,
+        "fin": 98.04
+       },
+       {
+        "t": "El",
+        "ini": 98.1,
+        "fin": 98.18
+       },
+       {
+        "t": "payaso,",
+        "ini": 98.24,
+        "fin": 98.82
+       },
+       {
+        "t": "mis",
+        "ini": 99.18,
+        "fin": 99.36
+       },
+       {
+        "t": "primos,",
+        "ini": 99.46,
+        "fin": 99.92
+       },
+       {
+        "t": "toda",
+        "ini": 100.04,
+        "fin": 100.28
+       },
+       {
+        "t": "mi",
+        "ini": 100.4,
+        "fin": 100.5
+       },
+       {
+        "t": "clase",
+        "ini": 100.54,
+        "fin": 100.9
+       },
+       {
+        "t": "y",
+        "ini": 100.94,
+        "fin": 100.96
+       },
+       {
+        "t": "la",
+        "ini": 101.0,
+        "fin": 101.06
+       },
+       {
+        "t": "tía",
+        "ini": 101.12,
+        "fin": 101.34
+       },
+       {
+        "t": "Maribel,",
+        "ini": 101.4,
+        "fin": 102.0
+       }
+      ],
+      "trad": "Ding-dong! The clown, my cousins, my whole class and Aunt Maribel,"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "y el abuelo, ¡por fin a su hora!… pero en pijama otra vez.",
+      "ini": 102.52,
+      "fin": 106.4,
+      "palabras": [
+       {
+        "t": "y",
+        "ini": 102.52,
+        "fin": 102.56
+       },
+       {
+        "t": "el",
+        "ini": 102.58,
+        "fin": 102.66
+       },
+       {
+        "t": "abuelo,",
+        "ini": 102.72,
+        "fin": 103.06
+       },
+       {
+        "t": "¡por",
+        "ini": 103.32,
+        "fin": 103.46
+       },
+       {
+        "t": "fin",
+        "ini": 103.5,
+        "fin": 103.64
+       },
+       {
+        "t": "a",
+        "ini": 103.66,
+        "fin": 103.72
+       },
+       {
+        "t": "su",
+        "ini": 103.8,
+        "fin": 103.9
+       },
+       {
+        "t": "hora!…",
+        "ini": 103.94,
+        "fin": 104.18
+       },
+       {
+        "t": "pero",
+        "ini": 104.48,
+        "fin": 104.7
+       },
+       {
+        "t": "en",
+        "ini": 104.74,
+        "fin": 104.82
+       },
+       {
+        "t": "pijama",
+        "ini": 104.88,
+        "fin": 105.42
+       },
+       {
+        "t": "otra",
+        "ini": 105.64,
+        "fin": 105.98
+       },
+       {
+        "t": "vez.",
+        "ini": 106.12,
+        "fin": 106.4
+       }
+      ],
+      "trad": "and Grandpa, on time at last!… but in his pajamas again."
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "¿Cuándo es la fiesta? —¡El sábado! ¿A qué hora? —¡A las cinco!",
+      "ini": 106.64,
+      "fin": 111.04,
+      "palabras": [
+       {
+        "t": "¿Cuándo",
+        "ini": 106.64,
+        "fin": 106.92
+       },
+       {
+        "t": "es",
+        "ini": 106.96,
+        "fin": 107.06
+       },
+       {
+        "t": "la",
+        "ini": 107.1,
+        "fin": 107.18
+       },
+       {
+        "t": "fiesta?",
+        "ini": 107.26,
+        "fin": 107.72
+       },
+       {
+        "t": "—¡El",
+        "ini": 108.04,
+        "fin": 108.14
+       },
+       {
+        "t": "sábado!",
+        "ini": 108.2,
+        "fin": 108.56
+       },
+       {
+        "t": "¿A",
+        "ini": 108.92,
+        "fin": 109.02
+       },
+       {
+        "t": "qué",
+        "ini": 109.32,
+        "fin": 109.46
+       },
+       {
+        "t": "hora?",
+        "ini": 109.54,
+        "fin": 109.98
+       },
+       {
+        "t": "—¡A",
+        "ini": 110.28,
+        "fin": 110.38
+       },
+       {
+        "t": "las",
+        "ini": 110.42,
+        "fin": 110.52
+       },
+       {
+        "t": "cinco!",
+        "ini": 110.6,
+        "fin": 111.04
+       }
+      ],
+      "trad": "When's the party? —On Saturday! What time? —At five o'clock!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "¡Por la tarde! ¡Trae tu sonrisa y calcetines de bailar!",
+      "ini": 111.28,
+      "fin": 115.36,
+      "palabras": [
+       {
+        "t": "¡Por",
+        "ini": 111.28,
+        "fin": 111.5
+       },
+       {
+        "t": "la",
+        "ini": 111.54,
+        "fin": 111.62
+       },
+       {
+        "t": "tarde!",
+        "ini": 111.7,
+        "fin": 112.12
+       },
+       {
+        "t": "¡Trae",
+        "ini": 112.2,
+        "fin": 112.36
+       },
+       {
+        "t": "tu",
+        "ini": 112.44,
+        "fin": 112.54
+       },
+       {
+        "t": "sonrisa",
+        "ini": 112.64,
+        "fin": 113.18
+       },
+       {
+        "t": "y",
+        "ini": 113.22,
+        "fin": 113.26
+       },
+       {
+        "t": "calcetines",
+        "ini": 113.38,
+        "fin": 114.42
+       },
+       {
+        "t": "de",
+        "ini": 114.5,
+        "fin": 114.7
+       },
+       {
+        "t": "bailar!",
+        "ini": 114.76,
+        "fin": 115.36
+       }
+      ],
+      "trad": "In the afternoon! Bring your smile and dancing socks!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "El sábado, a las cinco, por la tarde,",
+      "ini": 115.58,
+      "fin": 118.86,
+      "palabras": [
+       {
+        "t": "El",
+        "ini": 115.58,
+        "fin": 115.68
+       },
+       {
+        "t": "sábado,",
+        "ini": 115.76,
+        "fin": 116.6
+       },
+       {
+        "t": "a",
+        "ini": 116.98,
+        "fin": 117.04
+       },
+       {
+        "t": "las",
+        "ini": 117.08,
+        "fin": 117.2
+       },
+       {
+        "t": "cinco,",
+        "ini": 117.28,
+        "fin": 117.64
+       },
+       {
+        "t": "por",
+        "ini": 117.84,
+        "fin": 118.16
+       },
+       {
+        "t": "la",
+        "ini": 118.22,
+        "fin": 118.28
+       },
+       {
+        "t": "tarde,",
+        "ini": 118.38,
+        "fin": 118.86
+       }
+      ],
+      "trad": "On Saturday, at five o'clock, in the afternoon,"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "ven a mi fiesta, ven puntual, ¡que pronto vamos a bailar!",
+      "ini": 120.04,
+      "fin": 124.26,
+      "palabras": [
+       {
+        "t": "ven",
+        "ini": 120.04,
+        "fin": 120.22
+       },
+       {
+        "t": "a",
+        "ini": 120.28,
+        "fin": 120.36
+       },
+       {
+        "t": "mi",
+        "ini": 120.42,
+        "fin": 120.52
+       },
+       {
+        "t": "fiesta,",
+        "ini": 120.6,
+        "fin": 121.02
+       },
+       {
+        "t": "ven",
+        "ini": 121.14,
+        "fin": 121.26
+       },
+       {
+        "t": "puntual,",
+        "ini": 121.32,
+        "fin": 122.0
+       },
+       {
+        "t": "¡que",
+        "ini": 122.22,
+        "fin": 122.34
+       },
+       {
+        "t": "pronto",
+        "ini": 122.4,
+        "fin": 122.76
+       },
+       {
+        "t": "vamos",
+        "ini": 122.84,
+        "fin": 123.34
+       },
+       {
+        "t": "a",
+        "ini": 123.38,
+        "fin": 123.58
+       },
+       {
+        "t": "bailar!",
+        "ini": 123.64,
+        "fin": 124.26
+       }
+      ],
+      "trad": "come to my party, come on time, soon we're going to dance!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "¿Cuándo es la fiesta? —¡El sábado! ¿A qué hora? —¡A las cinco!",
+      "ini": 124.44,
+      "fin": 128.82,
+      "palabras": [
+       {
+        "t": "¿Cuándo",
+        "ini": 124.44,
+        "fin": 124.7
+       },
+       {
+        "t": "es",
+        "ini": 124.74,
+        "fin": 124.84
+       },
+       {
+        "t": "la",
+        "ini": 124.88,
+        "fin": 124.94
+       },
+       {
+        "t": "fiesta?",
+        "ini": 125.04,
+        "fin": 125.54
+       },
+       {
+        "t": "—¡El",
+        "ini": 125.82,
+        "fin": 125.92
+       },
+       {
+        "t": "sábado!",
+        "ini": 125.96,
+        "fin": 126.36
+       },
+       {
+        "t": "¿A",
+        "ini": 126.7,
+        "fin": 126.82
+       },
+       {
+        "t": "qué",
+        "ini": 127.1,
+        "fin": 127.22
+       },
+       {
+        "t": "hora?",
+        "ini": 127.32,
+        "fin": 127.74
+       },
+       {
+        "t": "—¡A",
+        "ini": 128.06,
+        "fin": 128.14
+       },
+       {
+        "t": "las",
+        "ini": 128.2,
+        "fin": 128.3
+       },
+       {
+        "t": "cinco!",
+        "ini": 128.38,
+        "fin": 128.82
+       }
+      ],
+      "trad": "When's the party? —On Saturday! What time? —At five o'clock!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "¡Por la tarde! ¡Trae tu sonrisa y calcetines de bailar!",
+      "ini": 129.06,
+      "fin": 133.14,
+      "palabras": [
+       {
+        "t": "¡Por",
+        "ini": 129.06,
+        "fin": 129.26
+       },
+       {
+        "t": "la",
+        "ini": 129.32,
+        "fin": 129.4
+       },
+       {
+        "t": "tarde!",
+        "ini": 129.48,
+        "fin": 129.9
+       },
+       {
+        "t": "¡Trae",
+        "ini": 130.0,
+        "fin": 130.14
+       },
+       {
+        "t": "tu",
+        "ini": 130.2,
+        "fin": 130.28
+       },
+       {
+        "t": "sonrisa",
+        "ini": 130.42,
+        "fin": 130.96
+       },
+       {
+        "t": "y",
+        "ini": 131.02,
+        "fin": 131.06
+       },
+       {
+        "t": "calcetines",
+        "ini": 131.16,
+        "fin": 132.18
+       },
+       {
+        "t": "de",
+        "ini": 132.28,
+        "fin": 132.48
+       },
+       {
+        "t": "bailar!",
+        "ini": 132.54,
+        "fin": 133.14
+       }
+      ],
+      "trad": "In the afternoon! Bring your smile and dancing socks!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "El sábado, a las cinco, por la tarde,",
+      "ini": 133.36,
+      "fin": 136.64,
+      "palabras": [
+       {
+        "t": "El",
+        "ini": 133.36,
+        "fin": 133.46
+       },
+       {
+        "t": "sábado,",
+        "ini": 133.54,
+        "fin": 134.4
+       },
+       {
+        "t": "a",
+        "ini": 134.76,
+        "fin": 134.82
+       },
+       {
+        "t": "las",
+        "ini": 134.86,
+        "fin": 134.98
+       },
+       {
+        "t": "cinco,",
+        "ini": 135.04,
+        "fin": 135.42
+       },
+       {
+        "t": "por",
+        "ini": 135.6,
+        "fin": 135.92
+       },
+       {
+        "t": "la",
+        "ini": 135.98,
+        "fin": 136.06
+       },
+       {
+        "t": "tarde,",
+        "ini": 136.14,
+        "fin": 136.64
+       }
+      ],
+      "trad": "On Saturday, at five o'clock, in the afternoon,"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "ven a mi fiesta, ven puntual, ¡que pronto vamos a bailar!",
+      "ini": 137.8,
+      "fin": 142.02,
+      "palabras": [
+       {
+        "t": "ven",
+        "ini": 137.8,
+        "fin": 138.0
+       },
+       {
+        "t": "a",
+        "ini": 138.06,
+        "fin": 138.14
+       },
+       {
+        "t": "mi",
+        "ini": 138.2,
+        "fin": 138.3
+       },
+       {
+        "t": "fiesta,",
+        "ini": 138.36,
+        "fin": 138.8
+       },
+       {
+        "t": "ven",
+        "ini": 138.92,
+        "fin": 139.02
+       },
+       {
+        "t": "puntual,",
+        "ini": 139.12,
+        "fin": 139.72
+       },
+       {
+        "t": "¡que",
+        "ini": 139.98,
+        "fin": 140.12
+       },
+       {
+        "t": "pronto",
+        "ini": 140.18,
+        "fin": 140.56
+       },
+       {
+        "t": "vamos",
+        "ini": 140.62,
+        "fin": 141.12
+       },
+       {
+        "t": "a",
+        "ini": 141.16,
+        "fin": 141.36
+       },
+       {
+        "t": "bailar!",
+        "ini": 141.42,
+        "fin": 142.02
+       }
+      ],
+      "trad": "come to my party, come on time, soon we're going to dance!"
+     },
+     {
+      "seccion": "Outro",
+      "texto": "—Abuelo, el año que viene mi fiesta es el doce de diciembre. —¡Perfecto! ¡Vengo el once!",
+      "ini": 142.04,
+      "fin": 148.24,
+      "palabras": [
+       {
+        "t": "—Abuelo,",
+        "ini": 142.04,
+        "fin": 142.96
+       },
+       {
+        "t": "el",
+        "ini": 143.26,
+        "fin": 143.34
+       },
+       {
+        "t": "año",
+        "ini": 143.4,
+        "fin": 143.58
+       },
+       {
+        "t": "que",
+        "ini": 143.64,
+        "fin": 143.72
+       },
+       {
+        "t": "viene",
+        "ini": 143.76,
+        "fin": 143.94
+       },
+       {
+        "t": "mi",
+        "ini": 143.98,
+        "fin": 144.1
+       },
+       {
+        "t": "fiesta",
+        "ini": 144.14,
+        "fin": 144.42
+       },
+       {
+        "t": "es",
+        "ini": 144.44,
+        "fin": 144.54
+       },
+       {
+        "t": "el",
+        "ini": 144.6,
+        "fin": 144.72
+       },
+       {
+        "t": "doce",
+        "ini": 144.78,
+        "fin": 145.08
+       },
+       {
+        "t": "de",
+        "ini": 145.12,
+        "fin": 145.2
+       },
+       {
+        "t": "diciembre.",
+        "ini": 145.26,
+        "fin": 145.84
+       },
+       {
+        "t": "—¡Perfecto!",
+        "ini": 146.36,
+        "fin": 147.12
+       },
+       {
+        "t": "¡Vengo",
+        "ini": 147.38,
+        "fin": 147.68
+       },
+       {
+        "t": "el",
+        "ini": 147.72,
+        "fin": 147.8
+       },
+       {
+        "t": "once!",
+        "ini": 147.86,
+        "fin": 148.24
+       }
+      ],
+      "trad": "—Grandpa, next year my party is on December twelfth. —Perfect! I'll come on the eleventh!"
+     }
+    ],
+    "duracion": 151.03
+   },
+   "preguntas": [
+    {
+     "en": "When is the party?",
+     "en_op": [
+      "On Saturday, at five",
+      "On Friday, at seven",
+      "At midnight"
+     ],
+     "es": "¿Cuándo es la fiesta?",
+     "es_op": [
+      "El sábado, a las cinco",
+      "El viernes, a las siete",
+      "A medianoche"
+     ]
+    },
+    {
+     "en": "Why did everybody get the day and the time wrong?",
+     "en_op": [
+      "The rain made the invitations blurry",
+      "The clown ate the invitations",
+      "Grandpa lost the invitations"
+     ],
+     "es": "¿Por qué se equivocaron todos de día y de hora?",
+     "es_op": [
+      "La lluvia emborronó las invitaciones",
+      "El payaso se comió las invitaciones",
+      "El abuelo perdió las invitaciones"
+     ]
+    },
+    {
+     "en": "The party is ___ Saturday, ___ five o'clock.",
+     "en_op": [
+      "on … at",
+      "in … on",
+      "at … in"
+     ],
+     "es": "La fiesta es ___ sábado, ___ cinco.",
+     "es_op": [
+      "el … a las",
+      "en el … en las",
+      "a … por las"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "27-demasiado-salada",
+   "titulo_en": "Too Salty! Not Sweet Enough!",
+   "titulo_es": "¡Demasiado salada! ¡No está lo bastante dulce!",
+   "ensena_en": "too and enough: too + adjective (too salty, too big, too hot to eat), not + adjective + enough (not sweet enough), too much / not enough + noun (too much salt, not enough sugar), inside a funny TV cooking contest with a robot chef who follows the recipe word for word",
+   "ensena_es": "«demasiado» y «lo bastante / suficiente»: demasiado + adjetivo (demasiado salada, demasiado grande, demasiado caliente), no + estar lo bastante + adjetivo (no está lo bastante dulce), demasiada sal / no hay suficiente azúcar, en un concurso de cocina de la tele de risa con un chef robot que sigue la receta al pie de la letra",
+   "en": {
+    "lineas": [
+     {
+      "seccion": "Intro",
+      "texto": "Hello. I am Chef Robo. Today: a cake. Loading recipe… beep!",
+      "ini": 0.0,
+      "fin": 3.82,
+      "palabras": [
+       {
+        "t": "Hello.",
+        "ini": 0.0,
+        "fin": 0.0
+       },
+       {
+        "t": "I",
+        "ini": 3.42,
+        "fin": 3.42
+       },
+       {
+        "t": "am",
+        "ini": 3.42,
+        "fin": 3.42
+       },
+       {
+        "t": "Chef",
+        "ini": 3.44,
+        "fin": 3.44
+       },
+       {
+        "t": "Robo.",
+        "ini": 3.44,
+        "fin": 3.44
+       },
+       {
+        "t": "Today:",
+        "ini": 3.44,
+        "fin": 3.52
+       },
+       {
+        "t": "a",
+        "ini": 3.52,
+        "fin": 3.52
+       },
+       {
+        "t": "cake.",
+        "ini": 3.62,
+        "fin": 3.82
+       },
+       {
+        "t": "Loading",
+        "ini": 3.82,
+        "fin": 3.82
+       },
+       {
+        "t": "recipe…",
+        "ini": 3.82,
+        "fin": 3.82
+       },
+       {
+        "t": "beep!",
+        "ini": 3.82,
+        "fin": 3.82
+       }
+      ],
+      "trad": "Hola. Soy el Chef Robo. Hoy: una tarta. Cargando receta… ¡bip!"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "It's the cooking show on Sunday, and our school could win it all,",
+      "ini": 7.24,
+      "fin": 10.9,
+      "palabras": [
+       {
+        "t": "It's",
+        "ini": 7.24,
+        "fin": 7.38
+       },
+       {
+        "t": "the",
+        "ini": 7.64,
+        "fin": 7.66
+       },
+       {
+        "t": "cooking",
+        "ini": 7.68,
+        "fin": 7.96
+       },
+       {
+        "t": "show",
+        "ini": 8.0,
+        "fin": 8.3
+       },
+       {
+        "t": "on",
+        "ini": 8.42,
+        "fin": 8.54
+       },
+       {
+        "t": "Sunday,",
+        "ini": 8.62,
+        "fin": 9.04
+       },
+       {
+        "t": "and",
+        "ini": 9.32,
+        "fin": 9.4
+       },
+       {
+        "t": "our",
+        "ini": 9.42,
+        "fin": 9.48
+       },
+       {
+        "t": "school",
+        "ini": 9.52,
+        "fin": 9.72
+       },
+       {
+        "t": "could",
+        "ini": 9.8,
+        "fin": 9.94
+       },
+       {
+        "t": "win",
+        "ini": 10.04,
+        "fin": 10.28
+       },
+       {
+        "t": "it",
+        "ini": 10.36,
+        "fin": 10.5
+       },
+       {
+        "t": "all,",
+        "ini": 10.62,
+        "fin": 10.9
+       }
+      ],
+      "trad": "Es el concurso de cocina del domingo, y nuestro cole podría ganarlo todo,"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "but our chef is Robo, a robot, shiny, strong and tall.",
+      "ini": 11.22,
+      "fin": 14.74,
+      "palabras": [
+       {
+        "t": "but",
+        "ini": 11.22,
+        "fin": 11.32
+       },
+       {
+        "t": "our",
+        "ini": 11.34,
+        "fin": 11.42
+       },
+       {
+        "t": "chef",
+        "ini": 11.46,
+        "fin": 11.68
+       },
+       {
+        "t": "is",
+        "ini": 11.7,
+        "fin": 11.8
+       },
+       {
+        "t": "Robo,",
+        "ini": 11.86,
+        "fin": 12.22
+       },
+       {
+        "t": "a",
+        "ini": 12.32,
+        "fin": 12.38
+       },
+       {
+        "t": "robot,",
+        "ini": 12.46,
+        "fin": 12.86
+       },
+       {
+        "t": "shiny,",
+        "ini": 13.34,
+        "fin": 13.7
+       },
+       {
+        "t": "strong",
+        "ini": 13.8,
+        "fin": 14.1
+       },
+       {
+        "t": "and",
+        "ini": 14.14,
+        "fin": 14.26
+       },
+       {
+        "t": "tall.",
+        "ini": 14.32,
+        "fin": 14.74
+       }
+      ],
+      "trad": "pero nuestro chef es Robo, un robot, brillante, fuerte y alto."
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "«Add salt», says the recipe, so he adds a mountain, what a pile,",
+      "ini": 14.74,
+      "fin": 18.5,
+      "palabras": [
+       {
+        "t": "«Add",
+        "ini": 14.74,
+        "fin": 15.2
+       },
+       {
+        "t": "salt»,",
+        "ini": 15.28,
+        "fin": 15.54
+       },
+       {
+        "t": "says",
+        "ini": 15.96,
+        "fin": 16.1
+       },
+       {
+        "t": "the",
+        "ini": 16.12,
+        "fin": 16.2
+       },
+       {
+        "t": "recipe,",
+        "ini": 16.26,
+        "fin": 16.82
+       },
+       {
+        "t": "so",
+        "ini": 16.94,
+        "fin": 17.02
+       },
+       {
+        "t": "he",
+        "ini": 17.08,
+        "fin": 17.18
+       },
+       {
+        "t": "adds",
+        "ini": 17.22,
+        "fin": 17.4
+       },
+       {
+        "t": "a",
+        "ini": 17.44,
+        "fin": 17.48
+       },
+       {
+        "t": "mountain,",
+        "ini": 17.56,
+        "fin": 17.82
+       },
+       {
+        "t": "what",
+        "ini": 17.9,
+        "fin": 18.0
+       },
+       {
+        "t": "a",
+        "ini": 18.02,
+        "fin": 18.08
+       },
+       {
+        "t": "pile,",
+        "ini": 18.14,
+        "fin": 18.5
+       }
+      ],
+      "trad": "«Echa sal», dice la receta, y echa una montaña: ¡qué montón!"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "«Add sugar», so he adds a pinch… with his shiny metal smile.",
+      "ini": 18.52,
+      "fin": 22.38,
+      "palabras": [
+       {
+        "t": "«Add",
+        "ini": 18.52,
+        "fin": 18.98
+       },
+       {
+        "t": "sugar»,",
+        "ini": 19.06,
+        "fin": 19.4
+       },
+       {
+        "t": "so",
+        "ini": 19.78,
+        "fin": 19.88
+       },
+       {
+        "t": "he",
+        "ini": 19.94,
+        "fin": 20.02
+       },
+       {
+        "t": "adds",
+        "ini": 20.08,
+        "fin": 20.26
+       },
+       {
+        "t": "a",
+        "ini": 20.3,
+        "fin": 20.34
+       },
+       {
+        "t": "pinch…",
+        "ini": 20.4,
+        "fin": 20.66
+       },
+       {
+        "t": "with",
+        "ini": 20.76,
+        "fin": 20.84
+       },
+       {
+        "t": "his",
+        "ini": 20.86,
+        "fin": 20.94
+       },
+       {
+        "t": "shiny",
+        "ini": 20.98,
+        "fin": 21.34
+       },
+       {
+        "t": "metal",
+        "ini": 21.46,
+        "fin": 21.76
+       },
+       {
+        "t": "smile.",
+        "ini": 21.9,
+        "fin": 22.38
+       }
+      ],
+      "trad": "«Echa azúcar», y echa una pizca… con su brillante sonrisa de metal."
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "Then he turns the oven way, way up: a thousand degrees!",
+      "ini": 23.12,
+      "fin": 26.04,
+      "palabras": [
+       {
+        "t": "Then",
+        "ini": 23.12,
+        "fin": 23.22
+       },
+       {
+        "t": "he",
+        "ini": 23.24,
+        "fin": 23.32
+       },
+       {
+        "t": "turns",
+        "ini": 23.38,
+        "fin": 23.58
+       },
+       {
+        "t": "the",
+        "ini": 23.62,
+        "fin": 23.72
+       },
+       {
+        "t": "oven",
+        "ini": 23.8,
+        "fin": 24.04
+       },
+       {
+        "t": "way,",
+        "ini": 24.12,
+        "fin": 24.34
+       },
+       {
+        "t": "way",
+        "ini": 24.58,
+        "fin": 24.74
+       },
+       {
+        "t": "up:",
+        "ini": 24.9,
+        "fin": 25.04
+       },
+       {
+        "t": "a",
+        "ini": 25.16,
+        "fin": 25.2
+       },
+       {
+        "t": "thousand",
+        "ini": 25.26,
+        "fin": 25.48
+       },
+       {
+        "t": "degrees!",
+        "ini": 25.52,
+        "fin": 26.04
+       }
+      ],
+      "trad": "Luego sube el horno a tope, a tope: ¡mil grados!"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "And he bakes it for three hours: «Robo, stop it! Robo, please!»",
+      "ini": 26.46,
+      "fin": 30.08,
+      "palabras": [
+       {
+        "t": "And",
+        "ini": 26.46,
+        "fin": 26.54
+       },
+       {
+        "t": "he",
+        "ini": 26.58,
+        "fin": 26.66
+       },
+       {
+        "t": "bakes",
+        "ini": 26.72,
+        "fin": 26.94
+       },
+       {
+        "t": "it",
+        "ini": 27.0,
+        "fin": 27.1
+       },
+       {
+        "t": "for",
+        "ini": 27.14,
+        "fin": 27.26
+       },
+       {
+        "t": "three",
+        "ini": 27.3,
+        "fin": 27.5
+       },
+       {
+        "t": "hours:",
+        "ini": 27.56,
+        "fin": 28.0
+       },
+       {
+        "t": "«Robo,",
+        "ini": 28.14,
+        "fin": 28.46
+       },
+       {
+        "t": "stop",
+        "ini": 28.56,
+        "fin": 28.84
+       },
+       {
+        "t": "it!",
+        "ini": 28.9,
+        "fin": 29.0
+       },
+       {
+        "t": "Robo,",
+        "ini": 29.1,
+        "fin": 29.38
+       },
+       {
+        "t": "please!»",
+        "ini": 29.54,
+        "fin": 30.08
+       }
+      ],
+      "trad": "Y la hornea tres horas: «¡Robo, para! ¡Robo, por favor!»"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "He made it huge, it's too big, it doesn't fit through the door!",
+      "ini": 30.14,
+      "fin": 33.56,
+      "palabras": [
+       {
+        "t": "He",
+        "ini": 30.14,
+        "fin": 30.22
+       },
+       {
+        "t": "made",
+        "ini": 30.26,
+        "fin": 30.46
+       },
+       {
+        "t": "it",
+        "ini": 30.48,
+        "fin": 30.48
+       },
+       {
+        "t": "huge,",
+        "ini": 30.54,
+        "fin": 31.04
+       },
+       {
+        "t": "it's",
+        "ini": 31.46,
+        "fin": 31.58
+       },
+       {
+        "t": "too",
+        "ini": 31.6,
+        "fin": 31.74
+       },
+       {
+        "t": "big,",
+        "ini": 31.84,
+        "fin": 32.04
+       },
+       {
+        "t": "it",
+        "ini": 32.1,
+        "fin": 32.14
+       },
+       {
+        "t": "doesn't",
+        "ini": 32.18,
+        "fin": 32.38
+       },
+       {
+        "t": "fit",
+        "ini": 32.44,
+        "fin": 32.6
+       },
+       {
+        "t": "through",
+        "ini": 32.64,
+        "fin": 32.96
+       },
+       {
+        "t": "the",
+        "ini": 33.0,
+        "fin": 33.08
+       },
+       {
+        "t": "door!",
+        "ini": 33.14,
+        "fin": 33.56
+       }
+      ],
+      "trad": "La hizo enorme, es demasiado grande, ¡no cabe por la puerta!"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "We push and pull, we pull and push… and it's stuck there, that's for sure!",
+      "ini": 34.1,
+      "fin": 37.4,
+      "palabras": [
+       {
+        "t": "We",
+        "ini": 34.1,
+        "fin": 34.2
+       },
+       {
+        "t": "push",
+        "ini": 34.32,
+        "fin": 34.52
+       },
+       {
+        "t": "and",
+        "ini": 34.54,
+        "fin": 34.62
+       },
+       {
+        "t": "pull,",
+        "ini": 34.7,
+        "fin": 34.88
+       },
+       {
+        "t": "we",
+        "ini": 35.06,
+        "fin": 35.16
+       },
+       {
+        "t": "pull",
+        "ini": 35.28,
+        "fin": 35.46
+       },
+       {
+        "t": "and",
+        "ini": 35.5,
+        "fin": 35.58
+       },
+       {
+        "t": "push…",
+        "ini": 35.66,
+        "fin": 35.92
+       },
+       {
+        "t": "and",
+        "ini": 35.98,
+        "fin": 36.06
+       },
+       {
+        "t": "it's",
+        "ini": 36.08,
+        "fin": 36.18
+       },
+       {
+        "t": "stuck",
+        "ini": 36.2,
+        "fin": 36.42
+       },
+       {
+        "t": "there,",
+        "ini": 36.46,
+        "fin": 36.62
+       },
+       {
+        "t": "that's",
+        "ini": 36.7,
+        "fin": 36.88
+       },
+       {
+        "t": "for",
+        "ini": 36.9,
+        "fin": 37.0
+       },
+       {
+        "t": "sure!",
+        "ini": 37.04,
+        "fin": 37.4
+       }
+      ],
+      "trad": "Empujamos y tiramos, tiramos y empujamos… ¡y ahí se queda atascada, seguro!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "Too salty! And too big! Oh no, Robo, what a mess!",
+      "ini": 38.58,
+      "fin": 42.22,
+      "palabras": [
+       {
+        "t": "Too",
+        "ini": 38.58,
+        "fin": 38.82
+       },
+       {
+        "t": "salty!",
+        "ini": 39.06,
+        "fin": 39.52
+       },
+       {
+        "t": "And",
+        "ini": 39.66,
+        "fin": 39.74
+       },
+       {
+        "t": "too",
+        "ini": 39.8,
+        "fin": 39.94
+       },
+       {
+        "t": "big!",
+        "ini": 40.06,
+        "fin": 40.36
+       },
+       {
+        "t": "Oh",
+        "ini": 40.56,
+        "fin": 40.66
+       },
+       {
+        "t": "no,",
+        "ini": 40.74,
+        "fin": 40.86
+       },
+       {
+        "t": "Robo,",
+        "ini": 41.0,
+        "fin": 41.36
+       },
+       {
+        "t": "what",
+        "ini": 41.5,
+        "fin": 41.68
+       },
+       {
+        "t": "a",
+        "ini": 41.74,
+        "fin": 41.8
+       },
+       {
+        "t": "mess!",
+        "ini": 41.94,
+        "fin": 42.22
+       }
+      ],
+      "trad": "¡Demasiado salada! ¡Y demasiado grande! ¡Ay, no, Robo, qué desastre!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "It's too hot, and it isn't sweet enough!",
+      "ini": 42.22,
+      "fin": 44.86,
+      "palabras": [
+       {
+        "t": "It's",
+        "ini": 42.22,
+        "fin": 42.36
+       },
+       {
+        "t": "too",
+        "ini": 42.44,
+        "fin": 42.64
+       },
+       {
+        "t": "hot,",
+        "ini": 42.86,
+        "fin": 43.14
+       },
+       {
+        "t": "and",
+        "ini": 43.42,
+        "fin": 43.6
+       },
+       {
+        "t": "it",
+        "ini": 43.68,
+        "fin": 43.8
+       },
+       {
+        "t": "isn't",
+        "ini": 43.94,
+        "fin": 44.22
+       },
+       {
+        "t": "sweet",
+        "ini": 44.28,
+        "fin": 44.54
+       },
+       {
+        "t": "enough!",
+        "ini": 44.58,
+        "fin": 44.86
+       }
+      ],
+      "trad": "¡Está demasiado caliente y no está lo bastante dulce!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "Too much salt, and not enough sugar… try again!",
+      "ini": 45.24,
+      "fin": 48.92,
+      "palabras": [
+       {
+        "t": "Too",
+        "ini": 45.24,
+        "fin": 45.44
+       },
+       {
+        "t": "much",
+        "ini": 45.5,
+        "fin": 45.66
+       },
+       {
+        "t": "salt,",
+        "ini": 45.72,
+        "fin": 46.92
+       },
+       {
+        "t": "and",
+        "ini": 47.06,
+        "fin": 47.14
+       },
+       {
+        "t": "not",
+        "ini": 47.18,
+        "fin": 47.3
+       },
+       {
+        "t": "enough",
+        "ini": 47.34,
+        "fin": 47.56
+       },
+       {
+        "t": "sugar…",
+        "ini": 47.62,
+        "fin": 47.9
+       },
+       {
+        "t": "try",
+        "ini": 48.1,
+        "fin": 48.34
+       },
+       {
+        "t": "again!",
+        "ini": 48.4,
+        "fin": 48.92
+       }
+      ],
+      "trad": "Demasiada sal y no hay suficiente azúcar… ¡inténtalo otra vez!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "Beep-boop, Robo, cook with us, and we'll get it right, my friend!",
+      "ini": 49.3,
+      "fin": 52.82,
+      "palabras": [
+       {
+        "t": "Beep-boop,",
+        "ini": 49.3,
+        "fin": 49.86
+       },
+       {
+        "t": "Robo,",
+        "ini": 50.04,
+        "fin": 50.4
+       },
+       {
+        "t": "cook",
+        "ini": 50.5,
+        "fin": 50.7
+       },
+       {
+        "t": "with",
+        "ini": 50.74,
+        "fin": 50.86
+       },
+       {
+        "t": "us,",
+        "ini": 50.94,
+        "fin": 51.06
+       },
+       {
+        "t": "and",
+        "ini": 51.22,
+        "fin": 51.3
+       },
+       {
+        "t": "we'll",
+        "ini": 51.32,
+        "fin": 51.42
+       },
+       {
+        "t": "get",
+        "ini": 51.48,
+        "fin": 51.68
+       },
+       {
+        "t": "it",
+        "ini": 51.74,
+        "fin": 51.86
+       },
+       {
+        "t": "right,",
+        "ini": 51.94,
+        "fin": 52.1
+       },
+       {
+        "t": "my",
+        "ini": 52.18,
+        "fin": 52.3
+       },
+       {
+        "t": "friend!",
+        "ini": 52.4,
+        "fin": 52.82
+       }
+      ],
+      "trad": "Bip-bup, Robo, cocina con nosotros, ¡y nos saldrá bien, amigo!"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "The judges take a bite: «Too salty! And too hard!»",
+      "ini": 53.6,
+      "fin": 56.66,
+      "palabras": [
+       {
+        "t": "The",
+        "ini": 53.6,
+        "fin": 53.7
+       },
+       {
+        "t": "judges",
+        "ini": 53.82,
+        "fin": 54.22
+       },
+       {
+        "t": "take",
+        "ini": 54.32,
+        "fin": 54.52
+       },
+       {
+        "t": "a",
+        "ini": 54.56,
+        "fin": 54.64
+       },
+       {
+        "t": "bite:",
+        "ini": 54.68,
+        "fin": 54.9
+       },
+       {
+        "t": "«Too",
+        "ini": 54.98,
+        "fin": 55.14
+       },
+       {
+        "t": "salty!",
+        "ini": 55.24,
+        "fin": 55.7
+       },
+       {
+        "t": "And",
+        "ini": 55.84,
+        "fin": 55.94
+       },
+       {
+        "t": "too",
+        "ini": 56.0,
+        "fin": 56.14
+       },
+       {
+        "t": "hard!»",
+        "ini": 56.24,
+        "fin": 56.66
+       }
+      ],
+      "trad": "Los jueces dan un bocado: «¡Demasiado salada! ¡Y demasiado dura!»"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "But little Nina takes his hand: «Come on, Robo, let's restart!»",
+      "ini": 57.28,
+      "fin": 60.36,
+      "palabras": [
+       {
+        "t": "But",
+        "ini": 57.28,
+        "fin": 57.36
+       },
+       {
+        "t": "little",
+        "ini": 57.42,
+        "fin": 57.6
+       },
+       {
+        "t": "Nina",
+        "ini": 57.64,
+        "fin": 57.94
+       },
+       {
+        "t": "takes",
+        "ini": 58.1,
+        "fin": 58.32
+       },
+       {
+        "t": "his",
+        "ini": 58.34,
+        "fin": 58.44
+       },
+       {
+        "t": "hand:",
+        "ini": 58.48,
+        "fin": 58.64
+       },
+       {
+        "t": "«Come",
+        "ini": 58.7,
+        "fin": 58.84
+       },
+       {
+        "t": "on,",
+        "ini": 58.9,
+        "fin": 59.0
+       },
+       {
+        "t": "Robo,",
+        "ini": 59.08,
+        "fin": 59.44
+       },
+       {
+        "t": "let's",
+        "ini": 59.54,
+        "fin": 59.74
+       },
+       {
+        "t": "restart!»",
+        "ini": 59.8,
+        "fin": 60.36
+       }
+      ],
+      "trad": "Pero la pequeña Nina le coge la mano: «¡Vamos, Robo, empecemos de nuevo!»"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "A little salt, enough sugar, and the oven not too high,",
+      "ini": 60.64,
+      "fin": 64.12,
+      "palabras": [
+       {
+        "t": "A",
+        "ini": 60.64,
+        "fin": 60.68
+       },
+       {
+        "t": "little",
+        "ini": 60.74,
+        "fin": 60.88
+       },
+       {
+        "t": "salt,",
+        "ini": 61.0,
+        "fin": 61.3
+       },
+       {
+        "t": "enough",
+        "ini": 61.6,
+        "fin": 61.84
+       },
+       {
+        "t": "sugar,",
+        "ini": 61.9,
+        "fin": 62.22
+       },
+       {
+        "t": "and",
+        "ini": 62.64,
+        "fin": 62.72
+       },
+       {
+        "t": "the",
+        "ini": 62.76,
+        "fin": 62.86
+       },
+       {
+        "t": "oven",
+        "ini": 62.92,
+        "fin": 63.16
+       },
+       {
+        "t": "not",
+        "ini": 63.22,
+        "fin": 63.42
+       },
+       {
+        "t": "too",
+        "ini": 63.48,
+        "fin": 63.62
+       },
+       {
+        "t": "high,",
+        "ini": 63.72,
+        "fin": 64.12
+       }
+      ],
+      "trad": "Un poco de sal, suficiente azúcar y el horno no demasiado fuerte,"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "and the judges: «Ten points! It's just right!»… and they eat it all, oh my!",
+      "ini": 64.54,
+      "fin": 68.1,
+      "palabras": [
+       {
+        "t": "and",
+        "ini": 64.54,
+        "fin": 64.62
+       },
+       {
+        "t": "the",
+        "ini": 64.66,
+        "fin": 64.74
+       },
+       {
+        "t": "judges:",
+        "ini": 64.8,
+        "fin": 65.22
+       },
+       {
+        "t": "«Ten",
+        "ini": 65.26,
+        "fin": 65.42
+       },
+       {
+        "t": "points!",
+        "ini": 65.5,
+        "fin": 65.72
+       },
+       {
+        "t": "It's",
+        "ini": 65.74,
+        "fin": 65.88
+       },
+       {
+        "t": "just",
+        "ini": 65.92,
+        "fin": 66.06
+       },
+       {
+        "t": "right!»…",
+        "ini": 66.14,
+        "fin": 66.36
+       },
+       {
+        "t": "and",
+        "ini": 66.46,
+        "fin": 66.54
+       },
+       {
+        "t": "they",
+        "ini": 66.56,
+        "fin": 66.68
+       },
+       {
+        "t": "eat",
+        "ini": 66.76,
+        "fin": 66.94
+       },
+       {
+        "t": "it",
+        "ini": 67.0,
+        "fin": 67.12
+       },
+       {
+        "t": "all,",
+        "ini": 67.22,
+        "fin": 67.38
+       },
+       {
+        "t": "oh",
+        "ini": 67.44,
+        "fin": 67.54
+       },
+       {
+        "t": "my!",
+        "ini": 67.66,
+        "fin": 68.1
+       }
+      ],
+      "trad": "y los jueces: «¡Diez puntos! ¡Está perfecta!»… ¡y se la comen toda, madre mía!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "Too salty! And too big! Oh no, Robo, what a mess!",
+      "ini": 69.08,
+      "fin": 72.62,
+      "palabras": [
+       {
+        "t": "Too",
+        "ini": 69.08,
+        "fin": 69.34
+       },
+       {
+        "t": "salty!",
+        "ini": 69.54,
+        "fin": 69.98
+       },
+       {
+        "t": "And",
+        "ini": 70.14,
+        "fin": 70.22
+       },
+       {
+        "t": "too",
+        "ini": 70.28,
+        "fin": 70.42
+       },
+       {
+        "t": "big!",
+        "ini": 70.52,
+        "fin": 70.84
+       },
+       {
+        "t": "Oh",
+        "ini": 71.02,
+        "fin": 71.14
+       },
+       {
+        "t": "no,",
+        "ini": 71.22,
+        "fin": 71.34
+       },
+       {
+        "t": "Robo,",
+        "ini": 71.46,
+        "fin": 71.84
+       },
+       {
+        "t": "what",
+        "ini": 71.98,
+        "fin": 72.16
+       },
+       {
+        "t": "a",
+        "ini": 72.22,
+        "fin": 72.3
+       },
+       {
+        "t": "mess!",
+        "ini": 72.4,
+        "fin": 72.62
+       }
+      ],
+      "trad": "¡Demasiado salada! ¡Y demasiado grande! ¡Ay, no, Robo, qué desastre!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "It's too hot, and it isn't sweet enough!",
+      "ini": 72.66,
+      "fin": 75.38,
+      "palabras": [
+       {
+        "t": "It's",
+        "ini": 72.66,
+        "fin": 72.84
+       },
+       {
+        "t": "too",
+        "ini": 72.9,
+        "fin": 73.12
+       },
+       {
+        "t": "hot,",
+        "ini": 73.34,
+        "fin": 73.66
+       },
+       {
+        "t": "and",
+        "ini": 73.9,
+        "fin": 74.08
+       },
+       {
+        "t": "it",
+        "ini": 74.14,
+        "fin": 74.24
+       },
+       {
+        "t": "isn't",
+        "ini": 74.42,
+        "fin": 74.68
+       },
+       {
+        "t": "sweet",
+        "ini": 74.76,
+        "fin": 75.02
+       },
+       {
+        "t": "enough!",
+        "ini": 75.06,
+        "fin": 75.38
+       }
+      ],
+      "trad": "¡Está demasiado caliente y no está lo bastante dulce!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "Too much salt, and not enough sugar… try again!",
+      "ini": 75.72,
+      "fin": 79.4,
+      "palabras": [
+       {
+        "t": "Too",
+        "ini": 75.72,
+        "fin": 75.92
+       },
+       {
+        "t": "much",
+        "ini": 75.98,
+        "fin": 76.14
+       },
+       {
+        "t": "salt,",
+        "ini": 76.2,
+        "fin": 77.44
+       },
+       {
+        "t": "and",
+        "ini": 77.54,
+        "fin": 77.62
+       },
+       {
+        "t": "not",
+        "ini": 77.66,
+        "fin": 77.78
+       },
+       {
+        "t": "enough",
+        "ini": 77.8,
+        "fin": 78.02
+       },
+       {
+        "t": "sugar…",
+        "ini": 78.08,
+        "fin": 78.4
+       },
+       {
+        "t": "try",
+        "ini": 78.58,
+        "fin": 78.8
+       },
+       {
+        "t": "again!",
+        "ini": 78.86,
+        "fin": 79.4
+       }
+      ],
+      "trad": "Demasiada sal y no hay suficiente azúcar… ¡inténtalo otra vez!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "Beep-boop, Robo, cook with us, and we'll get it right, my friend!",
+      "ini": 79.8,
+      "fin": 83.32,
+      "palabras": [
+       {
+        "t": "Beep-boop,",
+        "ini": 79.8,
+        "fin": 80.32
+       },
+       {
+        "t": "Robo,",
+        "ini": 80.52,
+        "fin": 80.86
+       },
+       {
+        "t": "cook",
+        "ini": 80.98,
+        "fin": 81.18
+       },
+       {
+        "t": "with",
+        "ini": 81.22,
+        "fin": 81.34
+       },
+       {
+        "t": "us,",
+        "ini": 81.42,
+        "fin": 81.62
+       },
+       {
+        "t": "and",
+        "ini": 81.68,
+        "fin": 81.76
+       },
+       {
+        "t": "we'll",
+        "ini": 81.8,
+        "fin": 81.9
+       },
+       {
+        "t": "get",
+        "ini": 81.96,
+        "fin": 82.18
+       },
+       {
+        "t": "it",
+        "ini": 82.22,
+        "fin": 82.32
+       },
+       {
+        "t": "right,",
+        "ini": 82.42,
+        "fin": 82.56
+       },
+       {
+        "t": "my",
+        "ini": 82.64,
+        "fin": 82.8
+       },
+       {
+        "t": "friend!",
+        "ini": 82.88,
+        "fin": 83.32
+       }
+      ],
+      "trad": "Bip-bup, Robo, cocina con nosotros, ¡y nos saldrá bien, amigo!"
+     },
+     {
+      "seccion": "Bridge",
+      "texto": "Too hot! Too cold! Too big! Too small! No, no, no!",
+      "ini": 84.54,
+      "fin": 90.84,
+      "palabras": [
+       {
+        "t": "Too",
+        "ini": 84.54,
+        "fin": 84.7
+       },
+       {
+        "t": "hot!",
+        "ini": 84.8,
+        "fin": 85.12
+       },
+       {
+        "t": "Too",
+        "ini": 86.44,
+        "fin": 86.58
+       },
+       {
+        "t": "cold!",
+        "ini": 86.7,
+        "fin": 87.14
+       },
+       {
+        "t": "Too",
+        "ini": 87.4,
+        "fin": 87.56
+       },
+       {
+        "t": "big!",
+        "ini": 87.68,
+        "fin": 88.06
+       },
+       {
+        "t": "Too",
+        "ini": 88.34,
+        "fin": 88.48
+       },
+       {
+        "t": "small!",
+        "ini": 88.56,
+        "fin": 89.0
+       },
+       {
+        "t": "No,",
+        "ini": 89.58,
+        "fin": 89.82
+       },
+       {
+        "t": "no,",
+        "ini": 90.06,
+        "fin": 90.32
+       },
+       {
+        "t": "no!",
+        "ini": 90.54,
+        "fin": 90.84
+       }
+      ],
+      "trad": "¡Demasiado caliente! ¡Demasiado frío! ¡Demasiado grande! ¡Demasiado pequeño! ¡No, no, no!"
+     },
+     {
+      "seccion": "Bridge",
+      "texto": "Hot enough, sweet enough, big enough for all! Let's go!",
+      "ini": 91.48,
+      "fin": 98.94,
+      "palabras": [
+       {
+        "t": "Hot",
+        "ini": 91.48,
+        "fin": 91.8
+       },
+       {
+        "t": "enough,",
+        "ini": 92.08,
+        "fin": 92.7
+       },
+       {
+        "t": "sweet",
+        "ini": 93.32,
+        "fin": 93.8
+       },
+       {
+        "t": "enough,",
+        "ini": 93.94,
+        "fin": 94.62
+       },
+       {
+        "t": "big",
+        "ini": 95.28,
+        "fin": 95.72
+       },
+       {
+        "t": "enough",
+        "ini": 95.84,
+        "fin": 96.5
+       },
+       {
+        "t": "for",
+        "ini": 96.58,
+        "fin": 96.8
+       },
+       {
+        "t": "all!",
+        "ini": 97.02,
+        "fin": 97.96
+       },
+       {
+        "t": "Let's",
+        "ini": 98.36,
+        "fin": 98.56
+       },
+       {
+        "t": "go!",
+        "ini": 98.64,
+        "fin": 98.94
+       }
+      ],
+      "trad": "¡Lo bastante caliente, lo bastante dulce, lo bastante grande para todos! ¡Vamos!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "Too salty! And too big! Oh no, Robo, what a mess!",
+      "ini": 99.52,
+      "fin": 103.1,
+      "palabras": [
+       {
+        "t": "Too",
+        "ini": 99.52,
+        "fin": 99.78
+       },
+       {
+        "t": "salty!",
+        "ini": 100.02,
+        "fin": 100.44
+       },
+       {
+        "t": "And",
+        "ini": 100.62,
+        "fin": 100.7
+       },
+       {
+        "t": "too",
+        "ini": 100.76,
+        "fin": 100.9
+       },
+       {
+        "t": "big!",
+        "ini": 101.02,
+        "fin": 101.34
+       },
+       {
+        "t": "Oh",
+        "ini": 101.5,
+        "fin": 101.6
+       },
+       {
+        "t": "no,",
+        "ini": 101.7,
+        "fin": 101.84
+       },
+       {
+        "t": "Robo,",
+        "ini": 101.96,
+        "fin": 102.28
+       },
+       {
+        "t": "what",
+        "ini": 102.46,
+        "fin": 102.66
+       },
+       {
+        "t": "a",
+        "ini": 102.7,
+        "fin": 102.8
+       },
+       {
+        "t": "mess!",
+        "ini": 102.9,
+        "fin": 103.1
+       }
+      ],
+      "trad": "¡Demasiado salada! ¡Y demasiado grande! ¡Ay, no, Robo, qué desastre!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "It's too hot, and it isn't sweet enough!",
+      "ini": 103.16,
+      "fin": 105.82,
+      "palabras": [
+       {
+        "t": "It's",
+        "ini": 103.16,
+        "fin": 103.32
+       },
+       {
+        "t": "too",
+        "ini": 103.38,
+        "fin": 103.58
+       },
+       {
+        "t": "hot,",
+        "ini": 103.86,
+        "fin": 104.1
+       },
+       {
+        "t": "and",
+        "ini": 104.36,
+        "fin": 104.56
+       },
+       {
+        "t": "it",
+        "ini": 104.62,
+        "fin": 104.76
+       },
+       {
+        "t": "isn't",
+        "ini": 104.9,
+        "fin": 105.18
+       },
+       {
+        "t": "sweet",
+        "ini": 105.24,
+        "fin": 105.5
+       },
+       {
+        "t": "enough!",
+        "ini": 105.54,
+        "fin": 105.82
+       }
+      ],
+      "trad": "¡Está demasiado caliente y no está lo bastante dulce!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "Too much salt, and not enough sugar… try again!",
+      "ini": 106.2,
+      "fin": 109.88,
+      "palabras": [
+       {
+        "t": "Too",
+        "ini": 106.2,
+        "fin": 106.38
+       },
+       {
+        "t": "much",
+        "ini": 106.46,
+        "fin": 106.62
+       },
+       {
+        "t": "salt,",
+        "ini": 106.72,
+        "fin": 107.92
+       },
+       {
+        "t": "and",
+        "ini": 108.0,
+        "fin": 108.1
+       },
+       {
+        "t": "not",
+        "ini": 108.14,
+        "fin": 108.24
+       },
+       {
+        "t": "enough",
+        "ini": 108.28,
+        "fin": 108.52
+       },
+       {
+        "t": "sugar…",
+        "ini": 108.56,
+        "fin": 108.86
+       },
+       {
+        "t": "try",
+        "ini": 109.06,
+        "fin": 109.26
+       },
+       {
+        "t": "again!",
+        "ini": 109.34,
+        "fin": 109.88
+       }
+      ],
+      "trad": "Demasiada sal y no hay suficiente azúcar… ¡inténtalo otra vez!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "Beep-boop, Robo, cook with us, and we'll get it right, my friend!",
+      "ini": 110.28,
+      "fin": 113.78,
+      "palabras": [
+       {
+        "t": "Beep-boop,",
+        "ini": 110.28,
+        "fin": 110.72
+       },
+       {
+        "t": "Robo,",
+        "ini": 111.0,
+        "fin": 111.34
+       },
+       {
+        "t": "cook",
+        "ini": 111.48,
+        "fin": 111.66
+       },
+       {
+        "t": "with",
+        "ini": 111.7,
+        "fin": 111.84
+       },
+       {
+        "t": "us,",
+        "ini": 111.9,
+        "fin": 112.08
+       },
+       {
+        "t": "and",
+        "ini": 112.16,
+        "fin": 112.24
+       },
+       {
+        "t": "we'll",
+        "ini": 112.28,
+        "fin": 112.38
+       },
+       {
+        "t": "get",
+        "ini": 112.44,
+        "fin": 112.66
+       },
+       {
+        "t": "it",
+        "ini": 112.7,
+        "fin": 112.8
+       },
+       {
+        "t": "right,",
+        "ini": 112.9,
+        "fin": 113.06
+       },
+       {
+        "t": "my",
+        "ini": 113.12,
+        "fin": 113.28
+       },
+       {
+        "t": "friend!",
+        "ini": 113.36,
+        "fin": 113.78
+       }
+      ],
+      "trad": "Bip-bup, Robo, cocina con nosotros, ¡y nos saldrá bien, amigo!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "Too salty! And too big! Oh no, Robo, what a mess!",
+      "ini": 114.76,
+      "fin": 118.34,
+      "palabras": [
+       {
+        "t": "Too",
+        "ini": 114.76,
+        "fin": 115.06
+       },
+       {
+        "t": "salty!",
+        "ini": 115.26,
+        "fin": 115.72
+       },
+       {
+        "t": "And",
+        "ini": 115.86,
+        "fin": 115.94
+       },
+       {
+        "t": "too",
+        "ini": 116.0,
+        "fin": 116.14
+       },
+       {
+        "t": "big!",
+        "ini": 116.26,
+        "fin": 116.6
+       },
+       {
+        "t": "Oh",
+        "ini": 116.74,
+        "fin": 116.84
+       },
+       {
+        "t": "no,",
+        "ini": 116.94,
+        "fin": 117.08
+       },
+       {
+        "t": "Robo,",
+        "ini": 117.18,
+        "fin": 117.56
+       },
+       {
+        "t": "what",
+        "ini": 117.7,
+        "fin": 117.9
+       },
+       {
+        "t": "a",
+        "ini": 117.94,
+        "fin": 118.04
+       },
+       {
+        "t": "mess!",
+        "ini": 118.14,
+        "fin": 118.34
+       }
+      ],
+      "trad": "¡Demasiado salada! ¡Y demasiado grande! ¡Ay, no, Robo, qué desastre!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "It's too hot, and it isn't sweet enough!",
+      "ini": 118.38,
+      "fin": 121.06,
+      "palabras": [
+       {
+        "t": "It's",
+        "ini": 118.38,
+        "fin": 118.54
+       },
+       {
+        "t": "too",
+        "ini": 118.62,
+        "fin": 118.86
+       },
+       {
+        "t": "hot,",
+        "ini": 119.1,
+        "fin": 119.36
+       },
+       {
+        "t": "and",
+        "ini": 119.62,
+        "fin": 119.8
+       },
+       {
+        "t": "it",
+        "ini": 119.84,
+        "fin": 120.0
+       },
+       {
+        "t": "isn't",
+        "ini": 120.14,
+        "fin": 120.42
+       },
+       {
+        "t": "sweet",
+        "ini": 120.48,
+        "fin": 120.74
+       },
+       {
+        "t": "enough!",
+        "ini": 120.78,
+        "fin": 121.06
+       }
+      ],
+      "trad": "¡Está demasiado caliente y no está lo bastante dulce!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "Too much salt, and not enough sugar… try again!",
+      "ini": 121.44,
+      "fin": 125.24,
+      "palabras": [
+       {
+        "t": "Too",
+        "ini": 121.44,
+        "fin": 121.64
+       },
+       {
+        "t": "much",
+        "ini": 121.7,
+        "fin": 121.86
+       },
+       {
+        "t": "salt,",
+        "ini": 121.96,
+        "fin": 123.16
+       },
+       {
+        "t": "and",
+        "ini": 123.24,
+        "fin": 123.34
+       },
+       {
+        "t": "not",
+        "ini": 123.38,
+        "fin": 123.5
+       },
+       {
+        "t": "enough",
+        "ini": 123.52,
+        "fin": 123.76
+       },
+       {
+        "t": "sugar…",
+        "ini": 123.82,
+        "fin": 124.1
+       },
+       {
+        "t": "try",
+        "ini": 124.3,
+        "fin": 124.5
+       },
+       {
+        "t": "again!",
+        "ini": 124.58,
+        "fin": 125.24
+       }
+      ],
+      "trad": "Demasiada sal y no hay suficiente azúcar… ¡inténtalo otra vez!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "Beep-boop, Robo, cook with us, and we'll get it right, my friend!",
+      "ini": 125.52,
+      "fin": 129.06,
+      "palabras": [
+       {
+        "t": "Beep-boop,",
+        "ini": 125.52,
+        "fin": 125.94
+       },
+       {
+        "t": "Robo,",
+        "ini": 126.24,
+        "fin": 126.6
+       },
+       {
+        "t": "cook",
+        "ini": 126.72,
+        "fin": 126.9
+       },
+       {
+        "t": "with",
+        "ini": 126.94,
+        "fin": 127.06
+       },
+       {
+        "t": "us,",
+        "ini": 127.14,
+        "fin": 127.3
+       },
+       {
+        "t": "and",
+        "ini": 127.4,
+        "fin": 127.48
+       },
+       {
+        "t": "we'll",
+        "ini": 127.52,
+        "fin": 127.62
+       },
+       {
+        "t": "get",
+        "ini": 127.68,
+        "fin": 127.88
+       },
+       {
+        "t": "it",
+        "ini": 127.94,
+        "fin": 128.06
+       },
+       {
+        "t": "right,",
+        "ini": 128.14,
+        "fin": 128.3
+       },
+       {
+        "t": "my",
+        "ini": 128.36,
+        "fin": 128.54
+       },
+       {
+        "t": "friend!",
+        "ini": 128.6,
+        "fin": 129.06
+       }
+      ],
+      "trad": "Bip-bup, Robo, cocina con nosotros, ¡y nos saldrá bien, amigo!"
+     },
+     {
+      "seccion": "Outro",
+      "texto": "Robo has learned: ask your friends for help. Beep! Now… where's my slice?",
+      "ini": 129.8,
+      "fin": 136.52,
+      "palabras": [
+       {
+        "t": "Robo",
+        "ini": 129.8,
+        "fin": 130.2
+       },
+       {
+        "t": "has",
+        "ini": 130.24,
+        "fin": 130.38
+       },
+       {
+        "t": "learned:",
+        "ini": 130.44,
+        "fin": 130.82
+       },
+       {
+        "t": "ask",
+        "ini": 131.52,
+        "fin": 131.7
+       },
+       {
+        "t": "your",
+        "ini": 131.74,
+        "fin": 131.86
+       },
+       {
+        "t": "friends",
+        "ini": 131.9,
+        "fin": 132.14
+       },
+       {
+        "t": "for",
+        "ini": 132.16,
+        "fin": 132.26
+       },
+       {
+        "t": "help.",
+        "ini": 132.32,
+        "fin": 132.62
+       },
+       {
+        "t": "Beep!",
+        "ini": 132.78,
+        "fin": 134.04
+       },
+       {
+        "t": "Now…",
+        "ini": 134.1,
+        "fin": 134.4
+       },
+       {
+        "t": "where's",
+        "ini": 135.28,
+        "fin": 135.68
+       },
+       {
+        "t": "my",
+        "ini": 135.76,
+        "fin": 136.0
+       },
+       {
+        "t": "slice?",
+        "ini": 136.08,
+        "fin": 136.52
+       }
+      ],
+      "trad": "Robo ha aprendido: pide ayuda a tus amigos. ¡Bip! Ahora… ¿dónde está mi trozo?"
+     }
+    ],
+    "duracion": 137.16
+   },
+   "es": {
+    "lineas": [
+     {
+      "seccion": "Intro",
+      "texto": "Hola. Soy Chef Robo. Hoy: una tarta. Cargando receta… ¡bip!",
+      "ini": 1.48,
+      "fin": 7.48,
+      "palabras": [
+       {
+        "t": "Hola.",
+        "ini": 1.48,
+        "fin": 1.82
+       },
+       {
+        "t": "Soy",
+        "ini": 3.14,
+        "fin": 3.28
+       },
+       {
+        "t": "Chef",
+        "ini": 3.34,
+        "fin": 3.54
+       },
+       {
+        "t": "Robo.",
+        "ini": 3.58,
+        "fin": 3.86
+       },
+       {
+        "t": "Hoy:",
+        "ini": 4.08,
+        "fin": 4.24
+       },
+       {
+        "t": "una",
+        "ini": 5.06,
+        "fin": 5.2
+       },
+       {
+        "t": "tarta.",
+        "ini": 5.28,
+        "fin": 5.56
+       },
+       {
+        "t": "Cargando",
+        "ini": 5.64,
+        "fin": 6.04
+       },
+       {
+        "t": "receta…",
+        "ini": 6.1,
+        "fin": 6.62
+       },
+       {
+        "t": "¡bip!",
+        "ini": 6.62,
+        "fin": 7.48
+       }
+      ],
+      "trad": "Hello. I am Chef Robo. Today: a cake. Loading recipe… beep!"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "Es el concurso de cocina del domingo, ¡y nuestro cole puede ganar!",
+      "ini": 7.78,
+      "fin": 11.34,
+      "palabras": [
+       {
+        "t": "Es",
+        "ini": 7.78,
+        "fin": 7.86
+       },
+       {
+        "t": "el",
+        "ini": 7.9,
+        "fin": 7.96
+       },
+       {
+        "t": "concurso",
+        "ini": 8.0,
+        "fin": 8.32
+       },
+       {
+        "t": "de",
+        "ini": 8.36,
+        "fin": 8.42
+       },
+       {
+        "t": "cocina",
+        "ini": 8.46,
+        "fin": 8.78
+       },
+       {
+        "t": "del",
+        "ini": 8.84,
+        "fin": 8.92
+       },
+       {
+        "t": "domingo,",
+        "ini": 8.96,
+        "fin": 9.44
+       },
+       {
+        "t": "¡y",
+        "ini": 9.66,
+        "fin": 9.72
+       },
+       {
+        "t": "nuestro",
+        "ini": 9.76,
+        "fin": 10.0
+       },
+       {
+        "t": "cole",
+        "ini": 10.06,
+        "fin": 10.38
+       },
+       {
+        "t": "puede",
+        "ini": 10.5,
+        "fin": 10.7
+       },
+       {
+        "t": "ganar!",
+        "ini": 10.76,
+        "fin": 11.34
+       }
+      ],
+      "trad": "It's the Sunday cooking contest, and our school can win!"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "Pero nuestro chef es Robo, un robot brillante, fuerte y alto.",
+      "ini": 11.46,
+      "fin": 15.18,
+      "palabras": [
+       {
+        "t": "Pero",
+        "ini": 11.46,
+        "fin": 11.62
+       },
+       {
+        "t": "nuestro",
+        "ini": 11.66,
+        "fin": 11.88
+       },
+       {
+        "t": "chef",
+        "ini": 11.92,
+        "fin": 12.18
+       },
+       {
+        "t": "es",
+        "ini": 12.22,
+        "fin": 12.34
+       },
+       {
+        "t": "Robo,",
+        "ini": 12.42,
+        "fin": 12.8
+       },
+       {
+        "t": "un",
+        "ini": 13.14,
+        "fin": 13.2
+       },
+       {
+        "t": "robot",
+        "ini": 13.26,
+        "fin": 13.52
+       },
+       {
+        "t": "brillante,",
+        "ini": 13.58,
+        "fin": 14.16
+       },
+       {
+        "t": "fuerte",
+        "ini": 14.3,
+        "fin": 14.66
+       },
+       {
+        "t": "y",
+        "ini": 14.74,
+        "fin": 14.8
+       },
+       {
+        "t": "alto.",
+        "ini": 14.86,
+        "fin": 15.18
+       }
+      ],
+      "trad": "But our chef is Robo, a shiny, strong and tall robot."
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "«Echa sal», dice la receta, y echa una montaña de sal,",
+      "ini": 15.28,
+      "fin": 18.94,
+      "palabras": [
+       {
+        "t": "«Echa",
+        "ini": 15.28,
+        "fin": 15.58
+       },
+       {
+        "t": "sal»,",
+        "ini": 15.72,
+        "fin": 16.1
+       },
+       {
+        "t": "dice",
+        "ini": 16.22,
+        "fin": 16.4
+       },
+       {
+        "t": "la",
+        "ini": 16.44,
+        "fin": 16.5
+       },
+       {
+        "t": "receta,",
+        "ini": 16.56,
+        "fin": 17.06
+       },
+       {
+        "t": "y",
+        "ini": 17.16,
+        "fin": 17.22
+       },
+       {
+        "t": "echa",
+        "ini": 17.26,
+        "fin": 17.52
+       },
+       {
+        "t": "una",
+        "ini": 17.58,
+        "fin": 17.78
+       },
+       {
+        "t": "montaña",
+        "ini": 17.88,
+        "fin": 18.34
+       },
+       {
+        "t": "de",
+        "ini": 18.38,
+        "fin": 18.46
+       },
+       {
+        "t": "sal,",
+        "ini": 18.56,
+        "fin": 18.94
+       }
+      ],
+      "trad": "«Add salt», says the recipe, and he adds a mountain of salt,"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "«Echa azúcar», y echa una pizca… con su sonrisa de metal.",
+      "ini": 19.08,
+      "fin": 22.82,
+      "palabras": [
+       {
+        "t": "«Echa",
+        "ini": 19.08,
+        "fin": 19.38
+       },
+       {
+        "t": "azúcar»,",
+        "ini": 19.42,
+        "fin": 19.94
+       },
+       {
+        "t": "y",
+        "ini": 20.0,
+        "fin": 20.06
+       },
+       {
+        "t": "echa",
+        "ini": 20.1,
+        "fin": 20.3
+       },
+       {
+        "t": "una",
+        "ini": 20.34,
+        "fin": 20.44
+       },
+       {
+        "t": "pizca…",
+        "ini": 20.52,
+        "fin": 20.84
+       },
+       {
+        "t": "con",
+        "ini": 20.98,
+        "fin": 21.14
+       },
+       {
+        "t": "su",
+        "ini": 21.18,
+        "fin": 21.26
+       },
+       {
+        "t": "sonrisa",
+        "ini": 21.32,
+        "fin": 21.84
+       },
+       {
+        "t": "de",
+        "ini": 21.94,
+        "fin": 22.08
+       },
+       {
+        "t": "metal.",
+        "ini": 22.16,
+        "fin": 22.82
+       }
+      ],
+      "trad": "«Add sugar», and he adds a pinch… with his metal smile."
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "Luego sube el horno a tope: ¡mil grados, nada menos!",
+      "ini": 23.1,
+      "fin": 26.42,
+      "palabras": [
+       {
+        "t": "Luego",
+        "ini": 23.1,
+        "fin": 23.28
+       },
+       {
+        "t": "sube",
+        "ini": 23.38,
+        "fin": 23.68
+       },
+       {
+        "t": "el",
+        "ini": 23.74,
+        "fin": 23.84
+       },
+       {
+        "t": "horno",
+        "ini": 23.86,
+        "fin": 24.14
+       },
+       {
+        "t": "a",
+        "ini": 24.18,
+        "fin": 24.22
+       },
+       {
+        "t": "tope:",
+        "ini": 24.32,
+        "fin": 24.68
+       },
+       {
+        "t": "¡mil",
+        "ini": 24.98,
+        "fin": 25.18
+       },
+       {
+        "t": "grados,",
+        "ini": 25.24,
+        "fin": 25.66
+       },
+       {
+        "t": "nada",
+        "ini": 25.74,
+        "fin": 26.02
+       },
+       {
+        "t": "menos!",
+        "ini": 26.1,
+        "fin": 26.42
+       }
+      ],
+      "trad": "Then he turns the oven all the way up: a thousand degrees, no less!"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "Y la hornea tres horas: «¡Robo, para! ¡Robo, por favor!»",
+      "ini": 26.48,
+      "fin": 29.84,
+      "palabras": [
+       {
+        "t": "Y",
+        "ini": 26.48,
+        "fin": 26.54
+       },
+       {
+        "t": "la",
+        "ini": 26.58,
+        "fin": 26.58
+       },
+       {
+        "t": "hornea",
+        "ini": 26.58,
+        "fin": 26.96
+       },
+       {
+        "t": "tres",
+        "ini": 27.02,
+        "fin": 27.18
+       },
+       {
+        "t": "horas:",
+        "ini": 27.22,
+        "fin": 27.56
+       },
+       {
+        "t": "«¡Robo,",
+        "ini": 27.62,
+        "fin": 27.98
+       },
+       {
+        "t": "para!",
+        "ini": 28.14,
+        "fin": 28.46
+       },
+       {
+        "t": "¡Robo,",
+        "ini": 28.54,
+        "fin": 28.92
+       },
+       {
+        "t": "por",
+        "ini": 29.08,
+        "fin": 29.2
+       },
+       {
+        "t": "favor!»",
+        "ini": 29.32,
+        "fin": 29.84
+       }
+      ],
+      "trad": "And he bakes it for three hours: «Robo, stop! Robo, please!»"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "La hizo enorme, es demasiado grande, ¡no cabe por la puerta!",
+      "ini": 30.48,
+      "fin": 33.76,
+      "palabras": [
+       {
+        "t": "La",
+        "ini": 30.48,
+        "fin": 30.56
+       },
+       {
+        "t": "hizo",
+        "ini": 30.6,
+        "fin": 30.82
+       },
+       {
+        "t": "enorme,",
+        "ini": 30.84,
+        "fin": 31.3
+       },
+       {
+        "t": "es",
+        "ini": 31.36,
+        "fin": 31.42
+       },
+       {
+        "t": "demasiado",
+        "ini": 31.46,
+        "fin": 31.86
+       },
+       {
+        "t": "grande,",
+        "ini": 31.9,
+        "fin": 32.28
+       },
+       {
+        "t": "¡no",
+        "ini": 32.38,
+        "fin": 32.54
+       },
+       {
+        "t": "cabe",
+        "ini": 32.64,
+        "fin": 32.82
+       },
+       {
+        "t": "por",
+        "ini": 32.9,
+        "fin": 33.06
+       },
+       {
+        "t": "la",
+        "ini": 33.12,
+        "fin": 33.2
+       },
+       {
+        "t": "puerta!",
+        "ini": 33.34,
+        "fin": 33.76
+       }
+      ],
+      "trad": "He made it huge, it's too big, it doesn't fit through the door!"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "Empujamos y tiramos, tiramos y empujamos… ¡y se queda atascada!",
+      "ini": 34.06,
+      "fin": 37.5,
+      "palabras": [
+       {
+        "t": "Empujamos",
+        "ini": 34.06,
+        "fin": 34.54
+       },
+       {
+        "t": "y",
+        "ini": 34.58,
+        "fin": 34.62
+       },
+       {
+        "t": "tiramos,",
+        "ini": 34.68,
+        "fin": 35.08
+       },
+       {
+        "t": "tiramos",
+        "ini": 35.16,
+        "fin": 35.46
+       },
+       {
+        "t": "y",
+        "ini": 35.48,
+        "fin": 35.5
+       },
+       {
+        "t": "empujamos…",
+        "ini": 35.54,
+        "fin": 36.2
+       },
+       {
+        "t": "¡y",
+        "ini": 36.44,
+        "fin": 36.52
+       },
+       {
+        "t": "se",
+        "ini": 36.56,
+        "fin": 36.64
+       },
+       {
+        "t": "queda",
+        "ini": 36.68,
+        "fin": 36.86
+       },
+       {
+        "t": "atascada!",
+        "ini": 36.88,
+        "fin": 37.5
+       }
+      ],
+      "trad": "We push and pull, pull and push… and it gets stuck!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¡Demasiado salada! ¡Y grande! ¡Ay, Robo, qué desastre!",
+      "ini": 38.1,
+      "fin": 41.86,
+      "palabras": [
+       {
+        "t": "¡Demasiado",
+        "ini": 38.1,
+        "fin": 38.76
+       },
+       {
+        "t": "salada!",
+        "ini": 38.84,
+        "fin": 39.44
+       },
+       {
+        "t": "¡Y",
+        "ini": 39.52,
+        "fin": 39.54
+       },
+       {
+        "t": "grande!",
+        "ini": 39.54,
+        "fin": 39.96
+       },
+       {
+        "t": "¡Ay,",
+        "ini": 40.26,
+        "fin": 40.42
+       },
+       {
+        "t": "Robo,",
+        "ini": 40.52,
+        "fin": 40.84
+       },
+       {
+        "t": "qué",
+        "ini": 40.98,
+        "fin": 41.16
+       },
+       {
+        "t": "desastre!",
+        "ini": 41.22,
+        "fin": 41.86
+       }
+      ],
+      "trad": "Too salty! And too big! Oh, Robo, what a mess!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¡Demasiado caliente, y no está lo bastante dulce!",
+      "ini": 41.92,
+      "fin": 45.66,
+      "palabras": [
+       {
+        "t": "¡Demasiado",
+        "ini": 41.92,
+        "fin": 42.56
+       },
+       {
+        "t": "caliente,",
+        "ini": 42.66,
+        "fin": 43.24
+       },
+       {
+        "t": "y",
+        "ini": 43.62,
+        "fin": 43.74
+       },
+       {
+        "t": "no",
+        "ini": 43.8,
+        "fin": 43.88
+       },
+       {
+        "t": "está",
+        "ini": 43.92,
+        "fin": 44.24
+       },
+       {
+        "t": "lo",
+        "ini": 44.3,
+        "fin": 44.46
+       },
+       {
+        "t": "bastante",
+        "ini": 44.54,
+        "fin": 45.12
+       },
+       {
+        "t": "dulce!",
+        "ini": 45.26,
+        "fin": 45.66
+       }
+      ],
+      "trad": "Too hot, and it's not sweet enough!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "Demasiada sal, no hay suficiente azúcar… ¡otra vez!",
+      "ini": 45.76,
+      "fin": 49.28,
+      "palabras": [
+       {
+        "t": "Demasiada",
+        "ini": 45.76,
+        "fin": 46.42
+       },
+       {
+        "t": "sal,",
+        "ini": 46.56,
+        "fin": 46.84
+       },
+       {
+        "t": "no",
+        "ini": 46.92,
+        "fin": 46.98
+       },
+       {
+        "t": "hay",
+        "ini": 47.0,
+        "fin": 47.1
+       },
+       {
+        "t": "suficiente",
+        "ini": 47.18,
+        "fin": 47.92
+       },
+       {
+        "t": "azúcar…",
+        "ini": 47.96,
+        "fin": 48.6
+       },
+       {
+        "t": "¡otra",
+        "ini": 48.62,
+        "fin": 48.98
+       },
+       {
+        "t": "vez!",
+        "ini": 49.08,
+        "fin": 49.28
+       }
+      ],
+      "trad": "Too much salt, not enough sugar… try again!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "Bip-bup, Robo, amigo, cocina con nosotros, ¡y saldrá bien!",
+      "ini": 49.58,
+      "fin": 53.22,
+      "palabras": [
+       {
+        "t": "Bip-bup,",
+        "ini": 49.58,
+        "fin": 50.06
+       },
+       {
+        "t": "Robo,",
+        "ini": 50.28,
+        "fin": 50.62
+       },
+       {
+        "t": "amigo,",
+        "ini": 50.8,
+        "fin": 51.24
+       },
+       {
+        "t": "cocina",
+        "ini": 51.32,
+        "fin": 51.62
+       },
+       {
+        "t": "con",
+        "ini": 51.68,
+        "fin": 51.76
+       },
+       {
+        "t": "nosotros,",
+        "ini": 51.8,
+        "fin": 52.16
+       },
+       {
+        "t": "¡y",
+        "ini": 52.18,
+        "fin": 52.28
+       },
+       {
+        "t": "saldrá",
+        "ini": 52.36,
+        "fin": 52.82
+       },
+       {
+        "t": "bien!",
+        "ini": 52.9,
+        "fin": 53.22
+       }
+      ],
+      "trad": "Beep-boop, Robo, my friend, cook with us, and it'll turn out right!"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "Los jueces la prueban: «¡Demasiado salada! ¡Y dura!»",
+      "ini": 53.56,
+      "fin": 56.84,
+      "palabras": [
+       {
+        "t": "Los",
+        "ini": 53.56,
+        "fin": 53.66
+       },
+       {
+        "t": "jueces",
+        "ini": 53.7,
+        "fin": 54.02
+       },
+       {
+        "t": "la",
+        "ini": 54.08,
+        "fin": 54.18
+       },
+       {
+        "t": "prueban:",
+        "ini": 54.28,
+        "fin": 54.76
+       },
+       {
+        "t": "«¡Demasiado",
+        "ini": 55.0,
+        "fin": 55.54
+       },
+       {
+        "t": "salada!",
+        "ini": 55.62,
+        "fin": 56.1
+       },
+       {
+        "t": "¡Y",
+        "ini": 56.22,
+        "fin": 56.38
+       },
+       {
+        "t": "dura!»",
+        "ini": 56.44,
+        "fin": 56.84
+       }
+      ],
+      "trad": "The judges taste it: «Too salty! And too hard!»"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "Pero Nina, la peque, le da la mano: «¡Vamos, Robo, otra vez!»",
+      "ini": 56.94,
+      "fin": 60.78,
+      "palabras": [
+       {
+        "t": "Pero",
+        "ini": 56.94,
+        "fin": 57.12
+       },
+       {
+        "t": "Nina,",
+        "ini": 57.18,
+        "fin": 57.44
+       },
+       {
+        "t": "la",
+        "ini": 57.52,
+        "fin": 57.58
+       },
+       {
+        "t": "peque,",
+        "ini": 57.66,
+        "fin": 57.92
+       },
+       {
+        "t": "le",
+        "ini": 58.0,
+        "fin": 58.06
+       },
+       {
+        "t": "da",
+        "ini": 58.12,
+        "fin": 58.26
+       },
+       {
+        "t": "la",
+        "ini": 58.34,
+        "fin": 58.44
+       },
+       {
+        "t": "mano:",
+        "ini": 58.6,
+        "fin": 58.96
+       },
+       {
+        "t": "«¡Vamos,",
+        "ini": 59.06,
+        "fin": 59.4
+       },
+       {
+        "t": "Robo,",
+        "ini": 59.56,
+        "fin": 59.9
+       },
+       {
+        "t": "otra",
+        "ini": 60.08,
+        "fin": 60.42
+       },
+       {
+        "t": "vez!»",
+        "ini": 60.5,
+        "fin": 60.78
+       }
+      ],
+      "trad": "But Nina, the little one, takes his hand: «Come on, Robo, again!»"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "Poca sal, bastante azúcar, y el horno no demasiado fuerte,",
+      "ini": 60.98,
+      "fin": 64.66,
+      "palabras": [
+       {
+        "t": "Poca",
+        "ini": 60.98,
+        "fin": 61.3
+       },
+       {
+        "t": "sal,",
+        "ini": 61.46,
+        "fin": 61.78
+       },
+       {
+        "t": "bastante",
+        "ini": 62.04,
+        "fin": 62.3
+       },
+       {
+        "t": "azúcar,",
+        "ini": 62.34,
+        "fin": 62.72
+       },
+       {
+        "t": "y",
+        "ini": 62.76,
+        "fin": 62.8
+       },
+       {
+        "t": "el",
+        "ini": 62.82,
+        "fin": 62.9
+       },
+       {
+        "t": "horno",
+        "ini": 62.92,
+        "fin": 63.24
+       },
+       {
+        "t": "no",
+        "ini": 63.34,
+        "fin": 63.5
+       },
+       {
+        "t": "demasiado",
+        "ini": 63.58,
+        "fin": 64.06
+       },
+       {
+        "t": "fuerte,",
+        "ini": 64.2,
+        "fin": 64.66
+       }
+      ],
+      "trad": "A little salt, enough sugar, and the oven not too hot,"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "y los jueces: «¡Diez puntos! ¡Perfecta!»… ¡y se la comen toda, ay!",
+      "ini": 64.86,
+      "fin": 68.5,
+      "palabras": [
+       {
+        "t": "y",
+        "ini": 64.86,
+        "fin": 64.94
+       },
+       {
+        "t": "los",
+        "ini": 65.0,
+        "fin": 65.16
+       },
+       {
+        "t": "jueces:",
+        "ini": 65.24,
+        "fin": 65.66
+       },
+       {
+        "t": "«¡Diez",
+        "ini": 65.7,
+        "fin": 65.9
+       },
+       {
+        "t": "puntos!",
+        "ini": 66.0,
+        "fin": 66.38
+       },
+       {
+        "t": "¡Perfecta!»…",
+        "ini": 66.44,
+        "fin": 67.0
+       },
+       {
+        "t": "¡y",
+        "ini": 67.12,
+        "fin": 67.14
+       },
+       {
+        "t": "se",
+        "ini": 67.16,
+        "fin": 67.24
+       },
+       {
+        "t": "la",
+        "ini": 67.28,
+        "fin": 67.34
+       },
+       {
+        "t": "comen",
+        "ini": 67.4,
+        "fin": 67.62
+       },
+       {
+        "t": "toda,",
+        "ini": 67.66,
+        "fin": 67.96
+       },
+       {
+        "t": "ay!",
+        "ini": 68.2,
+        "fin": 68.5
+       }
+      ],
+      "trad": "and the judges: «Ten points! Just right!»… and they eat it all, oh my!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¡Demasiado salada! ¡Y grande! ¡Ay, Robo, qué desastre!",
+      "ini": 68.54,
+      "fin": 72.34,
+      "palabras": [
+       {
+        "t": "¡Demasiado",
+        "ini": 68.54,
+        "fin": 69.24
+       },
+       {
+        "t": "salada!",
+        "ini": 69.32,
+        "fin": 69.92
+       },
+       {
+        "t": "¡Y",
+        "ini": 69.98,
+        "fin": 70.04
+       },
+       {
+        "t": "grande!",
+        "ini": 70.04,
+        "fin": 70.44
+       },
+       {
+        "t": "¡Ay,",
+        "ini": 70.74,
+        "fin": 70.9
+       },
+       {
+        "t": "Robo,",
+        "ini": 71.0,
+        "fin": 71.32
+       },
+       {
+        "t": "qué",
+        "ini": 71.46,
+        "fin": 71.62
+       },
+       {
+        "t": "desastre!",
+        "ini": 71.68,
+        "fin": 72.34
+       }
+      ],
+      "trad": "Too salty! And too big! Oh, Robo, what a mess!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¡Demasiado caliente, y no está lo bastante dulce!",
+      "ini": 72.4,
+      "fin": 76.16,
+      "palabras": [
+       {
+        "t": "¡Demasiado",
+        "ini": 72.4,
+        "fin": 73.06
+       },
+       {
+        "t": "caliente,",
+        "ini": 73.12,
+        "fin": 73.76
+       },
+       {
+        "t": "y",
+        "ini": 74.1,
+        "fin": 74.22
+       },
+       {
+        "t": "no",
+        "ini": 74.28,
+        "fin": 74.36
+       },
+       {
+        "t": "está",
+        "ini": 74.4,
+        "fin": 74.72
+       },
+       {
+        "t": "lo",
+        "ini": 74.78,
+        "fin": 74.96
+       },
+       {
+        "t": "bastante",
+        "ini": 75.02,
+        "fin": 75.6
+       },
+       {
+        "t": "dulce!",
+        "ini": 75.74,
+        "fin": 76.16
+       }
+      ],
+      "trad": "Too hot, and it's not sweet enough!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "Demasiada sal, no hay suficiente azúcar… ¡otra vez!",
+      "ini": 76.24,
+      "fin": 79.78,
+      "palabras": [
+       {
+        "t": "Demasiada",
+        "ini": 76.24,
+        "fin": 76.9
+       },
+       {
+        "t": "sal,",
+        "ini": 77.04,
+        "fin": 77.3
+       },
+       {
+        "t": "no",
+        "ini": 77.38,
+        "fin": 77.44
+       },
+       {
+        "t": "hay",
+        "ini": 77.46,
+        "fin": 77.58
+       },
+       {
+        "t": "suficiente",
+        "ini": 77.66,
+        "fin": 78.38
+       },
+       {
+        "t": "azúcar…",
+        "ini": 78.42,
+        "fin": 79.04
+       },
+       {
+        "t": "¡otra",
+        "ini": 79.06,
+        "fin": 79.48
+       },
+       {
+        "t": "vez!",
+        "ini": 79.56,
+        "fin": 79.78
+       }
+      ],
+      "trad": "Too much salt, not enough sugar… try again!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "Bip-bup, Robo, amigo, cocina con nosotros, ¡y saldrá bien!",
+      "ini": 80.06,
+      "fin": 83.7,
+      "palabras": [
+       {
+        "t": "Bip-bup,",
+        "ini": 80.06,
+        "fin": 80.54
+       },
+       {
+        "t": "Robo,",
+        "ini": 80.72,
+        "fin": 81.06
+       },
+       {
+        "t": "amigo,",
+        "ini": 81.24,
+        "fin": 81.72
+       },
+       {
+        "t": "cocina",
+        "ini": 81.8,
+        "fin": 82.1
+       },
+       {
+        "t": "con",
+        "ini": 82.14,
+        "fin": 82.24
+       },
+       {
+        "t": "nosotros,",
+        "ini": 82.26,
+        "fin": 82.64
+       },
+       {
+        "t": "¡y",
+        "ini": 82.66,
+        "fin": 82.74
+       },
+       {
+        "t": "saldrá",
+        "ini": 82.86,
+        "fin": 83.28
+       },
+       {
+        "t": "bien!",
+        "ini": 83.36,
+        "fin": 83.7
+       }
+      ],
+      "trad": "Beep-boop, Robo, my friend, cook with us, and it'll turn out right!"
+     },
+     {
+      "seccion": "Bridge",
+      "texto": "¡Demasiado caliente! ¡Demasiado frío! ¡Demasiado grande! ¡No, no, no!",
+      "ini": 83.82,
+      "fin": 90.84,
+      "palabras": [
+       {
+        "t": "¡Demasiado",
+        "ini": 83.82,
+        "fin": 84.48
+       },
+       {
+        "t": "caliente!",
+        "ini": 84.54,
+        "fin": 85.24
+       },
+       {
+        "t": "¡Demasiado",
+        "ini": 85.72,
+        "fin": 86.54
+       },
+       {
+        "t": "frío!",
+        "ini": 86.68,
+        "fin": 87.36
+       },
+       {
+        "t": "¡Demasiado",
+        "ini": 87.62,
+        "fin": 88.28
+       },
+       {
+        "t": "grande!",
+        "ini": 88.34,
+        "fin": 88.94
+       },
+       {
+        "t": "¡No,",
+        "ini": 89.52,
+        "fin": 89.82
+       },
+       {
+        "t": "no,",
+        "ini": 90.04,
+        "fin": 90.24
+       },
+       {
+        "t": "no!",
+        "ini": 90.52,
+        "fin": 90.84
+       }
+      ],
+      "trad": "Too hot! Too cold! Too big! No, no, no!"
+     },
+     {
+      "seccion": "Bridge",
+      "texto": "Lo bastante caliente, dulce y grande para todos. ¡Vamos!",
+      "ini": 93.36,
+      "fin": 98.98,
+      "palabras": [
+       {
+        "t": "Lo",
+        "ini": 93.36,
+        "fin": 93.5
+       },
+       {
+        "t": "bastante",
+        "ini": 93.54,
+        "fin": 94.0
+       },
+       {
+        "t": "caliente,",
+        "ini": 94.06,
+        "fin": 94.74
+       },
+       {
+        "t": "dulce",
+        "ini": 95.24,
+        "fin": 95.58
+       },
+       {
+        "t": "y",
+        "ini": 95.62,
+        "fin": 95.66
+       },
+       {
+        "t": "grande",
+        "ini": 95.72,
+        "fin": 96.16
+       },
+       {
+        "t": "para",
+        "ini": 96.72,
+        "fin": 97.04
+       },
+       {
+        "t": "todos.",
+        "ini": 97.18,
+        "fin": 98.1
+       },
+       {
+        "t": "¡Vamos!",
+        "ini": 98.1,
+        "fin": 98.98
+       }
+      ],
+      "trad": "Hot enough, sweet enough and big enough for everyone. Let's go!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "¡Demasiado salada! ¡Y grande! ¡Ay, Robo, qué desastre!",
+      "ini": 99.06,
+      "fin": 102.82,
+      "palabras": [
+       {
+        "t": "¡Demasiado",
+        "ini": 99.06,
+        "fin": 99.72
+       },
+       {
+        "t": "salada!",
+        "ini": 99.82,
+        "fin": 100.42
+       },
+       {
+        "t": "¡Y",
+        "ini": 100.46,
+        "fin": 100.5
+       },
+       {
+        "t": "grande!",
+        "ini": 100.54,
+        "fin": 100.94
+       },
+       {
+        "t": "¡Ay,",
+        "ini": 101.22,
+        "fin": 101.38
+       },
+       {
+        "t": "Robo,",
+        "ini": 101.46,
+        "fin": 101.8
+       },
+       {
+        "t": "qué",
+        "ini": 101.94,
+        "fin": 102.1
+       },
+       {
+        "t": "desastre!",
+        "ini": 102.16,
+        "fin": 102.82
+       }
+      ],
+      "trad": "Too salty! And too big! Oh, Robo, what a mess!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "¡Demasiado caliente, y no está lo bastante dulce!",
+      "ini": 102.88,
+      "fin": 106.62,
+      "palabras": [
+       {
+        "t": "¡Demasiado",
+        "ini": 102.88,
+        "fin": 103.54
+       },
+       {
+        "t": "caliente,",
+        "ini": 103.62,
+        "fin": 104.24
+       },
+       {
+        "t": "y",
+        "ini": 104.62,
+        "fin": 104.68
+       },
+       {
+        "t": "no",
+        "ini": 104.76,
+        "fin": 104.84
+       },
+       {
+        "t": "está",
+        "ini": 104.88,
+        "fin": 105.2
+       },
+       {
+        "t": "lo",
+        "ini": 105.28,
+        "fin": 105.44
+       },
+       {
+        "t": "bastante",
+        "ini": 105.5,
+        "fin": 106.08
+       },
+       {
+        "t": "dulce!",
+        "ini": 106.22,
+        "fin": 106.62
+       }
+      ],
+      "trad": "Too hot, and it's not sweet enough!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "Demasiada sal, no hay suficiente azúcar… ¡otra vez!",
+      "ini": 106.72,
+      "fin": 110.34,
+      "palabras": [
+       {
+        "t": "Demasiada",
+        "ini": 106.72,
+        "fin": 107.38
+       },
+       {
+        "t": "sal,",
+        "ini": 107.54,
+        "fin": 107.8
+       },
+       {
+        "t": "no",
+        "ini": 107.86,
+        "fin": 107.92
+       },
+       {
+        "t": "hay",
+        "ini": 107.94,
+        "fin": 108.04
+       },
+       {
+        "t": "suficiente",
+        "ini": 108.12,
+        "fin": 108.88
+       },
+       {
+        "t": "azúcar…",
+        "ini": 108.94,
+        "fin": 109.5
+       },
+       {
+        "t": "¡otra",
+        "ini": 109.56,
+        "fin": 109.96
+       },
+       {
+        "t": "vez!",
+        "ini": 110.04,
+        "fin": 110.34
+       }
+      ],
+      "trad": "Too much salt, not enough sugar… try again!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "Bip-bup, Robo, amigo, cocina con nosotros, ¡y saldrá bien!",
+      "ini": 110.52,
+      "fin": 114.18,
+      "palabras": [
+       {
+        "t": "Bip-bup,",
+        "ini": 110.52,
+        "fin": 111.02
+       },
+       {
+        "t": "Robo,",
+        "ini": 111.24,
+        "fin": 111.56
+       },
+       {
+        "t": "amigo,",
+        "ini": 111.76,
+        "fin": 112.2
+       },
+       {
+        "t": "cocina",
+        "ini": 112.28,
+        "fin": 112.58
+       },
+       {
+        "t": "con",
+        "ini": 112.62,
+        "fin": 112.72
+       },
+       {
+        "t": "nosotros,",
+        "ini": 112.76,
+        "fin": 113.12
+       },
+       {
+        "t": "¡y",
+        "ini": 113.16,
+        "fin": 113.22
+       },
+       {
+        "t": "saldrá",
+        "ini": 113.36,
+        "fin": 113.76
+       },
+       {
+        "t": "bien!",
+        "ini": 113.86,
+        "fin": 114.18
+       }
+      ],
+      "trad": "Beep-boop, Robo, my friend, cook with us, and it'll turn out right!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "¡Demasiado salada! ¡Y grande! ¡Ay, Robo, qué desastre!",
+      "ini": 114.3,
+      "fin": 118.06,
+      "palabras": [
+       {
+        "t": "¡Demasiado",
+        "ini": 114.3,
+        "fin": 114.96
+       },
+       {
+        "t": "salada!",
+        "ini": 115.06,
+        "fin": 115.64
+       },
+       {
+        "t": "¡Y",
+        "ini": 115.7,
+        "fin": 115.74
+       },
+       {
+        "t": "grande!",
+        "ini": 115.74,
+        "fin": 116.16
+       },
+       {
+        "t": "¡Ay,",
+        "ini": 116.46,
+        "fin": 116.62
+       },
+       {
+        "t": "Robo,",
+        "ini": 116.72,
+        "fin": 117.04
+       },
+       {
+        "t": "qué",
+        "ini": 117.18,
+        "fin": 117.34
+       },
+       {
+        "t": "desastre!",
+        "ini": 117.42,
+        "fin": 118.06
+       }
+      ],
+      "trad": "Too salty! And too big! Oh, Robo, what a mess!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "¡Demasiado caliente, y no está lo bastante dulce!",
+      "ini": 118.12,
+      "fin": 121.86,
+      "palabras": [
+       {
+        "t": "¡Demasiado",
+        "ini": 118.12,
+        "fin": 118.78
+       },
+       {
+        "t": "caliente,",
+        "ini": 118.86,
+        "fin": 119.5
+       },
+       {
+        "t": "y",
+        "ini": 119.84,
+        "fin": 119.92
+       },
+       {
+        "t": "no",
+        "ini": 120.0,
+        "fin": 120.08
+       },
+       {
+        "t": "está",
+        "ini": 120.12,
+        "fin": 120.44
+       },
+       {
+        "t": "lo",
+        "ini": 120.52,
+        "fin": 120.68
+       },
+       {
+        "t": "bastante",
+        "ini": 120.74,
+        "fin": 121.32
+       },
+       {
+        "t": "dulce!",
+        "ini": 121.46,
+        "fin": 121.86
+       }
+      ],
+      "trad": "Too hot, and it's not sweet enough!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "Demasiada sal, no hay suficiente azúcar… ¡otra vez!",
+      "ini": 121.98,
+      "fin": 125.54,
+      "palabras": [
+       {
+        "t": "Demasiada",
+        "ini": 121.98,
+        "fin": 122.62
+       },
+       {
+        "t": "sal,",
+        "ini": 122.78,
+        "fin": 123.02
+       },
+       {
+        "t": "no",
+        "ini": 123.1,
+        "fin": 123.16
+       },
+       {
+        "t": "hay",
+        "ini": 123.18,
+        "fin": 123.3
+       },
+       {
+        "t": "suficiente",
+        "ini": 123.38,
+        "fin": 124.12
+       },
+       {
+        "t": "azúcar…",
+        "ini": 124.18,
+        "fin": 124.74
+       },
+       {
+        "t": "¡otra",
+        "ini": 124.8,
+        "fin": 125.2
+       },
+       {
+        "t": "vez!",
+        "ini": 125.28,
+        "fin": 125.54
+       }
+      ],
+      "trad": "Too much salt, not enough sugar… try again!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "Bip-bup, Robo, amigo, cocina con nosotros, ¡y saldrá bien!",
+      "ini": 125.76,
+      "fin": 129.38,
+      "palabras": [
+       {
+        "t": "Bip-bup,",
+        "ini": 125.76,
+        "fin": 126.32
+       },
+       {
+        "t": "Robo,",
+        "ini": 126.48,
+        "fin": 126.8
+       },
+       {
+        "t": "amigo,",
+        "ini": 127.0,
+        "fin": 127.44
+       },
+       {
+        "t": "cocina",
+        "ini": 127.52,
+        "fin": 127.82
+       },
+       {
+        "t": "con",
+        "ini": 127.86,
+        "fin": 127.96
+       },
+       {
+        "t": "nosotros,",
+        "ini": 128.0,
+        "fin": 128.36
+       },
+       {
+        "t": "¡y",
+        "ini": 128.38,
+        "fin": 128.46
+       },
+       {
+        "t": "saldrá",
+        "ini": 128.6,
+        "fin": 129.0
+       },
+       {
+        "t": "bien!",
+        "ini": 129.08,
+        "fin": 129.38
+       }
+      ],
+      "trad": "Beep-boop, Robo, my friend, cook with us, and it'll turn out right!"
+     },
+     {
+      "seccion": "Outro",
+      "texto": "Robo ha aprendido: pide ayuda a tus amigos. ¡Bip! Y ahora… ¿y mi trozo?",
+      "ini": 129.58,
+      "fin": 135.66,
+      "palabras": [
+       {
+        "t": "Robo",
+        "ini": 129.58,
+        "fin": 129.84
+       },
+       {
+        "t": "ha",
+        "ini": 129.92,
+        "fin": 130.0
+       },
+       {
+        "t": "aprendido:",
+        "ini": 130.0,
+        "fin": 130.72
+       },
+       {
+        "t": "pide",
+        "ini": 131.0,
+        "fin": 131.26
+       },
+       {
+        "t": "ayuda",
+        "ini": 131.34,
+        "fin": 131.72
+       },
+       {
+        "t": "a",
+        "ini": 131.74,
+        "fin": 131.78
+       },
+       {
+        "t": "tus",
+        "ini": 131.82,
+        "fin": 132.02
+       },
+       {
+        "t": "amigos.",
+        "ini": 132.12,
+        "fin": 132.86
+       },
+       {
+        "t": "¡Bip!",
+        "ini": 133.34,
+        "fin": 133.68
+       },
+       {
+        "t": "Y",
+        "ini": 134.06,
+        "fin": 134.1
+       },
+       {
+        "t": "ahora…",
+        "ini": 134.18,
+        "fin": 134.6
+       },
+       {
+        "t": "¿y",
+        "ini": 135.02,
+        "fin": 135.08
+       },
+       {
+        "t": "mi",
+        "ini": 135.12,
+        "fin": 135.2
+       },
+       {
+        "t": "trozo?",
+        "ini": 135.26,
+        "fin": 135.66
+       }
+      ],
+      "trad": "Robo has learned: ask your friends for help. Beep! And now… where's my slice?"
+     }
+    ],
+    "duracion": 137.16
+   },
+   "preguntas": [
+    {
+     "en": "What was wrong with Robo's first cake?",
+     "en_op": [
+      "It was too salty and not sweet enough",
+      "It was too small and too cold",
+      "It was perfect"
+     ],
+     "es": "¿Qué le pasaba a la primera tarta de Robo?",
+     "es_op": [
+      "Estaba demasiado salada y no estaba lo bastante dulce",
+      "Era demasiado pequeña y estaba demasiado fría",
+      "Estaba perfecta"
+     ]
+    },
+    {
+     "en": "Who helped Robo make a better cake?",
+     "en_op": [
+      "Little Nina",
+      "The judges",
+      "Nobody"
+     ],
+     "es": "¿Quién ayudó a Robo a hacer una tarta mejor?",
+     "es_op": [
+      "La pequeña Nina",
+      "Los jueces",
+      "Nadie"
+     ]
+    },
+    {
+     "en": "The cake didn't fit through the door. It was too ___.",
+     "en_op": [
+      "big",
+      "small",
+      "sweet"
+     ],
+     "es": "La tarta no cabía por la puerta. Era demasiado ___.",
+     "es_op": [
+      "grande",
+      "pequeña",
+      "dulce"
+     ]
+    }
+   ]
   }
  ]
 }
