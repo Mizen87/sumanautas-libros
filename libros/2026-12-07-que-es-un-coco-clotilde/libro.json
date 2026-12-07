@@ -1,0 +1,98 @@
+{
+ "id": "2026-12-07-que-es-un-coco-clotilde",
+ "fecha": "2026-12-07",
+ "tramo": "peques",
+ "edad": 5,
+ "dibujos": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "titulo": [
+  "¡Que es un coco, Clotilde!",
+  "It's a Coconut, Clotilde!"
+ ],
+ "paginas": [
+  {
+   "es": "La gallina Clotilde quiere un pollito. En la playa, junto a las rocas, encuentra algo marrón y peludo. —¡Un huevo! ¡Mi huevo! Se sienta encima. —Shhh. Que va a nacer.",
+   "en": "Clotilde the hen wants a chick. On the beach, by the rocks, she finds something brown and hairy. “An egg! My egg!” She sits on it. “Shhh. It's about to hatch.”"
+  },
+  {
+   "es": "Llegan tres monos: grande, mediano y chiquitín. Imitan su cacareo: —¡Co-co-COCO! ¡Que es un coco, Clotilde! Clotilde agacha la cresta. Le da vergüenza. Pero no se levanta: es SU huevo.",
+   "en": "Along come three monkeys: big, middle-sized and tiny. They copy her clucking: “Co-co-COCO! It's a coconut, Clotilde!” Clotilde lowers her comb. She feels embarrassed. But she doesn't get up: it's HER egg."
+  },
+  {
+   "es": "¡BRRRUM! ¡Tormenta! Los monos suben a una cueva en las rocas. —¡Que es un coco, Clotilde! ¡Déjalo y sube! Ella no deja su huevo solo. Lo empuja hacia las rocas.",
+   "en": "RUMBLE! A storm! The monkeys climb up to a cave in the rocks. “It's a coconut, Clotilde! Leave it and come up!” She won't leave her egg alone. She pushes it towards the rocks."
+  },
+  {
+   "es": "¡FIUUU! Una ola se lleva el coco... ¡con Clotilde agarrada! Abre el pico... y lo cierra. ¿Pedir ayuda a los que se reían? —¡MONOS! ¡Nos lleva el mar! ¡AYUDADME!",
+   "en": "WHOOSH! A wave carries off the coconut... with Clotilde holding on! She opens her beak... and closes it. Ask for help from the ones who laughed? “MONKEYS! The sea is taking us! HELP ME!”"
+  },
+  {
+   "es": "Los monos bajan corriendo. El grande agarra la cola del mediano; el mediano, la del chiquitín... ¡No llega! El chiquitín estira, estira... ¡y atrapa a Clotilde por una pata! ¡AÚPA!",
+   "en": "The monkeys run down. The big one grabs the middle one's tail; the middle one grabs the tiny one's... It doesn't reach! The tiny one stretches and stretches... and catches Clotilde by one leg! HEAVE-HO!"
+  },
+  {
+   "es": "—Perdón por el co-co-COCO —dicen los monos, colorados—. Lo cuidaremos contigo. Clotilde sonríe. Muchas lunas después, por un ojito del coco, ¡asoma una hojita verde!",
+   "en": "“Sorry about the co-co-COCO,” say the monkeys, red-faced. “We'll look after it with you.” Clotilde smiles. Many moons later, out of a little eye on the coconut, peeps a little green leaf!"
+  },
+  {
+   "es": "Ni pico ni plumas: no es un pollito. Clotilde suelta un lagrimón. El chiquitín le da toquecitos en el ala: —Es TU hojita, Clotilde. Y la plantan juntos en la arena.",
+   "en": "No beak, no feathers: it isn't a chick. Clotilde lets out a big tear. The tiny monkey pats her wing: “It's YOUR little leaf, Clotilde.” And they plant it together in the sand."
+  },
+  {
+   "es": "Años después, la palmera da cocos. Los monos empollan uno, con Clotilde encima: ¡una torre! Pasa un cangrejo: —¡Que es un c...! —¡SHHHH! —dicen todos—. Que va a nacer.",
+   "en": "Years later, the palm tree grows coconuts. The monkeys sit on one to hatch it, with Clotilde on top: a tower! A crab walks by: “It's a c...!” “SHHHH!” says everyone. “It's about to hatch.”"
+  }
+ ],
+ "preguntas": [
+  {
+   "es": [
+    "¿Qué cree Clotilde que ha encontrado?",
+    "Un huevo",
+    "Una pelota",
+    "Una piedra"
+   ],
+   "en": [
+    "What does Clotilde think she has found?",
+    "An egg",
+    "A ball",
+    "A stone"
+   ]
+  },
+  {
+   "es": [
+    "¿A quién pide ayuda Clotilde cuando la ola se lleva el coco?",
+    "A los monos",
+    "A nadie",
+    "A una tortuga"
+   ],
+   "en": [
+    "Who does Clotilde ask for help when the wave drags the coconut?",
+    "The monkeys",
+    "Nobody",
+    "A turtle"
+   ]
+  },
+  {
+   "es": [
+    "¿Qué hacen con la hojita?",
+    "La plantan",
+    "Se la comen",
+    "La tiran al mar"
+   ],
+   "en": [
+    "What do they do with the little leaf?",
+    "They plant it",
+    "They eat it",
+    "They throw it in the sea"
+   ]
+  }
+ ]
+}
