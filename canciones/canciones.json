@@ -102238,7 +102238,7 @@
        },
        {
         "t": "derecha,",
-        "ini": 5.88,
+        "ini": 5.86,
         "fin": 6.42
        },
        {
@@ -102366,12 +102366,12 @@
        },
        {
         "t": "mucho,",
-        "ini": 15.48,
+        "ini": 15.5,
         "fin": 15.86
        },
        {
         "t": "mucho",
-        "ini": 16.04,
+        "ini": 16.02,
         "fin": 16.36
        },
        {
@@ -102582,18 +102582,18 @@
        },
        {
         "t": "escrito,",
-        "ini": 31.06,
+        "ini": 31.04,
         "fin": 31.64
        },
        {
         "t": "y",
         "ini": 31.76,
-        "fin": 31.82
+        "fin": 31.8
        },
        {
         "t": "ahora",
         "ini": 31.88,
-        "fin": 32.24
+        "fin": 32.2
        },
        {
         "t": "lo",
@@ -102631,13 +102631,13 @@
        },
        {
         "t": "dónde?",
-        "ini": 34.44,
+        "ini": 34.46,
         "fin": 34.74
        },
        {
         "t": "¿Y",
         "ini": 34.8,
-        "fin": 34.86
+        "fin": 34.84
        },
        {
         "t": "cuándo?",
@@ -102651,7 +102651,7 @@
        },
        {
         "t": "derecha,",
-        "ini": 36.82,
+        "ini": 36.8,
         "fin": 37.44
        },
        {
@@ -102690,7 +102690,7 @@
        },
        {
         "t": "el",
-        "ini": 39.78,
+        "ini": 39.76,
         "fin": 39.88
        },
        {
@@ -102828,7 +102828,7 @@
       "seccion": "Verse 2",
       "texto": "«¿Y el Quijote?» «¡Fue escrito por Cervantes!»",
       "ini": 52.78,
-      "fin": 55.88,
+      "fin": 55.96,
       "palabras": [
        {
         "t": "«¿Y",
@@ -102862,8 +102862,8 @@
        },
        {
         "t": "Cervantes!»",
-        "ini": 55.22,
-        "fin": 55.88
+        "ini": 55.2,
+        "fin": 55.96
        }
       ],
       "trad": "«And Don Quixote?» «It was written by Cervantes!»"
@@ -102994,7 +102994,7 @@
        },
        {
         "t": "escrito,",
-        "ini": 81.56,
+        "ini": 81.54,
         "fin": 82.16
        },
        {
@@ -103146,13 +103146,13 @@
        },
        {
         "t": "repente,",
-        "ini": 93.26,
+        "ini": 93.24,
         "fin": 93.72
        },
        {
         "t": "¡CRAS!",
         "ini": 93.84,
-        "fin": 94.26
+        "fin": 94.24
        },
        {
         "t": "¡Un",
@@ -103186,7 +103186,7 @@
        },
        {
         "t": "el",
-        "ini": 96.32,
+        "ini": 96.34,
         "fin": 96.42
        },
        {
@@ -103305,7 +103305,7 @@
        {
         "t": "fui",
         "ini": 104.14,
-        "fin": 104.36
+        "fin": 104.34
        },
        {
         "t": "yo!»",
@@ -103319,7 +103319,7 @@
       "seccion": "Verse 3",
       "texto": "«Gracias por decir la verdad, Max… ¡y es de plástico, mira!»",
       "ini": 105.4,
-      "fin": 109.04,
+      "fin": 109.0,
       "palabras": [
        {
         "t": "«Gracias",
@@ -103374,7 +103374,7 @@
        {
         "t": "mira!»",
         "ini": 108.66,
-        "fin": 109.04
+        "fin": 109.0
        }
       ],
       "trad": "«Thanks for telling the truth, Max… and it's made of plastic, look!»"
@@ -103393,7 +103393,7 @@
        {
         "t": "hecho!",
         "ini": 110.8,
-        "fin": 111.26
+        "fin": 111.24
        },
        {
         "t": "¡Fueron",
@@ -103417,7 +103417,7 @@
        },
        {
         "t": "¡Sí,",
-        "ini": 115.94,
+        "ini": 115.46,
         "fin": 116.26
        },
        {
@@ -103495,12 +103495,12 @@
      {
       "seccion": "Final Chorus",
       "texto": "¡Fue inventado, fue construido hace muchísimo tiempo!",
-      "ini": 126.5,
+      "ini": 126.22,
       "fin": 130.44,
       "palabras": [
        {
         "t": "¡Fue",
-        "ini": 126.5,
+        "ini": 126.22,
         "fin": 126.66
        },
        {
@@ -103624,12 +103624,12 @@
        {
         "t": "¡Izquierda,",
         "ini": 136.8,
-        "fin": 137.48
+        "fin": 137.46
        },
        {
         "t": "derecha,",
         "ini": 137.88,
-        "fin": 138.52
+        "fin": 138.5
        },
        {
         "t": "vamos!",
@@ -103652,7 +103652,7 @@
        },
        {
         "t": "con",
-        "ini": 139.72,
+        "ini": 139.7,
         "fin": 139.9
        },
        {
@@ -103696,12 +103696,12 @@
      {
       "seccion": "Final Chorus",
       "texto": "¡Fue inventado, fue construido hace muchísimo tiempo!",
-      "ini": 143.04,
+      "ini": 143.34,
       "fin": 147.3,
       "palabras": [
        {
         "t": "¡Fue",
-        "ini": 143.04,
+        "ini": 143.34,
         "fin": 143.48
        },
        {
@@ -103771,7 +103771,7 @@
        {
         "t": "ahora",
         "ini": 149.8,
-        "fin": 150.16
+        "fin": 150.14
        },
        {
         "t": "lo",
@@ -103864,7 +103864,7 @@
        {
         "t": "por",
         "ini": 157.48,
-        "fin": 157.62
+        "fin": 157.6
        },
        {
         "t": "el",
