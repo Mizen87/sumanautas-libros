@@ -35,11 +35,12 @@
       });
     });
     [].forEach.call(document.querySelectorAll(".oir"), function (b) { etiqueta(b, "oir"); });
+    // [14-dic] a su página fija (la que guarda Google): cuento/<id>.html o story/<id>.html, cancion/<id>.html o song/<id>.html
     [].forEach.call(document.querySelectorAll("[data-lector]"), function (a) {   // el lector se abre en el mismo idioma
-      a.href = "lector.html?id=" + encodeURIComponent(a.dataset.lector) + (idioma === "en" ? "&lang=en" : "");
+      a.href = (idioma === "en" ? "story/" : "cuento/") + encodeURIComponent(a.dataset.lector) + ".html";
     });
     [].forEach.call(document.querySelectorAll("[data-cancion]"), function (a) {  // [30-oct] la canción, en el idioma CONTRARIO al de la web
-      a.href = "cancion.html?id=" + encodeURIComponent(a.dataset.cancion) + (idioma === "en" ? "&lang=en" : "");
+      a.href = (idioma === "en" ? "song/" : "cancion/") + encodeURIComponent(a.dataset.cancion) + ".html";
     });
     [].forEach.call(document.querySelectorAll(".idioma button"), function (b) {
       b.setAttribute("aria-pressed", String(b.dataset.idioma === idioma));

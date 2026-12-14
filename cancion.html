@@ -122,10 +122,15 @@ button { font: inherit; cursor: pointer; }
 (function () {
   "use strict";
   var q = location.search;
-  var id = decodeURIComponent((q.match(/[?&]id=([^&]+)/) || [])[1] || "");
+  /* [14-dic, él: «Sí, hazlo»] cada canción tiene además su PÁGINA FIJA para Google: cancion/<id>.html (web en español: cantada en
+     inglés) y song/<id>.html (en inglés: cantada en español), con su título y su letra ya escritos (genera_web.py). Es esta misma
+     página: ahí el id y el idioma vienen en <html data-cancion data-idioma> (y <base href="../">). En cancion.html?id=…, como siempre. */
+  var raiz = document.documentElement;
+  var fija = !!raiz.dataset.cancion;
+  var id = raiz.dataset.cancion || decodeURIComponent((q.match(/[?&]id=([^&]+)/) || [])[1] || "");
   function lee(k) { try { return window.localStorage.getItem(k); } catch (e) { return null; } }
   function guarda(k, v) { try { window.localStorage.setItem(k, v); } catch (e) { /* da igual */ } }
-  var idioma = (q.match(/[?&]lang=(es|en)\b/) || [])[1] || lee("sumanautas-idioma") || "es";
+  var idioma = raiz.dataset.idioma || (q.match(/[?&]lang=(es|en)\b/) || [])[1] || lee("sumanautas-idioma") || "es";
   var TXT = {
     es: { volver: "Canciones", sig: "Siguiente canción ▶", sigCorto: "Siguiente canción", simul: "Simultáneo: las dos letras a la vez", seguido: "▶▶ Seguidas: al acabar, pasa a la siguiente", cuenta: "La siguiente empieza en {n}…", atras: "Volver a las canciones", menos: "Letra más pequeña", mas: "Letra más grande", cargando: "Cargando la canción…", nohay: "No encontramos esta canción.", ver: "Ver en español", verMeta: "Ver en inglés",
           play: "Reproducir", pausa: "Pausa", reinicia: "Desde el principio", finT: "¡Muy bien!",
@@ -172,6 +177,18 @@ button { font: inherit; cursor: pointer; }
   }
   document.documentElement.style.setProperty("--letra", letraPx() + "px");
   function canta() { return idioma === "en" ? "es" : "en"; }     // el idioma CONTRARIO al de la web
+  /* [14-dic] la página fija de una canción en ese idioma de la web, y el título, la descripción y la «canónica» (la que Google debe
+     guardar) de la que suena: los de su página fija (web/canciones.json, «seo») */
+  function paginaDe(x, l) { return new URL((l === "en" ? "song/" : "cancion/") + encodeURIComponent(x) + ".html", document.baseURI).href; }
+  function cabecera(titulo) {
+    var k = idioma === "en" ? 1 : 0;
+    document.title = c.seo ? c.seo.t[k] : titulo + " · Sumanautas";
+    var d = document.querySelector('meta[name="description"]');
+    if (d && c.seo) d.setAttribute("content", c.seo.d[k]);
+    var can = document.querySelector('link[rel="canonical"]');
+    if (!can) { can = document.createElement("link"); can.rel = "canonical"; document.head.appendChild(can); }
+    can.href = paginaDe(c.id, idioma);
+  }
   function mm(s) { s = Math.max(0, Math.floor(s || 0)); return Math.floor(s / 60) + ":" + ("0" + (s % 60)).slice(-2); }
   function el(tag, cls, txt) { var x = document.createElement(tag); if (cls) x.className = cls; if (txt != null) x.textContent = txt; return x; }
 
@@ -189,7 +206,7 @@ button { font: inherit; cursor: pointer; }
     if (!c) { main.appendChild(el("p", "aviso", T().nohay)); return; }
     var m = canta(), titulo = c.t[m === "en" ? 1 : 0], trad = c.t[m === "en" ? 0 : 1];
     tit.textContent = titulo;
-    document.title = titulo + " · Sumanautas";
+    cabecera(titulo);
     var lado = el("div", "lado");
     var img = el("img", "portada"); img.src = "canciones/" + encodeURIComponent(c.id) + "/portada.jpg"; img.alt = ""; img.width = 768; img.height = 768;
     lado.appendChild(img);
@@ -208,7 +225,7 @@ button { font: inherit; cursor: pointer; }
     // desde una infantil, siguiente/anterior/«Seguidas» solo pasan por las infantiles; desde una de las demás, solo por las demás.
     var carril = datos.canciones.filter(function (x) { return !!x.inf === !!c.inf; });
     var i = carril.indexOf(c), n = carril.length, sig = carril[(i + 1) % n], ant = carril[(i - 1 + n) % n];
-    function enlace(x) { return "?id=" + encodeURIComponent(x.id) + (idioma === "en" ? "&lang=en" : ""); }
+    function enlace(x) { return fija ? paginaDe(x.id, idioma) : "?id=" + encodeURIComponent(x.id) + (idioma === "en" ? "&lang=en" : ""); }
     function salta(x) {
       id = x.id; traduce = false; if (history.replaceState) history.replaceState(null, "", enlace(x)); pinta();
       if (!document.hidden) window.scrollTo(0, 0);
@@ -321,7 +338,7 @@ button { font: inherit; cursor: pointer; }
         // letra y la portada; se vuelve a lo que se vio funcionar en su foto: uno nuevo por línea)
         navigator.mediaSession.metadata = new MediaMetadata({ title: ti, artist: ar,
           album: titulo + " · Sumanautas",      // ([30-oct, él] «la 2»: la línea gris, el nombre de la canción)
-          artwork: [{ src: new URL("canciones/" + encodeURIComponent(c.id) + "/portada.jpg", location.href).href, sizes: "768x768", type: "image/jpeg" }] });
+          artwork: [{ src: new URL("canciones/" + encodeURIComponent(c.id) + "/portada.jpg", document.baseURI).href, sizes: "768x768", type: "image/jpeg" }] });
         metaDe = c.id + idioma;
       } catch (e) { /* navegador sin Media Session */ }
     }
@@ -358,7 +375,7 @@ button { font: inherit; cursor: pointer; }
   [].forEach.call(document.querySelectorAll(".idioma button"), function (b) {
     b.addEventListener("click", function () {
       idioma = b.dataset.idioma === "en" ? "en" : "es"; guarda("sumanautas-idioma", idioma); traduce = false;
-      if (history.replaceState) history.replaceState(null, "", "?id=" + encodeURIComponent(id) + (idioma === "en" ? "&lang=en" : ""));
+      if (history.replaceState) history.replaceState(null, "", fija ? paginaDe(id, idioma) : "?id=" + encodeURIComponent(id) + (idioma === "en" ? "&lang=en" : ""));
       pinta();
     });
   });

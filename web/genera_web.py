@@ -27,7 +27,7 @@ los demás, las MUESTRA primeras páginas y después «¿Quieres saber cómo sig
 NUNCA nombra Android ni Google Play. No toca privacidad.html ni soporte.html (los enlaza el App Store), ni hace git.
 
 Uso:  python3 web/genera_web.py        (cada lunes, después de genera_libro.py: ver «publica» en genera_libro.py)"""
-import datetime, glob, hashlib, html, io, json, os, re, sys, urllib.parse
+import datetime, glob, hashlib, html, io, json, os, re, subprocess, sys, urllib.parse
 from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
 
 WEB = os.path.dirname(os.path.abspath(__file__))
@@ -125,7 +125,8 @@ def datos_lector(b, lj, entero):
                          "audio": f"es_p{i + 1}.mp3" in arch and f"en_p{i + 1}.mp3" in arch})
     tit = b["titulo"]
     return {"id": b["id"], "titulo": [tit[0], tit[1] if len(tit) > 1 else tit[0]], "tramo": b["tramo"], "entero": entero,
-            "total": len(pags), "titulo_audio": "es_titulo.mp3" in arch and "en_titulo.mp3" in arch, "paginas": legibles}
+            "total": len(pags), "titulo_audio": "es_titulo.mp3" in arch and "en_titulo.mp3" in arch, "paginas": legibles,
+            "seo": seo_cuento(b)}
 
 
 def escribe_si_cambia(ruta, texto):
@@ -331,7 +332,7 @@ def tiendas(clase=""):
 def tarjeta(b, n, ultima):
     t = TRAMOS[b["tramo"]]
     idq = urllib.parse.quote(b["id"])
-    url = f"lector.html?id={idq}"
+    url = fija_cuento(b["id"], "es")          # [14-dic] su página fija (web/app.js la cambia a story/… con la web en inglés)
     entero = b["_entero"]
     leer_es, leer_en = ("Leer", "Read") if entero else ("Leer el principio", "Read the beginning")
     tienda_es, tienda_en = (("Más cuentos en Sumanautas", "More stories in Sumanautas") if entero
@@ -401,10 +402,11 @@ def canciones():
             im = Image.open(os.path.join(d, "portada.jpg")).convert("RGB"); im.thumbnail((480, 480)); guarda_jpg(im, mini, 70)
         x = {"id": c["id"], "t": [c["titulo_es"], c["titulo_en"]], "entera": entera}
         if inf: x["inf"] = True
+        x["seo"] = seo_cancion(c, inf)                  # [14-dic] el título y la descripción de su página fija
         for idi in ("en", "es"):
             l = c[idi]; corte = l["duracion"] * (1 if entera else MUESTRA_CANCION)
             x[idi] = {"d": round(corte, 2), "l": [[ln["texto"], ln["ini"], [w["ini"] for w in ln["palabras"]], ln.get("trad", "")] for ln in l["lineas"] if entera or ln["ini"] < corte - 1]}
-        datos.append(x); lista.append(dict(c, _n=n, _entera=entera, _inf=inf))
+        datos.append(x); lista.append(dict(c, _n=n, _entera=entera, _inf=inf, _x=x))
     escribe_si_cambia(os.path.join(WEB, "canciones.json"), json.dumps({"canciones": datos}, ensure_ascii=False, separators=(",", ":")) + "\n")
     return [c for c in lista if c["_inf"]] + list(reversed([c for c in lista if not c["_inf"]]))
 
@@ -416,12 +418,12 @@ def tarjeta_cancion(c):
                "" if c["_entera"] else '<span class="sello muestra" data-en="Preview">Muestra</span>')
     return f"""
     <li class="cancion" id="c-{e(c['id'])}">
-      <a class="tapa-c" href="cancion.html?id={idq}" data-cancion="{e(c['id'])}">
+      <a class="tapa-c" href="{fija_cancion(c['id'], 'es')}" data-cancion="{e(c['id'])}">
         <img src="web/canciones/{idq}.jpg" width="480" height="480" loading="lazy" decoding="async" alt="" >
         <img class="bandera-c" src="web/bandera_gb.png" data-en-src="web/bandera_es.png" width="34" height="24" alt="Cantada en inglés" data-en-alt="Sung in Spanish">
         {candado}
       </a>
-      <h3><a href="cancion.html?id={idq}" data-cancion="{e(c['id'])}" data-en="{e(c['titulo_es'])}">{e(c['titulo_en'])}</a></h3>
+      <h3><a href="{fija_cancion(c['id'], 'es')}" data-cancion="{e(c['id'])}" data-en="{e(c['titulo_es'])}">{e(c['titulo_en'])}</a></h3>
       <p class="sub" data-en="{e(c['titulo_en'])}">{e(c['titulo_es'])}</p>
     </li>"""
 
@@ -497,7 +499,7 @@ def pagina(libros, actualizado, lista_canciones=()):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title data-en="{e(titulo_en)}">{e(titulo_es)}</title>
 <meta name="description" content="{e(desc_es)}" data-en-content="{e(desc_en)}">
-<link rel="canonical" href="{SITIO}">
+<link rel="canonical" href="{SITIO}">{search_console()}
 <meta name="theme-color" content="#3fa9f5">
 <meta name="apple-itunes-app" content="app-id={APP_ID}">
 <meta property="og:type" content="website">
@@ -711,6 +713,314 @@ def cancion_html():
 """
 
 
+# ═══════════════════ [14-dic-2026, él: «Sí, hazlo»] PÁGINAS FIJAS PARA GOOGLE (SEO) ═══════════════════
+# El lector (lector.html?id=…) y las canciones (cancion.html?id=…) montan el cuento o la canción con JavaScript: para Google eran la
+# MISMA página vacía («Cuentos de Sumanautas»), 72 veces. Ahora cada cuento y cada canción tiene además su página fija, con su título,
+# su descripción y su texto (o su letra) escritos en el HTML:
+#   · cuento/<id>.html (español) y story/<id>.html (inglés);
+#   · cancion/<id>.html (web en español: cantada en inglés) y song/<id>.html (web en inglés: cantada en español).
+# Es el MISMO lector (web/lector.js y web/cancion.js, con <base href="../">): la gente lo ve igual que antes; el texto escrito solo se
+# ve sin JavaScript (Google lo lee de las dos formas). Más sitemap.xml (la lista para Google Search Console) y 404.html (si una página
+# fija aún no se ha subido, lleva al lector de siempre). Sin cookies ni rastreo. La portada enlaza a las páginas fijas.
+# OJO: estas carpetas se suben a git con index.html (SUBIR_FIJAS; genera_libro.py → publica ya las sube).
+# NUNCA se tocan catalogo.json, libros/ ni canciones/: de ahí descarga el juego.
+FIJAS_CUENTO = {"es": "cuento", "en": "story"}
+FIJAS_CANCION = {"es": "cancion", "en": "song"}
+SUBIR_FIJAS = ["cuento", "story", "cancion", "song", "sitemap.xml", "404.html"]
+PUBLICO = {   # para quién es cada cuento (descripción): es, en
+    "peques": ("niños de 4 a 6 años", "children aged 4 to 6"),
+    "exploradores": ("niños de 7 a 10 años", "children aged 7 to 10"),
+    "aventureros": ("chicos y chicas de 11 a 15 años", "kids aged 11 to 15"),
+    "maestros": ("mayores de 16 años", "readers aged 16 and up"),
+}
+TIPO_CUENTO = {"peques": ("Cuento infantil", "Children's story"), "exploradores": ("Cuento infantil", "Children's story"),
+               "aventureros": ("Cuento juvenil", "Story for teens"), "maestros": ("Cuento corto", "Short story")}
+CSS_FIJA = (".js .previo{display:none}html:not(.js) .cargando{display:none}"
+            ".previo{max-width:720px;margin:0 auto;padding:18px 18px 44px;line-height:1.6}"
+            ".previo h1{font-size:1.7em;line-height:1.2;margin:.2em 0 .5em}.previo h2{margin-top:1.6em}"
+            ".previo img{display:block;max-width:100%;height:auto;border-radius:14px;margin:16px auto}"
+            ".previo .previo-edad{font-weight:800;opacity:.75;margin:0}.previo .tiendas{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}")
+CSS_FIJA_CUENTO = "html:not(.js) body{height:auto;min-height:100vh;overflow:auto}html:not(.js) .hojas{display:block;overflow:visible}"
+CSS_FIJA_CANCION = (".previo .sub{opacity:.8;margin-top:0}html:not(.js) .previo{grid-column:1/-1}"
+                    ".previo-letra{padding-left:1.3em}.previo-letra li{margin:.45em 0}.previo-letra .tr{display:block;opacity:.7;font-size:.92em}")
+
+
+def fija_cuento(i, idi):
+    return f"{FIJAS_CUENTO[idi]}/{urllib.parse.quote(i)}.html"
+
+
+def fija_cancion(i, idi):
+    return f"{FIJAS_CANCION[idi]}/{urllib.parse.quote(i)}.html"
+
+
+def search_console():
+    """[14-dic] La etiqueta de Google Search Console para la portada: web/search-console.txt con SOLO el código de su content="…"
+    (lo da Search Console al añadir la web, «Etiqueta HTML»). No pone cookies ni scripts: solo dice que la web es suya."""
+    try: codigo = open(os.path.join(WEB, "search-console.txt"), encoding="utf-8").read().strip()
+    except Exception: return ""
+    return f'\n<meta name="google-site-verification" content="{e(codigo)}">' if re.fullmatch(r"[A-Za-z0-9_-]{20,100}", codigo or "") else ""
+
+
+def valor_corto(b):
+    """El valor del cuento (catalogo.json → semilla.valor), corto y en minúscula: «perseverancia, aceptar ayuda y creatividad»."""
+    v = ((b.get("semilla") or {}).get("valor") or "").strip()
+    v = re.split(r"\s*[:;(]\s*", v)[0].strip().rstrip(".,")
+    if len(v) > 80:
+        corte = v.rfind(", ", 0, 80)
+        v = v[:corte] if corte > 30 else v[:80].rsplit(" ", 1)[0]
+    return v[:1].lower() + v[1:] if v else ""
+
+
+def seo_cuento(b):
+    """El título y la descripción de su página fija [es, en]. Van también en web/cuentos/<id>.json («seo»): web/lector.js los pone
+    al cambiar de idioma (y en lector.html?id=…), así siempre dicen lo mismo."""
+    tes, ten = b["titulo"][0], b["titulo"][1] if len(b["titulo"]) > 1 else b["titulo"][0]
+    tipo, pub, v = TIPO_CUENTO[b["tramo"]], PUBLICO[b["tramo"]], valor_corto(b)
+    return {"t": [f"{tes} · {tipo[0]} | Sumanautas", f"{ten} · {tipo[1]} | Sumanautas"],
+            "d": [f"{tes}: un cuento para {pub[0]}" + (f" sobre {v}" if v else "") +
+                  ". Léelo y escúchalo gratis, con sus dibujos, en español e inglés.",
+                  f"{ten}: a story for {pub[1]}. Read it and listen to it for free, with its pictures, in English and Spanish."]}
+
+
+def seo_cancion(c, inf):
+    """El título y la descripción de cancion/<id>.html (web en español: cantada en inglés) y de song/<id>.html (web en inglés:
+    cantada en español) [es, en]. Van también en web/canciones.json («seo»): web/cancion.js los pone al cambiar de canción."""
+    t, d = [], []
+    for idi in ("es", "en"):
+        tit, tr = (c["titulo_en"], c["titulo_es"]) if idi == "es" else (c["titulo_es"], c["titulo_en"])
+        par = f" ({tr})" if tr and tr != tit else ""
+        if idi == "es":
+            t.append(f"{tit}{par} · {'Canción infantil en inglés' if inf else 'Canción para aprender inglés'} | Sumanautas")
+            d.append(f"Canción para niños de 1 a 3 años, cantada en inglés: «{tit}»{par}. Con la letra iluminándose y su traducción al "
+                     "español. Gratis y sin anuncios." if inf else
+                     f"Canción original para aprender inglés cantando: «{tit}»{par}. Con la letra iluminándose palabra a palabra y su "
+                     "traducción al español. Gratis y sin anuncios.")
+        else:
+            t.append(f"{tit}{par} · {'Toddler song in Spanish' if inf else 'Song to learn Spanish'} | Sumanautas")
+            d.append(f"Song for little ones aged 1 to 3, sung in Spanish: “{tit}”{par}. With the lyrics lighting up and their English "
+                     "translation. Free and ad-free." if inf else
+                     f"Original song to learn Spanish by singing: “{tit}”{par}. With the lyrics lighting up word by word and their "
+                     "English translation. Free and ad-free.")
+    return {"t": t, "d": d}
+
+
+def alternas(url_es, url_en):
+    return (f'<link rel="alternate" hreflang="es" href="{e(SITIO + url_es)}">\n'
+            f'<link rel="alternate" hreflang="en" href="{e(SITIO + url_en)}">\n'
+            f'<link rel="alternate" hreflang="x-default" href="{e(SITIO + url_es)}">')
+
+
+def cabeza_fija(idi, titulo, desc, url, url_es, url_en, imagen, ancho, alto, tipo, css, css_extra):
+    """El <head> de una página fija: <base href="../"> (para que valgan las direcciones de siempre: web/…, libros/…, canciones/…),
+    su título, descripción, canónica, idiomas (hreflang), la tarjeta para compartir con su portada, y el CSS de siempre."""
+    return f"""<meta charset="utf-8">
+<base href="../">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{e(titulo)}</title>
+<meta name="description" content="{e(desc)}">
+<link rel="canonical" href="{e(SITIO + url)}">
+{alternas(url_es, url_en)}
+<meta name="theme-color" content="#3fa9f5">
+<meta name="apple-itunes-app" content="app-id={APP_ID}">
+<meta property="og:type" content="{tipo}">
+<meta property="og:site_name" content="Sumanautas">
+<meta property="og:url" content="{e(SITIO + url)}">
+<meta property="og:title" content="{e(titulo)}">
+<meta property="og:description" content="{e(desc)}">
+<meta property="og:image" content="{e(SITIO + imagen)}">
+<meta property="og:image:width" content="{ancho}">
+<meta property="og:image:height" content="{alto}">
+<meta property="og:locale" content="{'en_US' if idi == 'en' else 'es_ES'}">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/png" sizes="64x64" href="web/favicon.png?v={version('favicon.png')}">
+<link rel="apple-touch-icon" href="web/icono-180.png?v={version('icono-180.png')}">
+<link rel="stylesheet" href="web/{css}?v={version(css)}">
+<style>{CSS_FIJA}{css_extra}</style>
+<script>document.documentElement.classList.add("js")</script>"""
+
+
+def botones_idioma(idi):
+    return f"""<div class="idioma" role="group" aria-label="{'Language' if idi == 'en' else 'Idioma'}">
+    <button type="button" data-idioma="es" aria-pressed="{str(idi == 'es').lower()}" lang="es" title="Español"><img class="bandera" src="web/bandera_es.png" alt="" width="20" height="14">ES</button>
+    <button type="button" data-idioma="en" aria-pressed="{str(idi == 'en').lower()}" lang="en" title="English"><img class="bandera" src="web/bandera_gb.png" alt="" width="20" height="14">EN</button>
+  </div>"""
+
+
+def parrafos(t):
+    return "".join(f"<p>{e(x.strip())}</p>" for x in str(t).split("\n") if x.strip())
+
+
+def pagina_cuento(b, datos, idi):
+    """cuento/<id>.html (es) o story/<id>.html (en): el lector de siempre (web/lector.js) con el cuento ya escrito para Google."""
+    en = idi == "en"
+    k = 1 if en else 0
+    tit, tr, idq = datos["titulo"][k], TRAMOS[b["tramo"]], urllib.parse.quote(b["id"])
+    url, url_es, url_en = fija_cuento(b["id"], idi), fija_cuento(b["id"], "es"), fija_cuento(b["id"], "en")
+    cuerpo, antes = [], None
+    for n, p in enumerate(datos["paginas"], 1):
+        if p.get("d") and p["d"] != antes:
+            alt = (f"Picture from page {n} of “{tit}”" if en else f"Dibujo de la página {n} de «{tit}»")
+            cuerpo.append(f'<img src="web/paginas/{idq}/p{p["d"]}.jpg" width="600" height="800" loading="lazy" decoding="async" alt="{e(alt)}">')
+            antes = p["d"]
+        cuerpo.append(parrafos(p["en"] if en else p["es"]))
+    if datos["entero"]:
+        fin_t, fin_p = (("Did you like it?", "In Sumanautas, besides reading and listening with the words lighting up, you get questions at the "
+                         "end to check you understood it, and every right answer earns you extra points. And new stories arrive every week!")
+                        if en else ("¿Te ha gustado?", "En Sumanautas, además de leerlo y escucharlo con las palabras iluminándose, al final "
+                                    "tienes preguntas para ver si lo has entendido bien, y cada respuesta acertada te da puntos extra. ¡Y cada "
+                                    "semana llegan cuentos nuevos!"))
+    else:
+        fin_t, fin_p = (("Want to know what happens next?", "Read it all in Sumanautas, narrated aloud, with the words lighting up as you go "
+                         "and questions at the end.") if en else
+                        ("¿Quieres saber cómo sigue?", "Léelo entero en Sumanautas, narrado en voz alta, con las palabras iluminándose "
+                         "al leer y preguntas al final."))
+    portada = (f"Cover of “{tit}”" if en else f"Portada de «{tit}»")
+    return f"""<!doctype html>
+<html lang="{idi}" data-sitio="{SITIO}" data-cuento="{e(b['id'])}" data-idioma="{idi}">
+<head>
+{cabeza_fija(idi, datos['seo']['t'][k], datos['seo']['d'][k], url, url_es, url_en, f"web/portadas/{idq}.jpg", 480, 640, "article", "lector.css", CSS_FIJA_CUENTO)}
+</head>
+<body>
+<header class="lbarra">
+  <a class="volver" href="./{'?lang=en' if en else ''}#{idq}"><span aria-hidden="true">←</span><img src="web/icono.jpg?v={version('icono.jpg')}" width="26" height="26" alt=""><span class="t">{'Library' if en else 'Biblioteca'}</span></a>
+  <p class="ltitulo" id="ltitulo">{e(tit)}</p>
+  {botones_idioma(idi)}
+</header>
+<main class="hojas" id="hojas"><div class="aviso cargando"><p>{'Loading the story…' if en else 'Cargando el cuento…'}</p></div>
+<article class="previo" lang="{idi}">
+  <p class="previo-edad">{e(tr[1] + ' · ' + tr[3] if en else tr[0] + ' · ' + tr[2])}</p>
+  <h1>{e(tit)}</h1>
+  <img src="web/portadas/{idq}.jpg" width="480" height="640" loading="lazy" decoding="async" alt="{e(portada)}">
+  {''.join(cuerpo)}
+  <h2>{e(fin_t)}</h2>
+  <p>{e(fin_p)}</p>
+  {tiendas()}
+  <p><a href="./{'?lang=en' if en else ''}">{'See all the Sumanautas stories' if en else 'Ver todos los cuentos de Sumanautas'}</a></p>
+</article></main>
+<nav class="lpie" hidden>
+  <button type="button" class="flecha ant" aria-label="{'Previous page' if en else 'Página anterior'}">‹</button>
+  <div class="centro">
+    <button type="button" class="oirp" aria-pressed="false"><span class="ico" aria-hidden="true"></span><span class="txt">{'Listen' if en else 'Escuchar'}</span></button>
+    <span class="num" id="num" aria-live="polite"></span>
+  </div>
+  <button type="button" class="flecha sig" aria-label="{'Next page' if en else 'Página siguiente'}">›</button>
+</nav>
+<template id="badge">{tiendas()}</template>
+<script src="web/lector.js?v={version('lector.js')}"></script>
+{contador()}
+</body>
+</html>
+"""
+
+
+def pagina_cancion(c, idi):
+    """cancion/<id>.html (web en español: cantada en inglés) o song/<id>.html (web en inglés: cantada en español): la página de
+    siempre (web/cancion.js) con la letra y su traducción ya escritas para Google."""
+    x, en = c["_x"], idi == "en"
+    k, m = (1, "es") if en else (0, "en")                      # m: el idioma en que se canta (el CONTRARIO al de la web)
+    tit, trad = (c["titulo_es"], c["titulo_en"]) if m == "es" else (c["titulo_en"], c["titulo_es"])
+    idq = urllib.parse.quote(c["id"])
+    url, url_es, url_en = fija_cancion(c["id"], idi), fija_cancion(c["id"], "es"), fija_cancion(c["id"], "en")
+    letra, otra = x[m]["l"], x["en" if m == "es" else "es"]["l"]
+    lineas = "".join(f'<li>{e(ln[0])}<span class="tr" lang="{idi}">{e(ln[3] or (otra[i] if i < len(otra) else ln)[0])}</span></li>'
+                     for i, ln in enumerate(letra))
+    sobre = ((("Toddler song (ages 1 to 3), sung in Spanish" if c.get("_inf") else "Original song to learn Spanish, sung in Spanish")
+              + " · lyrics and English translation") if en else
+             (("Canción infantil (de 1 a 3 años), cantada en inglés" if c.get("_inf") else "Canción original para aprender inglés, cantada en inglés")
+              + " · letra y traducción al español"))
+    return f"""<!doctype html>
+<html lang="{idi}" data-sitio="{SITIO}" data-cancion="{e(c['id'])}" data-idioma="{idi}">
+<head>
+{cabeza_fija(idi, x['seo']['t'][k], x['seo']['d'][k], url, url_es, url_en, f"web/canciones/{idq}.jpg", 480, 480, "music.song", "cancion.css", CSS_FIJA_CANCION)}
+</head>
+<body>
+<header class="cbarra">
+  <a class="volver" href="./{'?lang=en' if en else ''}#canciones"><span aria-hidden="true">←</span><img src="web/icono.jpg?v={version('icono.jpg')}" width="26" height="26" alt=""><span class="t">{'Songs' if en else 'Canciones'}</span></a>
+  <p class="ctitulo" id="ctitulo">{e(tit)}</p>
+  {botones_idioma(idi)}
+</header>
+<main class="cmain" id="cmain"><p class="aviso cargando">{'Loading the song…' if en else 'Cargando la canción…'}</p>
+<article class="previo" lang="{idi}">
+  <img src="web/canciones/{idq}.jpg" width="480" height="480" loading="lazy" decoding="async" alt="">
+  <h1 lang="{m}">{e(tit)}</h1>
+  <p class="sub">{e(trad)}</p>
+  <p>{e(sobre)}</p>
+  <ol class="previo-letra" lang="{m}">{lineas}</ol>
+  {tiendas()}
+  <p><a href="./{'?lang=en' if en else ''}#canciones">{'See all the songs' if en else 'Ver todas las canciones'}</a></p>
+</article></main>
+<template id="badge">{tiendas()}</template>
+<script src="web/cancion.js?v={version('cancion.js')}"></script>
+{contador()}
+</body>
+</html>
+"""
+
+
+def paginas_fijas(libros, lista_c):
+    """Escribe cuento/, story/, cancion/ y song/ (solo lo que cambia) y quita las de cuentos o canciones que ya no están."""
+    quiere = {}
+    for b in libros:
+        for idi in ("es", "en"): quiere[fija_cuento(b["id"], idi)] = pagina_cuento(b, b["_datos"], idi)
+    for c in lista_c:
+        for idi in ("es", "en"): quiere[fija_cancion(c["id"], idi)] = pagina_cancion(c, idi)
+    cambiadas = 0
+    for ruta, texto in quiere.items():
+        f = os.path.join(BIB, urllib.parse.unquote(ruta))
+        os.makedirs(os.path.dirname(f), exist_ok=True)
+        cambiadas += escribe_si_cambia(f, texto)
+    for carpeta in list(FIJAS_CUENTO.values()) + list(FIJAS_CANCION.values()):
+        for f in glob.glob(os.path.join(BIB, carpeta, "*.html")):
+            if f"{carpeta}/{urllib.parse.quote(os.path.basename(f)[:-5])}.html" not in quiere:
+                os.remove(f); print("  fuera:", os.path.relpath(f, BIB))
+    return len(quiere), cambiadas
+
+
+def sitemap(libros, lista_c, actualizado):
+    """sitemap.xml: la lista de todas las páginas para Google (se le da en Search Console), con su otro idioma (hreflang)."""
+    filas = [f"  <url><loc>{SITIO}</loc>" + (f"<lastmod>{actualizado[:10]}</lastmod>" if es_fecha(actualizado) else "") + "</url>"]
+    def par(u_es, u_en):
+        alt = "".join(f'<xhtml:link rel="alternate" hreflang="{h}" href="{e(SITIO + u)}"/>' for h, u in (("es", u_es), ("en", u_en), ("x-default", u_es)))
+        return [f"  <url><loc>{e(SITIO + u)}</loc>{alt}</url>" for u in (u_es, u_en)]
+    for b in libros: filas += par(fija_cuento(b["id"], "es"), fija_cuento(b["id"], "en"))
+    for c in lista_c: filas += par(fija_cancion(c["id"], "es"), fija_cancion(c["id"], "en"))
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+            'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "\n".join(filas) + "\n</urlset>\n")
+
+
+PAGINA_404 = """<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Página no encontrada · Sumanautas</title>
+<script>
+/* [14-dic] Si la página fija de un cuento o una canción aún no se ha subido, se abre con el lector de siempre */
+(function () {
+  var m = location.pathname.match(/^(.*\\/)(cuento|story|cancion|song)\\/([a-z0-9-]{1,120})\\.html$/);
+  if (!m) return;
+  var en = m[2] === "story" || m[2] === "song";
+  location.replace(m[1] + (m[2] === "cuento" || m[2] === "story" ? "lector.html" : "cancion.html") + "?id=" + m[3] + (en ? "&lang=en" : "") + location.hash);
+})();
+</script>
+<style>body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;font:18px/1.5 system-ui,sans-serif;background:#fff8ec;color:#26324a;text-align:center;padding:24px;box-sizing:border-box}a{color:#1f6fd1;font-weight:700}</style>
+</head>
+<body>
+<main>
+<h1>No encontramos esta página</h1>
+<p><a href="@SITIO@">Ver los cuentos y canciones de Sumanautas</a></p>
+<p lang="en"><a href="@SITIO@?lang=en">See the Sumanautas stories and songs</a></p>
+</main>
+</body>
+</html>
+"""
+
+
+def pagina_404():
+    return PAGINA_404.replace("@SITIO@", SITIO)
+
+
 def main():
     cat = json.load(open(os.path.join(BIB, "catalogo.json"), encoding="utf-8"))
     os.makedirs(os.path.join(WEB, "portadas"), exist_ok=True)
@@ -727,7 +1037,7 @@ def main():
         b = dict(b, _trozo_es=trozo(p1.get("es", "")), _trozo_en=trozo(p1.get("en", "") or p1.get("es", "")))
         nuevas += miniatura(os.path.join(d, "portada.jpg"), os.path.join(WEB, "portadas", b["id"] + ".jpg"))
         b["_entero"] = TODO_GRATIS or b["id"] in lista_enteros      # [5-dic] TODO_GRATIS: todos enteros
-        datos = datos_lector(b, lj, b["_entero"])
+        datos = b["_datos"] = datos_lector(b, lj, b["_entero"])
         escribe_si_cambia(os.path.join(WEB, "cuentos", b["id"] + ".json"), json.dumps(datos, ensure_ascii=False, separators=(",", ":")) + "\n")
         dp = os.path.join(WEB, "paginas", b["id"])
         os.makedirs(dp, exist_ok=True)
@@ -756,6 +1066,9 @@ def main():
     os.replace(tmp, os.path.join(BIB, "index.html"))
     escribe_si_cambia(os.path.join(BIB, "lector.html"), lector_html())
     if lista_c: escribe_si_cambia(os.path.join(BIB, "cancion.html"), cancion_html())
+    n_fijas, fijas_nuevas = paginas_fijas(libros, lista_c)
+    escribe_si_cambia(os.path.join(BIB, "sitemap.xml"), sitemap(libros, lista_c, cat.get("actualizado", "")))
+    escribe_si_cambia(os.path.join(BIB, "404.html"), pagina_404())
     kb = lambda ps: sum(os.path.getsize(p) for p in ps) / 1024
     port = glob.glob(os.path.join(WEB, "portadas", "*.jpg"))
     caps = glob.glob(os.path.join(WEB, "capturas", "*.jpg"))
@@ -769,6 +1082,12 @@ def main():
           f"datos {kb(jsons):.0f} KB ({len(jsons)})")
     print(f"  index.html {kb([os.path.join(BIB, 'index.html')]):.0f} KB · portadas {kb(port):.0f} KB ({len(port)}) · "
           f"capturas {kb(caps):.0f} KB · icono {kb([os.path.join(WEB, 'icono.jpg')]):.0f} KB · og.jpg {kb([os.path.join(WEB, 'og.jpg')]):.0f} KB")
+    print(f"  páginas fijas para Google: {n_fijas} ({fijas_nuevas} nuevas o cambiadas) · sitemap.xml · 404.html")
+    try:
+        r = subprocess.run(["git", "-C", BIB, "status", "--porcelain", "--", *SUBIR_FIJAS], capture_output=True, text=True, timeout=30)
+        pend = [l for l in r.stdout.splitlines() if l.strip()]
+        if pend: print(f"  pendientes de git: {len(pend)} (súbelos con index.html: git add {' '.join(SUBIR_FIJAS)})")
+    except Exception: pass
 
 
 if __name__ == "__main__":

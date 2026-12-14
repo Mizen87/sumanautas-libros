@@ -196,8 +196,12 @@ button { font: inherit; }
     }
   };
   var q = location.search;
-  var id = decodeURIComponent((q.match(/[?&]id=([^&#]+)/) || [])[1] || "");
-  var pedido = (q.match(/[?&]lang=(es|en)\b/) || [])[1];
+  /* [14-dic, él: «Sí, hazlo»] cada cuento tiene además su PÁGINA FIJA para Google: cuento/<id>.html (es) y story/<id>.html (en), con
+     su título y su texto ya escritos (genera_web.py). Es este mismo lector: ahí el id y el idioma vienen en <html data-cuento
+     data-idioma> (y <base href="../">, así las direcciones de siempre siguen valiendo). En lector.html?id=…, como siempre. */
+  var fija = raiz.dataset.cuento || "";
+  var id = fija || decodeURIComponent((q.match(/[?&]id=([^&#]+)/) || [])[1] || "");
+  var pedido = raiz.dataset.idioma || (q.match(/[?&]lang=(es|en)\b/) || [])[1];
   var idioma = pedido || lee("sumanautas-idioma") || "es";
   if (idioma !== "en") idioma = "es";
   var libro = null, hojas = [], actual = 0, pintores = [], raf = 0;
@@ -301,19 +305,24 @@ button { font: inherit; }
     pinta(function () {
       var t = libro.titulo[idioma === "en" ? 1 : 0];
       tituloEl.textContent = t;
-      document.title = t + L().sufijo;
+      var k = idioma === "en" ? 1 : 0;      // [14-dic] el título y la descripción de su página fija (web/cuentos/<id>.json, «seo»)
+      document.title = libro.seo ? libro.seo.t[k] : t + L().sufijo;
       var d = document.querySelector('meta[name="description"]');
       var p1 = (libro.paginas[0] && (libro.paginas[0][idioma] || libro.paginas[0].es)) || "";
-      if (d) d.setAttribute("content", t + ". " + p1.replace(/\s+/g, " ").slice(0, 140) + "…");
+      if (d) d.setAttribute("content", libro.seo ? libro.seo.d[k] : t + ". " + p1.replace(/\s+/g, " ").slice(0, 140) + "…");
+      canonica();
     });
-    var can = document.createElement("link");
-    can.rel = "canonical";
-    can.href = SITIO + "lector.html?id=" + encodeURIComponent(libro.id);
-    document.head.appendChild(can);
     var inicio = parseInt((location.hash || "").replace("#", ""), 10);
     actual = isNaN(inicio) ? 0 : Math.max(0, Math.min(hojas.length - 1, inicio));
     requestAnimationFrame(function () { hojasEl.scrollLeft = actual * hojasEl.clientWidth; cambia(true); });
     document.querySelector(".lpie").hidden = false;
+  }
+  /* [14-dic] la página fija del cuento en ese idioma: la «canónica», la que Google debe guardar (también desde lector.html?id=…) */
+  function fijaDe(l) { return new URL((l === "en" ? "story/" : "cuento/") + encodeURIComponent(libro.id) + ".html", document.baseURI).href; }
+  function canonica() {
+    var can = document.querySelector('link[rel="canonical"]');
+    if (!can) { can = document.createElement("link"); can.rel = "canonical"; document.head.appendChild(can); }
+    can.href = fijaDe(idioma);
   }
   function fallo() {
     hojasEl.textContent = "";
@@ -436,7 +445,8 @@ button { font: inherit; }
     [].forEach.call(document.querySelectorAll(".idioma button"), function (b) { b.setAttribute("aria-pressed", String(b.dataset.idioma === idioma)); });
     pintaNum();
     if (libro && window.history && history.replaceState) {
-      history.replaceState(null, "", location.pathname + "?id=" + encodeURIComponent(libro.id) + (idioma === "en" ? "&lang=en" : "") + (actual ? "#" + actual : ""));
+      if (fija) history.replaceState(null, "", fijaDe(idioma) + (actual ? "#" + actual : ""));     // [14-dic] cuento/… ⇄ story/…
+      else history.replaceState(null, "", location.pathname + "?id=" + encodeURIComponent(libro.id) + (idioma === "en" ? "&lang=en" : "") + (actual ? "#" + actual : ""));
     }
   }
   [].forEach.call(document.querySelectorAll(".idioma button"), function (b) {
