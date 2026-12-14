@@ -195,6 +195,7 @@
     hojasEl.scrollTo({ left: i * hojasEl.clientWidth, behavior: suave ? "smooth" : "auto" });
   }
   function cambia(primera) {
+    var seguir = sigueEn === actual;      // [14-dic] ha pasado sola al acabar de sonar la anterior: esta también se lee
     paraAudio();
     carga(actual);
     antBtn.disabled = actual === 0;
@@ -202,6 +203,10 @@
     pintaNum();
     hojas.forEach(function (h, k) { h.setAttribute("aria-hidden", String(k !== actual)); h.inert = k !== actual; });
     if (!primera && window.history && history.replaceState) history.replaceState(null, "", location.pathname + location.search + (actual ? "#" + actual : ""));
+    if (seguir) {
+      var hoja = hojas[actual];
+      pasa = setTimeout(function () { if (!sonando && hojas[actual] === hoja) oye(); }, 700);   // un respiro para ver el dibujo nuevo
+    }
   }
   function pintaNum() {
     if (!libro) return;
@@ -231,7 +236,7 @@
   /* ── escuchar la hoja (la portada: el título) ── */
   var audio = new Audio();
   audio.preload = "none";
-  var sonando = false, espera = 0;
+  var sonando = false, espera = 0, sigueEn = -1, pasa = 0;
   function etiqueta(estado) {
     oirBtn.querySelector(".txt").textContent = L()[estado];
     oirBtn.classList.toggle("sonando", estado === "parar");
@@ -240,6 +245,7 @@
   }
   function paraAudio() {
     sonando = false;
+    sigueEn = -1; clearTimeout(pasa);
     try { audio.pause(); audio.currentTime = 0; } catch (e) { /* nada */ }
     if (libro) etiqueta(actual === 0 ? "oirTitulo" : "oir");
   }
@@ -250,8 +256,7 @@
     clearTimeout(espera);
     espera = setTimeout(function () { if (!sonando) etiqueta(actual === 0 ? "oirTitulo" : "oir"); }, 2600);
   }
-  oirBtn.addEventListener("click", function () {
-    if (sonando) { paraAudio(); return; }
+  function oye() {
     var a = hojas[actual] && hojas[actual].dataset.audio;
     if (!a) return;
     sonando = true;
@@ -259,8 +264,18 @@
     audio.src = base() + idioma + "_" + a + ".mp3";
     var p = audio.play();
     if (p && p.catch) p.catch(falla);
+  }
+  oirBtn.addEventListener("click", function () {
+    if (sonando) { paraAudio(); return; }
+    oye();
   });
-  audio.addEventListener("ended", paraAudio);
+  // [14-dic, él: «cuando acaba de sonar la página tenemos que dar al botón de página siguiente: ¿podría pasar automático?»]
+  // al acabar, pasa sola a la hoja siguiente y la lee (cambia → oye); «Parar», pasar de página a mano o cambiar de idioma lo paran
+  audio.addEventListener("ended", function () {
+    var sig = actual + 1;
+    paraAudio();
+    if (hojas[sig]) { sigueEn = sig; ir(sig); }
+  });
   audio.addEventListener("error", falla);
 
   /* ── idioma ── */
