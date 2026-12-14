@@ -24,7 +24,10 @@ ahora, esos no»] web/enteros.json es una lista FIJA (los 40 del 19-oct-2026; es
 los demás, las MUESTRA primeras páginas y después «¿Quieres saber cómo sigue? Léelo entero en Sumanautas» (App Store).
 «Incluido» = como el juego (TiendaCuentos.DePago): los de regalo y los de antes del 8-oct-2026. «¡Nuevo!» = la última tanda.
 [30-oct] CANCIONES: la sección «Canciones para aprender inglés/español» y cancion.html (ver canciones()).
-NUNCA nombra Android ni Google Play. No toca privacidad.html ni soporte.html (los enlaza el App Store), ni hace git.
+[20-nov] Con el botón de Google Play al lado del del App Store (antes: «nunca nombra Android ni Google Play»).
+[14-dic] Y las PÁGINAS FIJAS para Google: cuento/ y story/ (cada cuento en español e inglés), cancion/ y song/ (cada canción),
+sitemap.xml y 404.html (ver «PÁGINAS FIJAS PARA GOOGLE»). Se suben a git con index.html.
+No toca privacidad.html ni soporte.html (los enlaza el App Store), ni hace git; nunca catalogo.json, libros/ ni canciones/.
 
 Uso:  python3 web/genera_web.py        (cada lunes, después de genera_libro.py: ver «publica» en genera_libro.py)"""
 import datetime, glob, hashlib, html, io, json, os, re, subprocess, sys, urllib.parse
