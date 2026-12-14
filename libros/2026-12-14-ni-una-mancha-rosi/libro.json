@@ -1,0 +1,98 @@
+{
+ "id": "2026-12-14-ni-una-mancha-rosi",
+ "fecha": "2026-12-14",
+ "tramo": "peques",
+ "edad": 5,
+ "dibujos": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "titulo": [
+  "¡Ni una mancha, Rosi!",
+  "Not a Speck, Rosi!"
+ ],
+ "paginas": [
+  {
+   "es": "Rosi es una cerdita de Puerto Suma. La abuela llama: —¡A la foto, y venid GUAPÍSIMOS! Sus primos corren al charco. Rosi, a la bañera: ¡FROTA, FROTA!",
+   "en": "Rosi is a little piglet from Puerto Suma. Grandma calls: “Photo time, and come looking LOVELY!” Her cousins run to the puddle. Rosi runs to the bath: SCRUB, SCRUB!"
+  },
+  {
+   "es": "Sale rosa y brillante. Rosi grita: —¡NI UNA MANCHA! La foto es en la charca, cuando el sol toque el mar. ¡No llegues tarde, Rosi!",
+   "en": "She comes out pink and shiny. Rosi shouts: “NOT A SPECK!” The photo is at the pond, when the sun touches the sea. Don't be late, Rosi!"
+  },
+  {
+   "es": "¡Un cangrejo salta en un charco! —¡Mira qué guapo me pongo! ¡CHAP, CHAP! El barro vuela... ¡HOP! Rosi lo esquiva. —¡NI UNA MANCHA! Y el sol baja...",
+   "en": "A crab jumps in a puddle! “Look how lovely I'm making myself!” SPLISH, SPLASH! Mud flies... HOP! Rosi dodges it. “NOT A SPECK!” And the sun is going down..."
+  },
+  {
+   "es": "¡ZAS! Un mango maduro cae y revienta: ¡PLOF! El jugo vuela... ¡y pasa rozando su rabito! —¡NI UNA MANCHA! ¿Y quién viene ahora, sumanauta?",
+   "en": "WHOOSH! A ripe mango falls and bursts: SPLAT! Juice flies... and just misses her tail! “NOT A SPECK!” And who's coming now, Sumanaut?"
+  },
+  {
+   "es": "¡Llega Lodo, el perro, lleno de barro! —¡Un abrazo, Rosi! —¡Luego! —Rosi tira un palo—. ¡Busca! Lodo sale corriendo. Y el sol, cada vez más bajito...",
+   "en": "Here comes Lodo the dog, covered in mud! “A hug, Rosi!” “Later!” Rosi throws a stick. “Fetch!” Lodo races off. And the sun, lower and lower..."
+  },
+  {
+   "es": "Un puente de tronco. Debajo, ¡un río de barro! ¡UY, UY, UY! Rosi se tambalea... ¡casi, casi! ¡Llega! —¡NI UNA MANCHA! El sol ya toca el mar. ¡CORRE, ROSI!",
+   "en": "A log bridge. Underneath, a river of mud! WHOA, WHOA, WHOA! Rosi wobbles... nearly, nearly! She makes it! “NOT A SPECK!” The sun is touching the sea. RUN, ROSI!"
+  },
+  {
+   "es": "¡Llega con el último rayito! Toda la familia está llena de barro. —¡Nos hemos puesto GUAPÍSIMOS! Rosi se mira. Tan limpia... Se le ponen las orejas coloradas.",
+   "en": "She arrives with the very last ray! The whole family is covered in mud. “We've made ourselves LOVELY!” Rosi looks at herself. So clean... Her ears go red."
+  },
+  {
+   "es": "—¿Y esta cerdita tan limpiiiísima? —dice la abuela. —¡Soy yo! ¡PLAAAF! Rosi salta al barro. Lodo vuelve con el palo: ¡abrazo! ¡CLIC! ¡Ni un trocito limpio!",
+   "en": "“And who's this spotleeess little piglet?” says Grandma. “It's me!” SPLOOSH! Rosi jumps into the mud. Lodo comes back with the stick: hug! CLICK! Not one clean bit!"
+  }
+ ],
+ "preguntas": [
+  {
+   "es": [
+    "¿Por qué se baña Rosi al principio?",
+    "Porque quiere salir guapísima en la foto de familia",
+    "Porque se ha caído en un charco",
+    "Porque se lo manda el perro Lodo"
+   ],
+   "en": [
+    "Why does Rosi have a bath at the beginning?",
+    "Because she wants to look her best in the family photo",
+    "Because she fell in a puddle",
+    "Because Lodo the dog tells her to"
+   ]
+  },
+  {
+   "es": [
+    "¿Qué hace Rosi cuando Lodo le pide un abrazo?",
+    "Le dice «luego» y le tira un palo",
+    "Se esconde en un árbol",
+    "Llama a la abuela"
+   ],
+   "en": [
+    "What does Rosi do when Lodo asks for a hug?",
+    "She says “later” and throws him a stick",
+    "She hides up a tree",
+    "She calls Grandma"
+   ]
+  },
+  {
+   "es": [
+    "¿Por qué la abuela no reconoce a Rosi?",
+    "Porque está limpísima y su familia va llena de barro",
+    "Porque Rosi lleva un sombrero",
+    "Porque ya es de noche"
+   ],
+   "en": [
+    "Why doesn't Grandma recognise Rosi?",
+    "Because she's spotless and her family is covered in mud",
+    "Because Rosi is wearing a hat",
+    "Because it's already night"
+   ]
+  }
+ ]
+}
