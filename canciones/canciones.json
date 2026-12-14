@@ -105905,7 +105905,7 @@
        {
         "t": "seis",
         "ini": 9.16,
-        "fin": 9.36
+        "fin": 9.34
        },
        {
         "t": "y",
@@ -106071,12 +106071,12 @@
      {
       "seccion": "Verse 1",
       "texto": "lo busco detrás del telón, ¡y debajo de cada silla!",
-      "ini": 19.42,
+      "ini": 19.4,
       "fin": 22.2,
       "palabras": [
        {
         "t": "lo",
-        "ini": 19.42,
+        "ini": 19.4,
         "fin": 19.48
        },
        {
@@ -106140,7 +106140,7 @@
        },
        {
         "t": "esperando",
-        "ini": 23.34,
+        "ini": 23.36,
         "fin": 23.96
        },
        {
@@ -106190,7 +106190,7 @@
        {
         "t": "Leo",
         "ini": 27.46,
-        "fin": 27.82
+        "fin": 27.78
        },
        {
         "t": "por",
@@ -106219,7 +106219,7 @@
       "seccion": "Chorus",
       "texto": "¡Escucha al público! ¡Pide el concierto!",
       "ini": 29.66,
-      "fin": 33.66,
+      "fin": 33.68,
       "palabras": [
        {
         "t": "¡Escucha",
@@ -106233,7 +106233,7 @@
        },
        {
         "t": "público!",
-        "ini": 31.36,
+        "ini": 31.34,
         "fin": 31.9
        },
        {
@@ -106249,7 +106249,7 @@
        {
         "t": "concierto!",
         "ini": 32.96,
-        "fin": 33.66
+        "fin": 33.68
        }
       ],
       "trad": "Listen to the audience! They're asking for the concert!"
@@ -106258,7 +106258,7 @@
       "seccion": "Chorus",
       "texto": "Leo, Leo, ¿adónde has ido?",
       "ini": 34.4,
-      "fin": 36.26,
+      "fin": 36.4,
       "palabras": [
        {
         "t": "Leo,",
@@ -106283,7 +106283,7 @@
        {
         "t": "ido?",
         "ini": 36.06,
-        "fin": 36.26
+        "fin": 36.4
        }
       ],
       "trad": "Leo, Leo, where have you gone?"
@@ -106301,7 +106301,7 @@
        },
        {
         "t": "la",
-        "ini": 38.42,
+        "ini": 38.4,
         "fin": 38.5
        },
        {
@@ -106528,7 +106528,7 @@
        },
        {
         "t": "baila",
-        "ini": 51.18,
+        "ini": 51.2,
         "fin": 51.48
        },
        {
@@ -106558,7 +106558,7 @@
        {
         "t": "esperando",
         "ini": 53.58,
-        "fin": 54.22
+        "fin": 54.24
        },
        {
         "t": "a",
@@ -106796,7 +106796,7 @@
        },
        {
         "t": "a",
-        "ini": 83.64,
+        "ini": 83.62,
         "fin": 83.7
        },
        {
@@ -106812,7 +106812,7 @@
        {
         "t": "puerta",
         "ini": 84.22,
-        "fin": 84.58
+        "fin": 84.56
        },
        {
         "t": "y…",
@@ -106822,7 +106822,7 @@
        {
         "t": "¡allí",
         "ini": 85.08,
-        "fin": 85.24
+        "fin": 85.26
        },
        {
         "t": "está",
@@ -106831,7 +106831,7 @@
        },
        {
         "t": "Leo,",
-        "ini": 85.56,
+        "ini": 85.54,
         "fin": 85.74
        },
        {
@@ -106895,16 +106895,16 @@
       "seccion": "Verse 3",
       "texto": "Nos reímos y corremos dentro, y él toca la batería muy fuerte,",
       "ini": 90.88,
-      "fin": 94.38,
+      "fin": 94.36,
       "palabras": [
        {
         "t": "Nos",
         "ini": 90.88,
-        "fin": 91.0
+        "fin": 91.02
        },
        {
         "t": "reímos",
-        "ini": 91.12,
+        "ini": 91.1,
         "fin": 91.54
        },
        {
@@ -106914,66 +106914,66 @@
        },
        {
         "t": "corremos",
-        "ini": 91.7,
+        "ini": 91.68,
         "fin": 92.1
        },
        {
         "t": "dentro,",
         "ini": 92.16,
-        "fin": 92.44
+        "fin": 92.56
        },
        {
         "t": "y",
-        "ini": 92.48,
-        "fin": 92.54
+        "ini": 92.72,
+        "fin": 92.76
        },
        {
         "t": "él",
-        "ini": 92.58,
-        "fin": 92.66
+        "ini": 92.82,
+        "fin": 92.9
        },
        {
         "t": "toca",
-        "ini": 92.74,
-        "fin": 93.06
+        "ini": 92.98,
+        "fin": 93.2
        },
        {
         "t": "la",
-        "ini": 93.1,
-        "fin": 93.18
+        "ini": 93.34,
+        "fin": 93.4
        },
        {
         "t": "batería",
-        "ini": 93.22,
-        "fin": 93.8
+        "ini": 93.44,
+        "fin": 93.86
        },
        {
         "t": "muy",
-        "ini": 93.84,
-        "fin": 93.98
+        "ini": 93.9,
+        "fin": 94.02
        },
        {
         "t": "fuerte,",
-        "ini": 94.04,
-        "fin": 94.38
+        "ini": 94.06,
+        "fin": 94.36
        }
       ],
       "trad": "We laugh and run inside, and he plays the drums really loud,"
      },
      {
       "seccion": "Verse 3",
-      "texto": "¡soñé con este concierto, y ahora baila todo el público!",
+      "texto": "¡Soñé con este concierto, y todo el público baila!",
       "ini": 94.48,
-      "fin": 97.72,
+      "fin": 96.98,
       "palabras": [
        {
-        "t": "¡soñé",
+        "t": "¡Soñé",
         "ini": 94.48,
         "fin": 94.76
        },
        {
         "t": "con",
-        "ini": 94.86,
+        "ini": 94.88,
         "fin": 95.0
        },
        {
@@ -106983,41 +106983,36 @@
        },
        {
         "t": "concierto,",
-        "ini": 95.34,
-        "fin": 95.96
+        "ini": 95.32,
+        "fin": 95.72
        },
        {
         "t": "y",
-        "ini": 96.26,
-        "fin": 96.3
-       },
-       {
-        "t": "ahora",
-        "ini": 96.34,
-        "fin": 96.5
-       },
-       {
-        "t": "baila",
-        "ini": 96.56,
-        "fin": 96.88
+        "ini": 95.76,
+        "fin": 95.78
        },
        {
         "t": "todo",
-        "ini": 97.02,
-        "fin": 97.28
+        "ini": 95.82,
+        "fin": 95.94
        },
        {
         "t": "el",
-        "ini": 97.32,
-        "fin": 97.44
+        "ini": 95.96,
+        "fin": 96.02
        },
        {
-        "t": "público!",
-        "ini": 97.5,
-        "fin": 97.72
+        "t": "público",
+        "ini": 96.06,
+        "fin": 96.38
+       },
+       {
+        "t": "baila!",
+        "ini": 96.52,
+        "fin": 96.98
        }
       ],
-      "trad": "I dreamed of this concert, and now the whole crowd is dancing!"
+      "trad": "I dreamed of this concert, and the whole crowd is dancing!"
      },
      {
       "seccion": "Final Chorus",
@@ -107028,7 +107023,7 @@
        {
         "t": "¡Estamos",
         "ini": 97.72,
-        "fin": 98.54
+        "fin": 98.56
        },
        {
         "t": "esperando",
@@ -107037,7 +107032,7 @@
        },
        {
         "t": "a",
-        "ini": 99.62,
+        "ini": 99.64,
         "fin": 99.68
        },
        {
@@ -107047,7 +107042,7 @@
        },
        {
         "t": "esperando",
-        "ini": 100.38,
+        "ini": 100.36,
         "fin": 101.06
        },
        {
@@ -107096,7 +107091,7 @@
        },
        {
         "t": "partes,",
-        "ini": 104.02,
+        "ini": 104.0,
         "fin": 104.6
        },
        {
@@ -107111,7 +107106,7 @@
       "seccion": "Final Chorus",
       "texto": "¡Escucha al público! ¡Pide el concierto!",
       "ini": 106.2,
-      "fin": 109.26,
+      "fin": 109.24,
       "palabras": [
        {
         "t": "¡Escucha",
@@ -107141,7 +107136,7 @@
        {
         "t": "concierto!",
         "ini": 108.56,
-        "fin": 109.26
+        "fin": 109.24
        }
       ],
       "trad": "Listen to the audience! They're asking for the concert!"
@@ -107238,7 +107233,7 @@
        {
         "t": "a",
         "ini": 118.06,
-        "fin": 118.12
+        "fin": 118.14
        },
        {
         "t": "Leo",
@@ -107257,7 +107252,7 @@
        },
        {
         "t": "partes,",
-        "ini": 119.12,
+        "ini": 119.14,
         "fin": 119.74
        },
        {
@@ -107344,12 +107339,12 @@
      {
       "seccion": "Outro",
       "texto": "¡Perdón, chicos! ¡La próxima vez, esperamos en la misma puerta! ¡Un, dos, tres, cuatro!",
-      "ini": 127.2,
+      "ini": 127.18,
       "fin": 132.42,
       "palabras": [
        {
         "t": "¡Perdón,",
-        "ini": 127.2,
+        "ini": 127.18,
         "fin": 128.06
        },
        {
@@ -107374,7 +107369,7 @@
        },
        {
         "t": "esperamos",
-        "ini": 129.28,
+        "ini": 129.26,
         "fin": 129.66
        },
        {
@@ -107390,7 +107385,7 @@
        {
         "t": "misma",
         "ini": 129.88,
-        "fin": 130.08
+        "fin": 130.06
        },
        {
         "t": "puerta!",
