@@ -100198,6 +100198,7275 @@
      ]
     }
    ]
+  },
+  {
+   "id": "28-fue-inventado",
+   "titulo_en": "It Was Invented!",
+   "titulo_es": "¡Fue inventado!",
+   "ensena_en": "the simple passive: was / were + past participle and «by» (paper was invented in China, the pyramids were built in Egypt, the Mona Lisa was painted by Leonardo da Vinci, Don Quixote was written by Cervantes), with real museum facts, inside a funny school trip where Max always guesses wrong",
+   "ensena_es": "la pasiva sencilla: fue / fueron + participio y «por», con el participio que concuerda (el papel fue inventado en China, las pirámides fueron construidas en Egipto, la Mona Lisa fue pintada por Leonardo da Vinci, el Quijote fue escrito por Cervantes), con datos reales de museo, en una excursión de clase de risa donde Max siempre se equivoca",
+   "en": {
+    "lineas": [
+     {
+      "seccion": "Intro",
+      "texto": "Okay, class, line up! Welcome to the museum! Left, right, let's go!",
+      "ini": 2.32,
+      "fin": 8.12,
+      "palabras": [
+       {
+        "t": "Okay,",
+        "ini": 2.32,
+        "fin": 2.66
+       },
+       {
+        "t": "class,",
+        "ini": 2.78,
+        "fin": 3.18
+       },
+       {
+        "t": "line",
+        "ini": 3.36,
+        "fin": 3.62
+       },
+       {
+        "t": "up!",
+        "ini": 3.72,
+        "fin": 3.92
+       },
+       {
+        "t": "Welcome",
+        "ini": 4.44,
+        "fin": 4.78
+       },
+       {
+        "t": "to",
+        "ini": 4.84,
+        "fin": 4.92
+       },
+       {
+        "t": "the",
+        "ini": 4.94,
+        "fin": 5.0
+       },
+       {
+        "t": "museum!",
+        "ini": 5.04,
+        "fin": 5.76
+       },
+       {
+        "t": "Left,",
+        "ini": 6.34,
+        "fin": 6.56
+       },
+       {
+        "t": "right,",
+        "ini": 6.66,
+        "fin": 6.92
+       },
+       {
+        "t": "let's",
+        "ini": 7.4,
+        "fin": 7.62
+       },
+       {
+        "t": "go!",
+        "ini": 7.68,
+        "fin": 8.12
+       }
+      ],
+      "trad": "¡Vale, clase, en fila! ¡Bienvenidos al museo! ¡Izquierda, derecha, vamos!"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "Our class is at the museum, and our guide is Miss Sol,",
+      "ini": 8.56,
+      "fin": 12.28,
+      "palabras": [
+       {
+        "t": "Our",
+        "ini": 8.56,
+        "fin": 8.64
+       },
+       {
+        "t": "class",
+        "ini": 8.72,
+        "fin": 9.04
+       },
+       {
+        "t": "is",
+        "ini": 9.12,
+        "fin": 9.24
+       },
+       {
+        "t": "at",
+        "ini": 9.28,
+        "fin": 9.38
+       },
+       {
+        "t": "the",
+        "ini": 9.44,
+        "fin": 9.5
+       },
+       {
+        "t": "museum,",
+        "ini": 9.6,
+        "fin": 10.28
+       },
+       {
+        "t": "and",
+        "ini": 10.38,
+        "fin": 10.62
+       },
+       {
+        "t": "our",
+        "ini": 10.66,
+        "fin": 10.78
+       },
+       {
+        "t": "guide",
+        "ini": 10.84,
+        "fin": 11.18
+       },
+       {
+        "t": "is",
+        "ini": 11.22,
+        "fin": 11.32
+       },
+       {
+        "t": "Miss",
+        "ini": 11.38,
+        "fin": 11.74
+       },
+       {
+        "t": "Sol,",
+        "ini": 11.86,
+        "fin": 12.28
+       }
+      ],
+      "trad": "Nuestra clase está en el museo, y nuestra guía es la señorita Sol,"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "«Paper was invented in China, a long, long time ago!»",
+      "ini": 12.3,
+      "fin": 16.52,
+      "palabras": [
+       {
+        "t": "«Paper",
+        "ini": 12.3,
+        "fin": 13.06
+       },
+       {
+        "t": "was",
+        "ini": 13.14,
+        "fin": 13.28
+       },
+       {
+        "t": "invented",
+        "ini": 13.34,
+        "fin": 13.8
+       },
+       {
+        "t": "in",
+        "ini": 13.84,
+        "fin": 13.94
+       },
+       {
+        "t": "China,",
+        "ini": 13.98,
+        "fin": 14.52
+       },
+       {
+        "t": "a",
+        "ini": 14.9,
+        "fin": 14.96
+       },
+       {
+        "t": "long,",
+        "ini": 15.08,
+        "fin": 15.32
+       },
+       {
+        "t": "long",
+        "ini": 15.4,
+        "fin": 15.56
+       },
+       {
+        "t": "time",
+        "ini": 15.64,
+        "fin": 15.94
+       },
+       {
+        "t": "ago!»",
+        "ini": 16.02,
+        "fin": 16.52
+       }
+      ],
+      "trad": "«¡El papel fue inventado en China, hace mucho, mucho tiempo!»"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "And Max says: «Was it invented by my dog? I don't know!»",
+      "ini": 17.02,
+      "fin": 20.66,
+      "palabras": [
+       {
+        "t": "And",
+        "ini": 17.02,
+        "fin": 17.14
+       },
+       {
+        "t": "Max",
+        "ini": 17.22,
+        "fin": 17.5
+       },
+       {
+        "t": "says:",
+        "ini": 17.52,
+        "fin": 17.66
+       },
+       {
+        "t": "«Was",
+        "ini": 17.72,
+        "fin": 17.9
+       },
+       {
+        "t": "it",
+        "ini": 17.96,
+        "fin": 18.04
+       },
+       {
+        "t": "invented",
+        "ini": 18.1,
+        "fin": 18.7
+       },
+       {
+        "t": "by",
+        "ini": 18.8,
+        "fin": 19.04
+       },
+       {
+        "t": "my",
+        "ini": 19.1,
+        "fin": 19.26
+       },
+       {
+        "t": "dog?",
+        "ini": 19.32,
+        "fin": 19.7
+       },
+       {
+        "t": "I",
+        "ini": 19.92,
+        "fin": 20.12
+       },
+       {
+        "t": "don't",
+        "ini": 20.16,
+        "fin": 20.32
+       },
+       {
+        "t": "know!»",
+        "ini": 20.38,
+        "fin": 20.66
+       }
+      ],
+      "trad": "Y Max dice: «¿Fue inventado por mi perro? ¡No lo sé!»"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "«No, Max!» And the whole class laughs: ha-ha, oh no!",
+      "ini": 20.86,
+      "fin": 24.92,
+      "palabras": [
+       {
+        "t": "«No,",
+        "ini": 20.86,
+        "fin": 21.24
+       },
+       {
+        "t": "Max!»",
+        "ini": 21.4,
+        "fin": 21.78
+       },
+       {
+        "t": "And",
+        "ini": 22.0,
+        "fin": 22.22
+       },
+       {
+        "t": "the",
+        "ini": 22.28,
+        "fin": 22.38
+       },
+       {
+        "t": "whole",
+        "ini": 22.46,
+        "fin": 22.68
+       },
+       {
+        "t": "class",
+        "ini": 22.76,
+        "fin": 22.98
+       },
+       {
+        "t": "laughs:",
+        "ini": 23.04,
+        "fin": 23.28
+       },
+       {
+        "t": "ha-ha,",
+        "ini": 23.34,
+        "fin": 23.68
+       },
+       {
+        "t": "oh",
+        "ini": 24.14,
+        "fin": 24.38
+       },
+       {
+        "t": "no!",
+        "ini": 24.6,
+        "fin": 24.92
+       }
+      ],
+      "trad": "«¡No, Max!» Y toda la clase se ríe: ja, ja, ¡ay, no!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "It was invented, it was built a long, long time ago!",
+      "ini": 25.68,
+      "fin": 29.26,
+      "palabras": [
+       {
+        "t": "It",
+        "ini": 25.68,
+        "fin": 25.78
+       },
+       {
+        "t": "was",
+        "ini": 25.84,
+        "fin": 26.0
+       },
+       {
+        "t": "invented,",
+        "ini": 26.04,
+        "fin": 26.7
+       },
+       {
+        "t": "it",
+        "ini": 26.8,
+        "fin": 26.92
+       },
+       {
+        "t": "was",
+        "ini": 27.06,
+        "fin": 27.18
+       },
+       {
+        "t": "built",
+        "ini": 27.26,
+        "fin": 27.56
+       },
+       {
+        "t": "a",
+        "ini": 27.62,
+        "fin": 27.7
+       },
+       {
+        "t": "long,",
+        "ini": 27.78,
+        "fin": 28.02
+       },
+       {
+        "t": "long",
+        "ini": 28.1,
+        "fin": 28.26
+       },
+       {
+        "t": "time",
+        "ini": 28.36,
+        "fin": 28.66
+       },
+       {
+        "t": "ago!",
+        "ini": 28.72,
+        "fin": 29.26
+       }
+      ],
+      "trad": "¡Fue inventado, fue construido hace mucho, mucho tiempo!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "It was painted, it was written, and now we all know!",
+      "ini": 29.98,
+      "fin": 33.48,
+      "palabras": [
+       {
+        "t": "It",
+        "ini": 29.98,
+        "fin": 30.1
+       },
+       {
+        "t": "was",
+        "ini": 30.24,
+        "fin": 30.36
+       },
+       {
+        "t": "painted,",
+        "ini": 30.44,
+        "fin": 30.96
+       },
+       {
+        "t": "it",
+        "ini": 31.04,
+        "fin": 31.24
+       },
+       {
+        "t": "was",
+        "ini": 31.3,
+        "fin": 31.44
+       },
+       {
+        "t": "written,",
+        "ini": 31.48,
+        "fin": 32.04
+       },
+       {
+        "t": "and",
+        "ini": 32.36,
+        "fin": 32.48
+       },
+       {
+        "t": "now",
+        "ini": 32.54,
+        "fin": 32.7
+       },
+       {
+        "t": "we",
+        "ini": 32.76,
+        "fin": 32.86
+       },
+       {
+        "t": "all",
+        "ini": 32.92,
+        "fin": 33.04
+       },
+       {
+        "t": "know!",
+        "ini": 33.1,
+        "fin": 33.48
+       }
+      ],
+      "trad": "¡Fue pintado, fue escrito, y ahora todos lo sabemos!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "By whom? And where? And when? Left, right, let's go!",
+      "ini": 33.94,
+      "fin": 37.66,
+      "palabras": [
+       {
+        "t": "By",
+        "ini": 33.94,
+        "fin": 34.1
+       },
+       {
+        "t": "whom?",
+        "ini": 34.16,
+        "fin": 34.38
+       },
+       {
+        "t": "And",
+        "ini": 34.48,
+        "fin": 34.6
+       },
+       {
+        "t": "where?",
+        "ini": 34.68,
+        "fin": 34.9
+       },
+       {
+        "t": "And",
+        "ini": 35.02,
+        "fin": 35.14
+       },
+       {
+        "t": "when?",
+        "ini": 35.22,
+        "fin": 35.52
+       },
+       {
+        "t": "Left,",
+        "ini": 36.26,
+        "fin": 36.54
+       },
+       {
+        "t": "right,",
+        "ini": 36.78,
+        "fin": 36.98
+       },
+       {
+        "t": "let's",
+        "ini": 37.08,
+        "fin": 37.28
+       },
+       {
+        "t": "go!",
+        "ini": 37.34,
+        "fin": 37.66
+       }
+      ],
+      "trad": "¿Por quién? ¿Y dónde? ¿Y cuándo? ¡Izquierda, derecha, vamos!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "March with us around the museum, row by row!",
+      "ini": 38.36,
+      "fin": 41.92,
+      "palabras": [
+       {
+        "t": "March",
+        "ini": 38.36,
+        "fin": 38.66
+       },
+       {
+        "t": "with",
+        "ini": 38.74,
+        "fin": 38.88
+       },
+       {
+        "t": "us",
+        "ini": 38.98,
+        "fin": 39.2
+       },
+       {
+        "t": "around",
+        "ini": 39.3,
+        "fin": 39.58
+       },
+       {
+        "t": "the",
+        "ini": 39.62,
+        "fin": 39.7
+       },
+       {
+        "t": "museum,",
+        "ini": 39.76,
+        "fin": 40.42
+       },
+       {
+        "t": "row",
+        "ini": 40.52,
+        "fin": 40.84
+       },
+       {
+        "t": "by",
+        "ini": 41.0,
+        "fin": 41.4
+       },
+       {
+        "t": "row!",
+        "ini": 41.52,
+        "fin": 41.92
+       }
+      ],
+      "trad": "¡Marchad con nosotros por el museo, fila a fila!"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "«Where were the pyramids built?» «They were built in Egypt!»",
+      "ini": 41.96,
+      "fin": 46.12,
+      "palabras": [
+       {
+        "t": "«Where",
+        "ini": 41.96,
+        "fin": 42.56
+       },
+       {
+        "t": "were",
+        "ini": 42.64,
+        "fin": 42.9
+       },
+       {
+        "t": "the",
+        "ini": 42.96,
+        "fin": 43.04
+       },
+       {
+        "t": "pyramids",
+        "ini": 43.12,
+        "fin": 43.62
+       },
+       {
+        "t": "built?»",
+        "ini": 43.7,
+        "fin": 44.02
+       },
+       {
+        "t": "«They",
+        "ini": 44.16,
+        "fin": 44.42
+       },
+       {
+        "t": "were",
+        "ini": 44.5,
+        "fin": 44.62
+       },
+       {
+        "t": "built",
+        "ini": 44.7,
+        "fin": 45.04
+       },
+       {
+        "t": "in",
+        "ini": 45.1,
+        "fin": 45.22
+       },
+       {
+        "t": "Egypt!»",
+        "ini": 45.36,
+        "fin": 46.12
+       }
+      ],
+      "trad": "«¿Dónde fueron construidas las pirámides?» «¡Fueron construidas en Egipto!»"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "«Who was the Mona Lisa painted by?» «By Leonardo da Vinci!»",
+      "ini": 46.28,
+      "fin": 50.92,
+      "palabras": [
+       {
+        "t": "«Who",
+        "ini": 46.28,
+        "fin": 46.42
+       },
+       {
+        "t": "was",
+        "ini": 46.48,
+        "fin": 46.62
+       },
+       {
+        "t": "the",
+        "ini": 46.66,
+        "fin": 46.76
+       },
+       {
+        "t": "Mona",
+        "ini": 46.82,
+        "fin": 47.26
+       },
+       {
+        "t": "Lisa",
+        "ini": 47.32,
+        "fin": 47.74
+       },
+       {
+        "t": "painted",
+        "ini": 47.9,
+        "fin": 48.34
+       },
+       {
+        "t": "by?»",
+        "ini": 48.44,
+        "fin": 48.68
+       },
+       {
+        "t": "«By",
+        "ini": 48.74,
+        "fin": 48.9
+       },
+       {
+        "t": "Leonardo",
+        "ini": 48.96,
+        "fin": 49.74
+       },
+       {
+        "t": "da",
+        "ini": 49.82,
+        "fin": 49.94
+       },
+       {
+        "t": "Vinci!»",
+        "ini": 50.02,
+        "fin": 50.92
+       }
+      ],
+      "trad": "«¿Por quién fue pintada la Mona Lisa?» «¡Por Leonardo da Vinci!»"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "«And Don Quixote?» «It was written by Cervantes!»",
+      "ini": 51.4,
+      "fin": 54.72,
+      "palabras": [
+       {
+        "t": "«And",
+        "ini": 51.4,
+        "fin": 51.54
+       },
+       {
+        "t": "Don",
+        "ini": 51.6,
+        "fin": 51.84
+       },
+       {
+        "t": "Quixote?»",
+        "ini": 51.92,
+        "fin": 52.44
+       },
+       {
+        "t": "«It",
+        "ini": 52.68,
+        "fin": 52.92
+       },
+       {
+        "t": "was",
+        "ini": 53.02,
+        "fin": 53.16
+       },
+       {
+        "t": "written",
+        "ini": 53.18,
+        "fin": 53.64
+       },
+       {
+        "t": "by",
+        "ini": 53.72,
+        "fin": 53.96
+       },
+       {
+        "t": "Cervantes!»",
+        "ini": 54.04,
+        "fin": 54.72
+       }
+      ],
+      "trad": "«¿Y Don Quijote?» «¡Fue escrito por Cervantes!»"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "«And the Moon?» «It was visited in nineteen sixty-nine!»",
+      "ini": 54.82,
+      "fin": 58.98,
+      "palabras": [
+       {
+        "t": "«And",
+        "ini": 54.82,
+        "fin": 55.06
+       },
+       {
+        "t": "the",
+        "ini": 55.1,
+        "fin": 55.18
+       },
+       {
+        "t": "Moon?»",
+        "ini": 55.28,
+        "fin": 55.74
+       },
+       {
+        "t": "«It",
+        "ini": 55.86,
+        "fin": 56.06
+       },
+       {
+        "t": "was",
+        "ini": 56.18,
+        "fin": 56.32
+       },
+       {
+        "t": "visited",
+        "ini": 56.38,
+        "fin": 56.72
+       },
+       {
+        "t": "in",
+        "ini": 57.28,
+        "fin": 57.36
+       },
+       {
+        "t": "nineteen",
+        "ini": 57.44,
+        "fin": 57.88
+       },
+       {
+        "t": "sixty-nine!»",
+        "ini": 57.98,
+        "fin": 58.98
+       }
+      ],
+      "trad": "«¿Y la Luna?» «¡Fue visitada en mil novecientos sesenta y nueve!»"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "It was invented, it was built a long, long time ago!",
+      "ini": 76.52,
+      "fin": 80.08,
+      "palabras": [
+       {
+        "t": "It",
+        "ini": 76.52,
+        "fin": 76.6
+       },
+       {
+        "t": "was",
+        "ini": 76.68,
+        "fin": 76.82
+       },
+       {
+        "t": "invented,",
+        "ini": 76.86,
+        "fin": 77.52
+       },
+       {
+        "t": "it",
+        "ini": 77.62,
+        "fin": 77.82
+       },
+       {
+        "t": "was",
+        "ini": 77.88,
+        "fin": 78.02
+       },
+       {
+        "t": "built",
+        "ini": 78.08,
+        "fin": 78.38
+       },
+       {
+        "t": "a",
+        "ini": 78.42,
+        "fin": 78.52
+       },
+       {
+        "t": "long,",
+        "ini": 78.6,
+        "fin": 78.84
+       },
+       {
+        "t": "long",
+        "ini": 78.92,
+        "fin": 79.08
+       },
+       {
+        "t": "time",
+        "ini": 79.16,
+        "fin": 79.48
+       },
+       {
+        "t": "ago!",
+        "ini": 79.54,
+        "fin": 80.08
+       }
+      ],
+      "trad": "¡Fue inventado, fue construido hace mucho, mucho tiempo!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "It was painted, it was written, and now we all know!",
+      "ini": 80.8,
+      "fin": 84.3,
+      "palabras": [
+       {
+        "t": "It",
+        "ini": 80.8,
+        "fin": 81.0
+       },
+       {
+        "t": "was",
+        "ini": 81.06,
+        "fin": 81.18
+       },
+       {
+        "t": "painted,",
+        "ini": 81.26,
+        "fin": 81.78
+       },
+       {
+        "t": "it",
+        "ini": 81.88,
+        "fin": 82.04
+       },
+       {
+        "t": "was",
+        "ini": 82.12,
+        "fin": 82.28
+       },
+       {
+        "t": "written,",
+        "ini": 82.32,
+        "fin": 82.9
+       },
+       {
+        "t": "and",
+        "ini": 83.18,
+        "fin": 83.3
+       },
+       {
+        "t": "now",
+        "ini": 83.38,
+        "fin": 83.52
+       },
+       {
+        "t": "we",
+        "ini": 83.58,
+        "fin": 83.68
+       },
+       {
+        "t": "all",
+        "ini": 83.74,
+        "fin": 83.86
+       },
+       {
+        "t": "know!",
+        "ini": 83.92,
+        "fin": 84.3
+       }
+      ],
+      "trad": "¡Fue pintado, fue escrito, y ahora todos lo sabemos!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "By whom? And where? And when? Left, right, let's go!",
+      "ini": 84.76,
+      "fin": 88.52,
+      "palabras": [
+       {
+        "t": "By",
+        "ini": 84.76,
+        "fin": 84.92
+       },
+       {
+        "t": "whom?",
+        "ini": 85.0,
+        "fin": 85.24
+       },
+       {
+        "t": "And",
+        "ini": 85.32,
+        "fin": 85.44
+       },
+       {
+        "t": "where?",
+        "ini": 85.5,
+        "fin": 85.74
+       },
+       {
+        "t": "And",
+        "ini": 85.84,
+        "fin": 85.96
+       },
+       {
+        "t": "when?",
+        "ini": 86.04,
+        "fin": 86.34
+       },
+       {
+        "t": "Left,",
+        "ini": 87.06,
+        "fin": 87.36
+       },
+       {
+        "t": "right,",
+        "ini": 87.6,
+        "fin": 87.82
+       },
+       {
+        "t": "let's",
+        "ini": 87.9,
+        "fin": 88.1
+       },
+       {
+        "t": "go!",
+        "ini": 88.14,
+        "fin": 88.52
+       }
+      ],
+      "trad": "¿Por quién? ¿Y dónde? ¿Y cuándo? ¡Izquierda, derecha, vamos!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "March with us around the museum, row by row!",
+      "ini": 89.18,
+      "fin": 92.74,
+      "palabras": [
+       {
+        "t": "March",
+        "ini": 89.18,
+        "fin": 89.5
+       },
+       {
+        "t": "with",
+        "ini": 89.56,
+        "fin": 89.72
+       },
+       {
+        "t": "us",
+        "ini": 89.8,
+        "fin": 90.02
+       },
+       {
+        "t": "around",
+        "ini": 90.06,
+        "fin": 90.42
+       },
+       {
+        "t": "the",
+        "ini": 90.44,
+        "fin": 90.52
+       },
+       {
+        "t": "museum,",
+        "ini": 90.6,
+        "fin": 91.26
+       },
+       {
+        "t": "row",
+        "ini": 91.34,
+        "fin": 91.66
+       },
+       {
+        "t": "by",
+        "ini": 91.84,
+        "fin": 92.22
+       },
+       {
+        "t": "row!",
+        "ini": 92.34,
+        "fin": 92.74
+       }
+      ],
+      "trad": "¡Marchad con nosotros por el museo, fila a fila!"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "Then CRASH! A dinosaur bone is lying on the floor!",
+      "ini": 92.92,
+      "fin": 97.06,
+      "palabras": [
+       {
+        "t": "Then",
+        "ini": 92.92,
+        "fin": 93.22
+       },
+       {
+        "t": "CRASH!",
+        "ini": 93.36,
+        "fin": 93.82
+       },
+       {
+        "t": "A",
+        "ini": 94.3,
+        "fin": 94.38
+       },
+       {
+        "t": "dinosaur",
+        "ini": 94.48,
+        "fin": 94.94
+       },
+       {
+        "t": "bone",
+        "ini": 95.02,
+        "fin": 95.34
+       },
+       {
+        "t": "is",
+        "ini": 95.4,
+        "fin": 95.5
+       },
+       {
+        "t": "lying",
+        "ini": 95.56,
+        "fin": 96.08
+       },
+       {
+        "t": "on",
+        "ini": 96.18,
+        "fin": 96.38
+       },
+       {
+        "t": "the",
+        "ini": 96.42,
+        "fin": 96.5
+       },
+       {
+        "t": "floor!",
+        "ini": 96.58,
+        "fin": 97.06
+       }
+      ],
+      "trad": "Y de repente, ¡CRAS! ¡Un hueso de dinosaurio está tirado en el suelo!"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "«Who was this bone knocked over by?» And nobody says a word…",
+      "ini": 97.06,
+      "fin": 101.3,
+      "palabras": [
+       {
+        "t": "«Who",
+        "ini": 97.06,
+        "fin": 97.78
+       },
+       {
+        "t": "was",
+        "ini": 97.84,
+        "fin": 97.96
+       },
+       {
+        "t": "this",
+        "ini": 98.0,
+        "fin": 98.16
+       },
+       {
+        "t": "bone",
+        "ini": 98.2,
+        "fin": 98.44
+       },
+       {
+        "t": "knocked",
+        "ini": 98.5,
+        "fin": 98.74
+       },
+       {
+        "t": "over",
+        "ini": 98.84,
+        "fin": 99.16
+       },
+       {
+        "t": "by?»",
+        "ini": 99.28,
+        "fin": 99.56
+       },
+       {
+        "t": "And",
+        "ini": 99.62,
+        "fin": 99.72
+       },
+       {
+        "t": "nobody",
+        "ini": 99.78,
+        "fin": 100.22
+       },
+       {
+        "t": "says",
+        "ini": 100.32,
+        "fin": 100.64
+       },
+       {
+        "t": "a",
+        "ini": 100.7,
+        "fin": 100.78
+       },
+       {
+        "t": "word…",
+        "ini": 100.86,
+        "fin": 101.3
+       }
+      ],
+      "trad": "«¿Por quién fue tirado este hueso?» Y nadie dice ni una palabra…"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "Max says: «It was knocked over by me. I'm sorry, it was me!»",
+      "ini": 101.9,
+      "fin": 105.46,
+      "palabras": [
+       {
+        "t": "Max",
+        "ini": 101.9,
+        "fin": 102.16
+       },
+       {
+        "t": "says:",
+        "ini": 102.22,
+        "fin": 102.4
+       },
+       {
+        "t": "«It",
+        "ini": 102.44,
+        "fin": 102.56
+       },
+       {
+        "t": "was",
+        "ini": 102.6,
+        "fin": 102.72
+       },
+       {
+        "t": "knocked",
+        "ini": 102.76,
+        "fin": 102.96
+       },
+       {
+        "t": "over",
+        "ini": 103.04,
+        "fin": 103.22
+       },
+       {
+        "t": "by",
+        "ini": 103.3,
+        "fin": 103.44
+       },
+       {
+        "t": "me.",
+        "ini": 103.5,
+        "fin": 103.7
+       },
+       {
+        "t": "I'm",
+        "ini": 103.82,
+        "fin": 103.96
+       },
+       {
+        "t": "sorry,",
+        "ini": 104.04,
+        "fin": 104.4
+       },
+       {
+        "t": "it",
+        "ini": 104.62,
+        "fin": 104.76
+       },
+       {
+        "t": "was",
+        "ini": 104.88,
+        "fin": 105.04
+       },
+       {
+        "t": "me!»",
+        "ini": 105.1,
+        "fin": 105.46
+       }
+      ],
+      "trad": "Max dice: «Fue tirado por mí. ¡Lo siento, fui yo!»"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "«Thank you, Max, for telling the truth… and it's plastic, see?»",
+      "ini": 106.12,
+      "fin": 109.64,
+      "palabras": [
+       {
+        "t": "«Thank",
+        "ini": 106.12,
+        "fin": 106.44
+       },
+       {
+        "t": "you,",
+        "ini": 106.5,
+        "fin": 106.58
+       },
+       {
+        "t": "Max,",
+        "ini": 106.68,
+        "fin": 106.94
+       },
+       {
+        "t": "for",
+        "ini": 107.0,
+        "fin": 107.1
+       },
+       {
+        "t": "telling",
+        "ini": 107.18,
+        "fin": 107.5
+       },
+       {
+        "t": "the",
+        "ini": 107.54,
+        "fin": 107.64
+       },
+       {
+        "t": "truth…",
+        "ini": 107.68,
+        "fin": 107.9
+       },
+       {
+        "t": "and",
+        "ini": 107.94,
+        "fin": 108.04
+       },
+       {
+        "t": "it's",
+        "ini": 108.08,
+        "fin": 108.22
+       },
+       {
+        "t": "plastic,",
+        "ini": 108.26,
+        "fin": 109.06
+       },
+       {
+        "t": "see?»",
+        "ini": 109.26,
+        "fin": 109.64
+       }
+      ],
+      "trad": "«Gracias, Max, por decir la verdad… y es de plástico, ¿ves?»"
+     },
+     {
+      "seccion": "Bridge",
+      "texto": "It was made! They were built! Was it painted? Yes, it was!",
+      "ini": 110.48,
+      "fin": 118.38,
+      "palabras": [
+       {
+        "t": "It",
+        "ini": 110.48,
+        "fin": 110.68
+       },
+       {
+        "t": "was",
+        "ini": 110.92,
+        "fin": 111.24
+       },
+       {
+        "t": "made!",
+        "ini": 111.44,
+        "fin": 111.9
+       },
+       {
+        "t": "They",
+        "ini": 112.46,
+        "fin": 112.88
+       },
+       {
+        "t": "were",
+        "ini": 113.02,
+        "fin": 113.34
+       },
+       {
+        "t": "built!",
+        "ini": 113.54,
+        "fin": 114.0
+       },
+       {
+        "t": "Was",
+        "ini": 114.64,
+        "fin": 115.1
+       },
+       {
+        "t": "it",
+        "ini": 115.22,
+        "fin": 115.46
+       },
+       {
+        "t": "painted?",
+        "ini": 115.64,
+        "fin": 116.62
+       },
+       {
+        "t": "Yes,",
+        "ini": 116.74,
+        "fin": 117.14
+       },
+       {
+        "t": "it",
+        "ini": 117.36,
+        "fin": 117.56
+       },
+       {
+        "t": "was!",
+        "ini": 117.82,
+        "fin": 118.38
+       }
+      ],
+      "trad": "¡Fue hecho! ¡Fueron construidos! ¿Fue pintado? ¡Sí, lo fue!"
+     },
+     {
+      "seccion": "Bridge",
+      "texto": "Was it written? Yes, it was! Were they found? Yes, they were!",
+      "ini": 118.86,
+      "fin": 126.74,
+      "palabras": [
+       {
+        "t": "Was",
+        "ini": 118.86,
+        "fin": 119.34
+       },
+       {
+        "t": "it",
+        "ini": 119.46,
+        "fin": 119.7
+       },
+       {
+        "t": "written?",
+        "ini": 119.86,
+        "fin": 120.76
+       },
+       {
+        "t": "Yes,",
+        "ini": 120.98,
+        "fin": 121.38
+       },
+       {
+        "t": "it",
+        "ini": 121.6,
+        "fin": 121.8
+       },
+       {
+        "t": "was!",
+        "ini": 122.04,
+        "fin": 122.68
+       },
+       {
+        "t": "Were",
+        "ini": 123.1,
+        "fin": 123.48
+       },
+       {
+        "t": "they",
+        "ini": 123.62,
+        "fin": 123.9
+       },
+       {
+        "t": "found?",
+        "ini": 124.16,
+        "fin": 124.7
+       },
+       {
+        "t": "Yes,",
+        "ini": 125.24,
+        "fin": 125.58
+       },
+       {
+        "t": "they",
+        "ini": 125.76,
+        "fin": 126.06
+       },
+       {
+        "t": "were!",
+        "ini": 126.28,
+        "fin": 126.74
+       }
+      ],
+      "trad": "¿Fue escrito? ¡Sí, lo fue! ¿Fueron encontrados? ¡Sí, lo fueron!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "It was invented, it was built a long, long time ago!",
+      "ini": 127.18,
+      "fin": 130.94,
+      "palabras": [
+       {
+        "t": "It",
+        "ini": 127.18,
+        "fin": 127.28
+       },
+       {
+        "t": "was",
+        "ini": 127.36,
+        "fin": 127.66
+       },
+       {
+        "t": "invented,",
+        "ini": 127.72,
+        "fin": 128.38
+       },
+       {
+        "t": "it",
+        "ini": 128.48,
+        "fin": 128.64
+       },
+       {
+        "t": "was",
+        "ini": 128.72,
+        "fin": 128.86
+       },
+       {
+        "t": "built",
+        "ini": 128.92,
+        "fin": 129.22
+       },
+       {
+        "t": "a",
+        "ini": 129.3,
+        "fin": 129.36
+       },
+       {
+        "t": "long,",
+        "ini": 129.44,
+        "fin": 129.68
+       },
+       {
+        "t": "long",
+        "ini": 129.76,
+        "fin": 129.92
+       },
+       {
+        "t": "time",
+        "ini": 130.0,
+        "fin": 130.3
+       },
+       {
+        "t": "ago!",
+        "ini": 130.38,
+        "fin": 130.94
+       }
+      ],
+      "trad": "¡Fue inventado, fue construido hace mucho, mucho tiempo!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "It was painted, it was written, and now we all know!",
+      "ini": 131.62,
+      "fin": 135.16,
+      "palabras": [
+       {
+        "t": "It",
+        "ini": 131.62,
+        "fin": 131.8
+       },
+       {
+        "t": "was",
+        "ini": 131.88,
+        "fin": 132.02
+       },
+       {
+        "t": "painted,",
+        "ini": 132.1,
+        "fin": 132.62
+       },
+       {
+        "t": "it",
+        "ini": 132.72,
+        "fin": 132.88
+       },
+       {
+        "t": "was",
+        "ini": 132.96,
+        "fin": 133.1
+       },
+       {
+        "t": "written,",
+        "ini": 133.14,
+        "fin": 133.72
+       },
+       {
+        "t": "and",
+        "ini": 134.02,
+        "fin": 134.14
+       },
+       {
+        "t": "now",
+        "ini": 134.2,
+        "fin": 134.34
+       },
+       {
+        "t": "we",
+        "ini": 134.42,
+        "fin": 134.52
+       },
+       {
+        "t": "all",
+        "ini": 134.56,
+        "fin": 134.7
+       },
+       {
+        "t": "know!",
+        "ini": 134.74,
+        "fin": 135.16
+       }
+      ],
+      "trad": "¡Fue pintado, fue escrito, y ahora todos lo sabemos!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "By whom? And where? And when? Left, right, let's go!",
+      "ini": 135.58,
+      "fin": 139.34,
+      "palabras": [
+       {
+        "t": "By",
+        "ini": 135.58,
+        "fin": 135.76
+       },
+       {
+        "t": "whom?",
+        "ini": 135.84,
+        "fin": 136.06
+       },
+       {
+        "t": "And",
+        "ini": 136.14,
+        "fin": 136.26
+       },
+       {
+        "t": "where?",
+        "ini": 136.34,
+        "fin": 136.58
+       },
+       {
+        "t": "And",
+        "ini": 136.66,
+        "fin": 136.8
+       },
+       {
+        "t": "when?",
+        "ini": 136.86,
+        "fin": 137.16
+       },
+       {
+        "t": "Left,",
+        "ini": 137.9,
+        "fin": 138.2
+       },
+       {
+        "t": "right,",
+        "ini": 138.44,
+        "fin": 138.64
+       },
+       {
+        "t": "let's",
+        "ini": 138.74,
+        "fin": 138.92
+       },
+       {
+        "t": "go!",
+        "ini": 139.0,
+        "fin": 139.34
+       }
+      ],
+      "trad": "¿Por quién? ¿Y dónde? ¿Y cuándo? ¡Izquierda, derecha, vamos!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "March with us around the museum, row by row!",
+      "ini": 140.02,
+      "fin": 143.64,
+      "palabras": [
+       {
+        "t": "March",
+        "ini": 140.02,
+        "fin": 140.32
+       },
+       {
+        "t": "with",
+        "ini": 140.4,
+        "fin": 140.54
+       },
+       {
+        "t": "us",
+        "ini": 140.64,
+        "fin": 140.86
+       },
+       {
+        "t": "around",
+        "ini": 140.98,
+        "fin": 141.26
+       },
+       {
+        "t": "the",
+        "ini": 141.28,
+        "fin": 141.36
+       },
+       {
+        "t": "museum,",
+        "ini": 141.44,
+        "fin": 142.08
+       },
+       {
+        "t": "row",
+        "ini": 142.2,
+        "fin": 142.52
+       },
+       {
+        "t": "by",
+        "ini": 142.68,
+        "fin": 143.1
+       },
+       {
+        "t": "row!",
+        "ini": 143.2,
+        "fin": 143.64
+       }
+      ],
+      "trad": "¡Marchad con nosotros por el museo, fila a fila!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "It was invented, it was built a long, long time ago!",
+      "ini": 144.1,
+      "fin": 147.86,
+      "palabras": [
+       {
+        "t": "It",
+        "ini": 144.1,
+        "fin": 144.2
+       },
+       {
+        "t": "was",
+        "ini": 144.3,
+        "fin": 144.58
+       },
+       {
+        "t": "invented,",
+        "ini": 144.64,
+        "fin": 145.32
+       },
+       {
+        "t": "it",
+        "ini": 145.4,
+        "fin": 145.58
+       },
+       {
+        "t": "was",
+        "ini": 145.64,
+        "fin": 145.78
+       },
+       {
+        "t": "built",
+        "ini": 145.86,
+        "fin": 146.16
+       },
+       {
+        "t": "a",
+        "ini": 146.2,
+        "fin": 146.3
+       },
+       {
+        "t": "long,",
+        "ini": 146.38,
+        "fin": 146.62
+       },
+       {
+        "t": "long",
+        "ini": 146.7,
+        "fin": 146.86
+       },
+       {
+        "t": "time",
+        "ini": 146.92,
+        "fin": 147.24
+       },
+       {
+        "t": "ago!",
+        "ini": 147.32,
+        "fin": 147.86
+       }
+      ],
+      "trad": "¡Fue inventado, fue construido hace mucho, mucho tiempo!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "It was painted, it was written, and now we all know!",
+      "ini": 148.58,
+      "fin": 152.08,
+      "palabras": [
+       {
+        "t": "It",
+        "ini": 148.58,
+        "fin": 148.72
+       },
+       {
+        "t": "was",
+        "ini": 148.82,
+        "fin": 148.96
+       },
+       {
+        "t": "painted,",
+        "ini": 149.04,
+        "fin": 149.56
+       },
+       {
+        "t": "it",
+        "ini": 149.66,
+        "fin": 149.82
+       },
+       {
+        "t": "was",
+        "ini": 149.9,
+        "fin": 150.04
+       },
+       {
+        "t": "written,",
+        "ini": 150.08,
+        "fin": 150.66
+       },
+       {
+        "t": "and",
+        "ini": 150.96,
+        "fin": 151.08
+       },
+       {
+        "t": "now",
+        "ini": 151.14,
+        "fin": 151.3
+       },
+       {
+        "t": "we",
+        "ini": 151.34,
+        "fin": 151.46
+       },
+       {
+        "t": "all",
+        "ini": 151.5,
+        "fin": 151.64
+       },
+       {
+        "t": "know!",
+        "ini": 151.7,
+        "fin": 152.08
+       }
+      ],
+      "trad": "¡Fue pintado, fue escrito, y ahora todos lo sabemos!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "By whom? And where? And when? Left, right, let's go!",
+      "ini": 152.54,
+      "fin": 156.28,
+      "palabras": [
+       {
+        "t": "By",
+        "ini": 152.54,
+        "fin": 152.7
+       },
+       {
+        "t": "whom?",
+        "ini": 152.78,
+        "fin": 153.04
+       },
+       {
+        "t": "And",
+        "ini": 153.08,
+        "fin": 153.22
+       },
+       {
+        "t": "where?",
+        "ini": 153.28,
+        "fin": 153.52
+       },
+       {
+        "t": "And",
+        "ini": 153.62,
+        "fin": 153.74
+       },
+       {
+        "t": "when?",
+        "ini": 153.82,
+        "fin": 154.1
+       },
+       {
+        "t": "Left,",
+        "ini": 154.86,
+        "fin": 155.14
+       },
+       {
+        "t": "right,",
+        "ini": 155.38,
+        "fin": 155.6
+       },
+       {
+        "t": "let's",
+        "ini": 155.68,
+        "fin": 155.86
+       },
+       {
+        "t": "go!",
+        "ini": 155.94,
+        "fin": 156.28
+       }
+      ],
+      "trad": "¿Por quién? ¿Y dónde? ¿Y cuándo? ¡Izquierda, derecha, vamos!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "March with us around the museum, row by row!",
+      "ini": 156.96,
+      "fin": 160.56,
+      "palabras": [
+       {
+        "t": "March",
+        "ini": 156.96,
+        "fin": 157.28
+       },
+       {
+        "t": "with",
+        "ini": 157.34,
+        "fin": 157.5
+       },
+       {
+        "t": "us",
+        "ini": 157.58,
+        "fin": 157.8
+       },
+       {
+        "t": "around",
+        "ini": 157.92,
+        "fin": 158.2
+       },
+       {
+        "t": "the",
+        "ini": 158.22,
+        "fin": 158.3
+       },
+       {
+        "t": "museum,",
+        "ini": 158.38,
+        "fin": 159.02
+       },
+       {
+        "t": "row",
+        "ini": 159.14,
+        "fin": 159.46
+       },
+       {
+        "t": "by",
+        "ini": 159.62,
+        "fin": 159.98
+       },
+       {
+        "t": "row!",
+        "ini": 160.14,
+        "fin": 160.56
+       }
+      ],
+      "trad": "¡Marchad con nosotros por el museo, fila a fila!"
+     },
+     {
+      "seccion": "Outro",
+      "texto": "And this song was written by… us! Left, right, bye-bye!",
+      "ini": 161.1,
+      "fin": 165.8,
+      "palabras": [
+       {
+        "t": "And",
+        "ini": 161.1,
+        "fin": 161.2
+       },
+       {
+        "t": "this",
+        "ini": 161.24,
+        "fin": 161.42
+       },
+       {
+        "t": "song",
+        "ini": 161.5,
+        "fin": 162.0
+       },
+       {
+        "t": "was",
+        "ini": 162.06,
+        "fin": 162.22
+       },
+       {
+        "t": "written",
+        "ini": 162.26,
+        "fin": 162.56
+       },
+       {
+        "t": "by…",
+        "ini": 162.62,
+        "fin": 162.98
+       },
+       {
+        "t": "us!",
+        "ini": 163.42,
+        "fin": 163.78
+       },
+       {
+        "t": "Left,",
+        "ini": 164.36,
+        "fin": 164.68
+       },
+       {
+        "t": "right,",
+        "ini": 164.88,
+        "fin": 165.12
+       },
+       {
+        "t": "bye-bye!",
+        "ini": 165.22,
+        "fin": 165.8
+       }
+      ],
+      "trad": "¡Y esta canción fue escrita por… nosotros! ¡Izquierda, derecha, adiós!"
+     }
+    ],
+    "duracion": 168.48
+   },
+   "es": {
+    "lineas": [
+     {
+      "seccion": "Intro",
+      "texto": "¡Venga, clase, en fila! ¡Bienvenidos al museo! ¡Izquierda, derecha, vamos!",
+      "ini": 1.78,
+      "fin": 7.56,
+      "palabras": [
+       {
+        "t": "¡Venga,",
+        "ini": 1.78,
+        "fin": 2.1
+       },
+       {
+        "t": "clase,",
+        "ini": 2.22,
+        "fin": 2.5
+       },
+       {
+        "t": "en",
+        "ini": 2.54,
+        "fin": 2.62
+       },
+       {
+        "t": "fila!",
+        "ini": 2.72,
+        "fin": 3.0
+       },
+       {
+        "t": "¡Bienvenidos",
+        "ini": 3.18,
+        "fin": 3.86
+       },
+       {
+        "t": "al",
+        "ini": 3.92,
+        "fin": 4.02
+       },
+       {
+        "t": "museo!",
+        "ini": 4.06,
+        "fin": 4.6
+       },
+       {
+        "t": "¡Izquierda,",
+        "ini": 4.96,
+        "fin": 5.66
+       },
+       {
+        "t": "derecha,",
+        "ini": 5.88,
+        "fin": 6.42
+       },
+       {
+        "t": "vamos!",
+        "ini": 6.72,
+        "fin": 7.56
+       }
+      ],
+      "trad": "Come on, class, in line! Welcome to the museum! Left, right, let's go!"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "Nuestra clase está en el museo, y la guía es la señorita Sol,",
+      "ini": 8.62,
+      "fin": 12.54,
+      "palabras": [
+       {
+        "t": "Nuestra",
+        "ini": 8.62,
+        "fin": 9.02
+       },
+       {
+        "t": "clase",
+        "ini": 9.14,
+        "fin": 9.44
+       },
+       {
+        "t": "está",
+        "ini": 9.46,
+        "fin": 9.62
+       },
+       {
+        "t": "en",
+        "ini": 9.66,
+        "fin": 9.72
+       },
+       {
+        "t": "el",
+        "ini": 9.76,
+        "fin": 9.88
+       },
+       {
+        "t": "museo,",
+        "ini": 9.96,
+        "fin": 10.46
+       },
+       {
+        "t": "y",
+        "ini": 10.54,
+        "fin": 10.58
+       },
+       {
+        "t": "la",
+        "ini": 10.62,
+        "fin": 10.7
+       },
+       {
+        "t": "guía",
+        "ini": 10.78,
+        "fin": 11.14
+       },
+       {
+        "t": "es",
+        "ini": 11.14,
+        "fin": 11.22
+       },
+       {
+        "t": "la",
+        "ini": 11.3,
+        "fin": 11.38
+       },
+       {
+        "t": "señorita",
+        "ini": 11.52,
+        "fin": 12.16
+       },
+       {
+        "t": "Sol,",
+        "ini": 12.3,
+        "fin": 12.54
+       }
+      ],
+      "trad": "Our class is in the museum, and the guide is Miss Sol,"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "«¡El papel fue inventado en China hace mucho, mucho tiempo!»",
+      "ini": 12.56,
+      "fin": 16.94,
+      "palabras": [
+       {
+        "t": "«¡El",
+        "ini": 12.56,
+        "fin": 13.0
+       },
+       {
+        "t": "papel",
+        "ini": 13.12,
+        "fin": 13.54
+       },
+       {
+        "t": "fue",
+        "ini": 13.6,
+        "fin": 13.68
+       },
+       {
+        "t": "inventado",
+        "ini": 13.7,
+        "fin": 14.2
+       },
+       {
+        "t": "en",
+        "ini": 14.24,
+        "fin": 14.36
+       },
+       {
+        "t": "China",
+        "ini": 14.42,
+        "fin": 14.8
+       },
+       {
+        "t": "hace",
+        "ini": 14.98,
+        "fin": 15.36
+       },
+       {
+        "t": "mucho,",
+        "ini": 15.48,
+        "fin": 15.86
+       },
+       {
+        "t": "mucho",
+        "ini": 16.04,
+        "fin": 16.36
+       },
+       {
+        "t": "tiempo!»",
+        "ini": 16.52,
+        "fin": 16.94
+       }
+      ],
+      "trad": "«Paper was invented in China a long, long time ago!»"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "Y Max dice: «¿Fue inventado por mi perro? ¡Yo qué sé!»",
+      "ini": 17.14,
+      "fin": 21.0,
+      "palabras": [
+       {
+        "t": "Y",
+        "ini": 17.14,
+        "fin": 17.22
+       },
+       {
+        "t": "Max",
+        "ini": 17.34,
+        "fin": 17.56
+       },
+       {
+        "t": "dice:",
+        "ini": 17.62,
+        "fin": 17.96
+       },
+       {
+        "t": "«¿Fue",
+        "ini": 18.08,
+        "fin": 18.2
+       },
+       {
+        "t": "inventado",
+        "ini": 18.26,
+        "fin": 19.02
+       },
+       {
+        "t": "por",
+        "ini": 19.2,
+        "fin": 19.38
+       },
+       {
+        "t": "mi",
+        "ini": 19.46,
+        "fin": 19.56
+       },
+       {
+        "t": "perro?",
+        "ini": 19.74,
+        "fin": 20.12
+       },
+       {
+        "t": "¡Yo",
+        "ini": 20.2,
+        "fin": 20.36
+       },
+       {
+        "t": "qué",
+        "ini": 20.48,
+        "fin": 20.6
+       },
+       {
+        "t": "sé!»",
+        "ini": 20.78,
+        "fin": 21.0
+       }
+      ],
+      "trad": "And Max says: «Was it invented by my dog? How should I know!»"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "«¡No, Max!» Y toda la clase se ríe: ja, ja, ¡ay, no!",
+      "ini": 21.28,
+      "fin": 25.18,
+      "palabras": [
+       {
+        "t": "«¡No,",
+        "ini": 21.28,
+        "fin": 21.42
+       },
+       {
+        "t": "Max!»",
+        "ini": 21.54,
+        "fin": 21.84
+       },
+       {
+        "t": "Y",
+        "ini": 22.12,
+        "fin": 22.18
+       },
+       {
+        "t": "toda",
+        "ini": 22.36,
+        "fin": 22.66
+       },
+       {
+        "t": "la",
+        "ini": 22.72,
+        "fin": 22.78
+       },
+       {
+        "t": "clase",
+        "ini": 22.86,
+        "fin": 23.16
+       },
+       {
+        "t": "se",
+        "ini": 23.24,
+        "fin": 23.32
+       },
+       {
+        "t": "ríe:",
+        "ini": 23.4,
+        "fin": 23.74
+       },
+       {
+        "t": "ja,",
+        "ini": 23.9,
+        "fin": 24.02
+       },
+       {
+        "t": "ja,",
+        "ini": 24.16,
+        "fin": 24.28
+       },
+       {
+        "t": "¡ay,",
+        "ini": 24.42,
+        "fin": 24.82
+       },
+       {
+        "t": "no!",
+        "ini": 24.96,
+        "fin": 25.18
+       }
+      ],
+      "trad": "«No, Max!» And the whole class laughs: ha, ha, oh no!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¡Fue inventado, fue construido hace muchísimo tiempo!",
+      "ini": 25.44,
+      "fin": 29.36,
+      "palabras": [
+       {
+        "t": "¡Fue",
+        "ini": 25.44,
+        "fin": 25.58
+       },
+       {
+        "t": "inventado,",
+        "ini": 25.62,
+        "fin": 26.36
+       },
+       {
+        "t": "fue",
+        "ini": 26.52,
+        "fin": 26.68
+       },
+       {
+        "t": "construido",
+        "ini": 26.78,
+        "fin": 27.46
+       },
+       {
+        "t": "hace",
+        "ini": 27.6,
+        "fin": 27.94
+       },
+       {
+        "t": "muchísimo",
+        "ini": 27.98,
+        "fin": 28.52
+       },
+       {
+        "t": "tiempo!",
+        "ini": 28.64,
+        "fin": 29.36
+       }
+      ],
+      "trad": "It was invented, it was built a very, very long time ago!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¡Fue pintado, fue escrito, y ahora lo sabemos!",
+      "ini": 29.4,
+      "fin": 33.56,
+      "palabras": [
+       {
+        "t": "¡Fue",
+        "ini": 29.4,
+        "fin": 29.84
+       },
+       {
+        "t": "pintado,",
+        "ini": 29.96,
+        "fin": 30.58
+       },
+       {
+        "t": "fue",
+        "ini": 30.72,
+        "fin": 30.9
+       },
+       {
+        "t": "escrito,",
+        "ini": 31.06,
+        "fin": 31.64
+       },
+       {
+        "t": "y",
+        "ini": 31.76,
+        "fin": 31.82
+       },
+       {
+        "t": "ahora",
+        "ini": 31.88,
+        "fin": 32.24
+       },
+       {
+        "t": "lo",
+        "ini": 32.32,
+        "fin": 32.42
+       },
+       {
+        "t": "sabemos!",
+        "ini": 32.58,
+        "fin": 33.56
+       }
+      ],
+      "trad": "It was painted, it was written, and now we know!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¿Por quién? ¿Y dónde? ¿Y cuándo? ¡Izquierda, derecha, vamos!",
+      "ini": 33.62,
+      "fin": 38.04,
+      "palabras": [
+       {
+        "t": "¿Por",
+        "ini": 33.62,
+        "fin": 33.8
+       },
+       {
+        "t": "quién?",
+        "ini": 33.88,
+        "fin": 34.16
+       },
+       {
+        "t": "¿Y",
+        "ini": 34.32,
+        "fin": 34.4
+       },
+       {
+        "t": "dónde?",
+        "ini": 34.44,
+        "fin": 34.74
+       },
+       {
+        "t": "¿Y",
+        "ini": 34.8,
+        "fin": 34.86
+       },
+       {
+        "t": "cuándo?",
+        "ini": 34.94,
+        "fin": 35.34
+       },
+       {
+        "t": "¡Izquierda,",
+        "ini": 35.74,
+        "fin": 36.4
+       },
+       {
+        "t": "derecha,",
+        "ini": 36.82,
+        "fin": 37.44
+       },
+       {
+        "t": "vamos!",
+        "ini": 37.6,
+        "fin": 38.04
+       }
+      ],
+      "trad": "By whom? And where? And when? Left, right, let's go!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¡Marcha con nosotros por el museo, fila a fila!",
+      "ini": 38.1,
+      "fin": 41.94,
+      "palabras": [
+       {
+        "t": "¡Marcha",
+        "ini": 38.1,
+        "fin": 38.48
+       },
+       {
+        "t": "con",
+        "ini": 38.64,
+        "fin": 38.84
+       },
+       {
+        "t": "nosotros",
+        "ini": 38.9,
+        "fin": 39.5
+       },
+       {
+        "t": "por",
+        "ini": 39.56,
+        "fin": 39.7
+       },
+       {
+        "t": "el",
+        "ini": 39.78,
+        "fin": 39.88
+       },
+       {
+        "t": "museo,",
+        "ini": 39.96,
+        "fin": 40.56
+       },
+       {
+        "t": "fila",
+        "ini": 40.74,
+        "fin": 41.1
+       },
+       {
+        "t": "a",
+        "ini": 41.1,
+        "fin": 41.12
+       },
+       {
+        "t": "fila!",
+        "ini": 41.28,
+        "fin": 41.94
+       }
+      ],
+      "trad": "March with us through the museum, line by line!"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "«¿Dónde fueron construidas las pirámides?» «¡En Egipto!»",
+      "ini": 41.98,
+      "fin": 47.46,
+      "palabras": [
+       {
+        "t": "«¿Dónde",
+        "ini": 41.98,
+        "fin": 42.68
+       },
+       {
+        "t": "fueron",
+        "ini": 42.84,
+        "fin": 43.3
+       },
+       {
+        "t": "construidas",
+        "ini": 43.38,
+        "fin": 44.36
+       },
+       {
+        "t": "las",
+        "ini": 44.44,
+        "fin": 44.6
+       },
+       {
+        "t": "pirámides?»",
+        "ini": 44.74,
+        "fin": 45.78
+       },
+       {
+        "t": "«¡En",
+        "ini": 45.78,
+        "fin": 46.78
+       },
+       {
+        "t": "Egipto!»",
+        "ini": 46.84,
+        "fin": 47.46
+       }
+      ],
+      "trad": "«Where were the pyramids built?» «In Egypt!»"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "«¿Por quién fue pintada la Mona Lisa?» «¡Por Leonardo da Vinci!»",
+      "ini": 47.6,
+      "fin": 52.3,
+      "palabras": [
+       {
+        "t": "«¿Por",
+        "ini": 47.6,
+        "fin": 47.74
+       },
+       {
+        "t": "quién",
+        "ini": 47.84,
+        "fin": 48.0
+       },
+       {
+        "t": "fue",
+        "ini": 48.1,
+        "fin": 48.26
+       },
+       {
+        "t": "pintada",
+        "ini": 48.4,
+        "fin": 49.08
+       },
+       {
+        "t": "la",
+        "ini": 49.2,
+        "fin": 49.36
+       },
+       {
+        "t": "Mona",
+        "ini": 49.44,
+        "fin": 49.68
+       },
+       {
+        "t": "Lisa?»",
+        "ini": 49.74,
+        "fin": 50.4
+       },
+       {
+        "t": "«¡Por",
+        "ini": 50.72,
+        "fin": 50.94
+       },
+       {
+        "t": "Leonardo",
+        "ini": 51.0,
+        "fin": 51.6
+       },
+       {
+        "t": "da",
+        "ini": 51.66,
+        "fin": 51.74
+       },
+       {
+        "t": "Vinci!»",
+        "ini": 51.8,
+        "fin": 52.3
+       }
+      ],
+      "trad": "«By whom was the Mona Lisa painted?» «By Leonardo da Vinci!»"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "«¿Y el Quijote?» «¡Fue escrito por Cervantes!»",
+      "ini": 52.78,
+      "fin": 55.88,
+      "palabras": [
+       {
+        "t": "«¿Y",
+        "ini": 52.78,
+        "fin": 52.88
+       },
+       {
+        "t": "el",
+        "ini": 52.94,
+        "fin": 53.04
+       },
+       {
+        "t": "Quijote?»",
+        "ini": 53.16,
+        "fin": 53.82
+       },
+       {
+        "t": "«¡Fue",
+        "ini": 54.22,
+        "fin": 54.34
+       },
+       {
+        "t": "escrito",
+        "ini": 54.34,
+        "fin": 54.8
+       },
+       {
+        "t": "por",
+        "ini": 54.96,
+        "fin": 55.12
+       },
+       {
+        "t": "Cervantes!»",
+        "ini": 55.22,
+        "fin": 55.88
+       }
+      ],
+      "trad": "«And Don Quixote?» «It was written by Cervantes!»"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "«¿Y la Luna?» «¡Fue visitada en el sesenta y nueve!»",
+      "ini": 59.14,
+      "fin": 64.14,
+      "palabras": [
+       {
+        "t": "«¿Y",
+        "ini": 59.14,
+        "fin": 59.3
+       },
+       {
+        "t": "la",
+        "ini": 59.42,
+        "fin": 59.54
+       },
+       {
+        "t": "Luna?»",
+        "ini": 59.66,
+        "fin": 60.06
+       },
+       {
+        "t": "«¡Fue",
+        "ini": 60.2,
+        "fin": 60.34
+       },
+       {
+        "t": "visitada",
+        "ini": 60.4,
+        "fin": 61.2
+       },
+       {
+        "t": "en",
+        "ini": 62.16,
+        "fin": 62.34
+       },
+       {
+        "t": "el",
+        "ini": 62.42,
+        "fin": 62.64
+       },
+       {
+        "t": "sesenta",
+        "ini": 62.74,
+        "fin": 63.2
+       },
+       {
+        "t": "y",
+        "ini": 63.26,
+        "fin": 63.3
+       },
+       {
+        "t": "nueve!»",
+        "ini": 63.38,
+        "fin": 64.14
+       }
+      ],
+      "trad": "«And the Moon?» «It was visited in sixty-nine!»"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¡Fue inventado, fue construido hace muchísimo tiempo!",
+      "ini": 76.0,
+      "fin": 79.88,
+      "palabras": [
+       {
+        "t": "¡Fue",
+        "ini": 76.0,
+        "fin": 76.12
+       },
+       {
+        "t": "inventado,",
+        "ini": 76.16,
+        "fin": 76.9
+       },
+       {
+        "t": "fue",
+        "ini": 77.06,
+        "fin": 77.2
+       },
+       {
+        "t": "construido",
+        "ini": 77.3,
+        "fin": 77.98
+       },
+       {
+        "t": "hace",
+        "ini": 78.12,
+        "fin": 78.46
+       },
+       {
+        "t": "muchísimo",
+        "ini": 78.5,
+        "fin": 79.04
+       },
+       {
+        "t": "tiempo!",
+        "ini": 79.16,
+        "fin": 79.88
+       }
+      ],
+      "trad": "It was invented, it was built a very, very long time ago!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¡Fue pintado, fue escrito, y ahora lo sabemos!",
+      "ini": 79.92,
+      "fin": 84.08,
+      "palabras": [
+       {
+        "t": "¡Fue",
+        "ini": 79.92,
+        "fin": 80.36
+       },
+       {
+        "t": "pintado,",
+        "ini": 80.48,
+        "fin": 81.12
+       },
+       {
+        "t": "fue",
+        "ini": 81.26,
+        "fin": 81.44
+       },
+       {
+        "t": "escrito,",
+        "ini": 81.56,
+        "fin": 82.16
+       },
+       {
+        "t": "y",
+        "ini": 82.3,
+        "fin": 82.34
+       },
+       {
+        "t": "ahora",
+        "ini": 82.4,
+        "fin": 82.72
+       },
+       {
+        "t": "lo",
+        "ini": 82.84,
+        "fin": 82.96
+       },
+       {
+        "t": "sabemos!",
+        "ini": 83.1,
+        "fin": 84.08
+       }
+      ],
+      "trad": "It was painted, it was written, and now we know!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¿Por quién? ¿Y dónde? ¿Y cuándo? ¡Izquierda, derecha, vamos!",
+      "ini": 84.16,
+      "fin": 88.58,
+      "palabras": [
+       {
+        "t": "¿Por",
+        "ini": 84.16,
+        "fin": 84.32
+       },
+       {
+        "t": "quién?",
+        "ini": 84.42,
+        "fin": 84.68
+       },
+       {
+        "t": "¿Y",
+        "ini": 84.84,
+        "fin": 84.92
+       },
+       {
+        "t": "dónde?",
+        "ini": 84.96,
+        "fin": 85.28
+       },
+       {
+        "t": "¿Y",
+        "ini": 85.32,
+        "fin": 85.38
+       },
+       {
+        "t": "cuándo?",
+        "ini": 85.46,
+        "fin": 85.88
+       },
+       {
+        "t": "¡Izquierda,",
+        "ini": 86.28,
+        "fin": 86.94
+       },
+       {
+        "t": "derecha,",
+        "ini": 87.34,
+        "fin": 87.98
+       },
+       {
+        "t": "vamos!",
+        "ini": 88.12,
+        "fin": 88.58
+       }
+      ],
+      "trad": "By whom? And where? And when? Left, right, let's go!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¡Marcha con nosotros por el museo, fila a fila!",
+      "ini": 88.62,
+      "fin": 92.48,
+      "palabras": [
+       {
+        "t": "¡Marcha",
+        "ini": 88.62,
+        "fin": 89.02
+       },
+       {
+        "t": "con",
+        "ini": 89.16,
+        "fin": 89.36
+       },
+       {
+        "t": "nosotros",
+        "ini": 89.42,
+        "fin": 90.04
+       },
+       {
+        "t": "por",
+        "ini": 90.1,
+        "fin": 90.24
+       },
+       {
+        "t": "el",
+        "ini": 90.3,
+        "fin": 90.4
+       },
+       {
+        "t": "museo,",
+        "ini": 90.48,
+        "fin": 91.1
+       },
+       {
+        "t": "fila",
+        "ini": 91.28,
+        "fin": 91.62
+       },
+       {
+        "t": "a",
+        "ini": 91.62,
+        "fin": 91.64
+       },
+       {
+        "t": "fila!",
+        "ini": 91.8,
+        "fin": 92.48
+       }
+      ],
+      "trad": "March with us through the museum, line by line!"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "Y de repente, ¡CRAS! ¡Un hueso de dinosaurio está en el suelo!",
+      "ini": 92.9,
+      "fin": 96.94,
+      "palabras": [
+       {
+        "t": "Y",
+        "ini": 92.9,
+        "fin": 93.06
+       },
+       {
+        "t": "de",
+        "ini": 93.12,
+        "fin": 93.2
+       },
+       {
+        "t": "repente,",
+        "ini": 93.26,
+        "fin": 93.72
+       },
+       {
+        "t": "¡CRAS!",
+        "ini": 93.84,
+        "fin": 94.26
+       },
+       {
+        "t": "¡Un",
+        "ini": 94.32,
+        "fin": 94.42
+       },
+       {
+        "t": "hueso",
+        "ini": 94.46,
+        "fin": 94.86
+       },
+       {
+        "t": "de",
+        "ini": 94.98,
+        "fin": 95.16
+       },
+       {
+        "t": "dinosaurio",
+        "ini": 95.24,
+        "fin": 95.84
+       },
+       {
+        "t": "está",
+        "ini": 95.86,
+        "fin": 96.16
+       },
+       {
+        "t": "en",
+        "ini": 96.2,
+        "fin": 96.28
+       },
+       {
+        "t": "el",
+        "ini": 96.32,
+        "fin": 96.42
+       },
+       {
+        "t": "suelo!",
+        "ini": 96.52,
+        "fin": 96.94
+       }
+      ],
+      "trad": "And suddenly, CRASH! A dinosaur bone is on the floor!"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "«¿Por quién fue tirado este hueso?» Y nadie dice nada…",
+      "ini": 97.08,
+      "fin": 100.92,
+      "palabras": [
+       {
+        "t": "«¿Por",
+        "ini": 97.08,
+        "fin": 97.22
+       },
+       {
+        "t": "quién",
+        "ini": 97.32,
+        "fin": 97.5
+       },
+       {
+        "t": "fue",
+        "ini": 97.62,
+        "fin": 97.78
+       },
+       {
+        "t": "tirado",
+        "ini": 97.98,
+        "fin": 98.32
+       },
+       {
+        "t": "este",
+        "ini": 98.36,
+        "fin": 98.6
+       },
+       {
+        "t": "hueso?»",
+        "ini": 98.64,
+        "fin": 99.04
+       },
+       {
+        "t": "Y",
+        "ini": 99.24,
+        "fin": 99.36
+       },
+       {
+        "t": "nadie",
+        "ini": 99.44,
+        "fin": 99.68
+       },
+       {
+        "t": "dice",
+        "ini": 99.74,
+        "fin": 100.12
+       },
+       {
+        "t": "nada…",
+        "ini": 100.26,
+        "fin": 100.92
+       }
+      ],
+      "trad": "«Who was this bone knocked over by?» And nobody says anything…"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "Max dice: «Fue tirado por mí. ¡Lo siento, fui yo!»",
+      "ini": 101.28,
+      "fin": 104.66,
+      "palabras": [
+       {
+        "t": "Max",
+        "ini": 101.28,
+        "fin": 101.52
+       },
+       {
+        "t": "dice:",
+        "ini": 101.56,
+        "fin": 101.92
+       },
+       {
+        "t": "«Fue",
+        "ini": 102.02,
+        "fin": 102.16
+       },
+       {
+        "t": "tirado",
+        "ini": 102.22,
+        "fin": 102.6
+       },
+       {
+        "t": "por",
+        "ini": 102.68,
+        "fin": 102.84
+       },
+       {
+        "t": "mí.",
+        "ini": 102.92,
+        "fin": 103.1
+       },
+       {
+        "t": "¡Lo",
+        "ini": 103.2,
+        "fin": 103.3
+       },
+       {
+        "t": "siento,",
+        "ini": 103.42,
+        "fin": 103.88
+       },
+       {
+        "t": "fui",
+        "ini": 104.14,
+        "fin": 104.36
+       },
+       {
+        "t": "yo!»",
+        "ini": 104.42,
+        "fin": 104.66
+       }
+      ],
+      "trad": "Max says: «It was knocked over by me. I'm sorry, it was me!»"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "«Gracias por decir la verdad, Max… ¡y es de plástico, mira!»",
+      "ini": 105.4,
+      "fin": 109.04,
+      "palabras": [
+       {
+        "t": "«Gracias",
+        "ini": 105.4,
+        "fin": 105.92
+       },
+       {
+        "t": "por",
+        "ini": 106.04,
+        "fin": 106.2
+       },
+       {
+        "t": "decir",
+        "ini": 106.28,
+        "fin": 106.68
+       },
+       {
+        "t": "la",
+        "ini": 106.74,
+        "fin": 106.86
+       },
+       {
+        "t": "verdad,",
+        "ini": 106.92,
+        "fin": 107.26
+       },
+       {
+        "t": "Max…",
+        "ini": 107.36,
+        "fin": 107.58
+       },
+       {
+        "t": "¡y",
+        "ini": 107.6,
+        "fin": 107.66
+       },
+       {
+        "t": "es",
+        "ini": 107.72,
+        "fin": 107.82
+       },
+       {
+        "t": "de",
+        "ini": 107.88,
+        "fin": 107.96
+       },
+       {
+        "t": "plástico,",
+        "ini": 108.08,
+        "fin": 108.56
+       },
+       {
+        "t": "mira!»",
+        "ini": 108.66,
+        "fin": 109.04
+       }
+      ],
+      "trad": "«Thanks for telling the truth, Max… and it's made of plastic, look!»"
+     },
+     {
+      "seccion": "Bridge",
+      "texto": "¡Fue hecho! ¡Fueron construidas! ¿Fue pintado? ¡Sí, lo fue!",
+      "ini": 110.2,
+      "fin": 117.44,
+      "palabras": [
+       {
+        "t": "¡Fue",
+        "ini": 110.2,
+        "fin": 110.48
+       },
+       {
+        "t": "hecho!",
+        "ini": 110.8,
+        "fin": 111.26
+       },
+       {
+        "t": "¡Fueron",
+        "ini": 111.78,
+        "fin": 112.24
+       },
+       {
+        "t": "construidas!",
+        "ini": 112.34,
+        "fin": 113.86
+       },
+       {
+        "t": "¿Fue",
+        "ini": 113.86,
+        "fin": 114.58
+       },
+       {
+        "t": "pintado?",
+        "ini": 114.7,
+        "fin": 115.46
+       },
+       {
+        "t": "¡Sí,",
+        "ini": 115.94,
+        "fin": 116.26
+       },
+       {
+        "t": "lo",
+        "ini": 116.78,
+        "fin": 116.92
+       },
+       {
+        "t": "fue!",
+        "ini": 117.04,
+        "fin": 117.44
+       }
+      ],
+      "trad": "It was made! They were built! Was it painted? Yes, it was!"
+     },
+     {
+      "seccion": "Bridge",
+      "texto": "¿Fue escrito? ¡Sí, lo fue! ¿Fueron encontrados? ¡Sí, lo fueron!",
+      "ini": 117.44,
+      "fin": 126.12,
+      "palabras": [
+       {
+        "t": "¿Fue",
+        "ini": 117.44,
+        "fin": 118.78
+       },
+       {
+        "t": "escrito?",
+        "ini": 118.84,
+        "fin": 119.68
+       },
+       {
+        "t": "¡Sí,",
+        "ini": 119.68,
+        "fin": 120.48
+       },
+       {
+        "t": "lo",
+        "ini": 121.0,
+        "fin": 121.12
+       },
+       {
+        "t": "fue!",
+        "ini": 121.26,
+        "fin": 121.64
+       },
+       {
+        "t": "¿Fueron",
+        "ini": 122.28,
+        "fin": 122.86
+       },
+       {
+        "t": "encontrados?",
+        "ini": 122.92,
+        "fin": 124.14
+       },
+       {
+        "t": "¡Sí,",
+        "ini": 124.36,
+        "fin": 124.7
+       },
+       {
+        "t": "lo",
+        "ini": 125.22,
+        "fin": 125.34
+       },
+       {
+        "t": "fueron!",
+        "ini": 125.48,
+        "fin": 126.12
+       }
+      ],
+      "trad": "Was it written? Yes, it was! Were they found? Yes, they were!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "¡Fue inventado, fue construido hace muchísimo tiempo!",
+      "ini": 126.5,
+      "fin": 130.44,
+      "palabras": [
+       {
+        "t": "¡Fue",
+        "ini": 126.5,
+        "fin": 126.66
+       },
+       {
+        "t": "inventado,",
+        "ini": 126.7,
+        "fin": 127.44
+       },
+       {
+        "t": "fue",
+        "ini": 127.6,
+        "fin": 127.74
+       },
+       {
+        "t": "construido",
+        "ini": 127.86,
+        "fin": 128.52
+       },
+       {
+        "t": "hace",
+        "ini": 128.7,
+        "fin": 128.98
+       },
+       {
+        "t": "muchísimo",
+        "ini": 129.06,
+        "fin": 129.6
+       },
+       {
+        "t": "tiempo!",
+        "ini": 129.72,
+        "fin": 130.44
+       }
+      ],
+      "trad": "It was invented, it was built a very, very long time ago!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "¡Fue pintado, fue escrito, y ahora lo sabemos!",
+      "ini": 130.48,
+      "fin": 134.62,
+      "palabras": [
+       {
+        "t": "¡Fue",
+        "ini": 130.48,
+        "fin": 130.88
+       },
+       {
+        "t": "pintado,",
+        "ini": 131.02,
+        "fin": 131.64
+       },
+       {
+        "t": "fue",
+        "ini": 131.8,
+        "fin": 132.02
+       },
+       {
+        "t": "escrito,",
+        "ini": 132.14,
+        "fin": 132.7
+       },
+       {
+        "t": "y",
+        "ini": 132.84,
+        "fin": 132.88
+       },
+       {
+        "t": "ahora",
+        "ini": 132.96,
+        "fin": 133.3
+       },
+       {
+        "t": "lo",
+        "ini": 133.4,
+        "fin": 133.5
+       },
+       {
+        "t": "sabemos!",
+        "ini": 133.66,
+        "fin": 134.62
+       }
+      ],
+      "trad": "It was painted, it was written, and now we know!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "¿Por quién? ¿Y dónde? ¿Y cuándo? ¡Izquierda, derecha, vamos!",
+      "ini": 134.68,
+      "fin": 139.1,
+      "palabras": [
+       {
+        "t": "¿Por",
+        "ini": 134.68,
+        "fin": 134.86
+       },
+       {
+        "t": "quién?",
+        "ini": 134.96,
+        "fin": 135.22
+       },
+       {
+        "t": "¿Y",
+        "ini": 135.38,
+        "fin": 135.46
+       },
+       {
+        "t": "dónde?",
+        "ini": 135.52,
+        "fin": 135.82
+       },
+       {
+        "t": "¿Y",
+        "ini": 135.86,
+        "fin": 135.92
+       },
+       {
+        "t": "cuándo?",
+        "ini": 136.02,
+        "fin": 136.4
+       },
+       {
+        "t": "¡Izquierda,",
+        "ini": 136.8,
+        "fin": 137.48
+       },
+       {
+        "t": "derecha,",
+        "ini": 137.88,
+        "fin": 138.52
+       },
+       {
+        "t": "vamos!",
+        "ini": 138.68,
+        "fin": 139.1
+       }
+      ],
+      "trad": "By whom? And where? And when? Left, right, let's go!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "¡Marcha con nosotros por el museo, fila a fila!",
+      "ini": 139.16,
+      "fin": 143.0,
+      "palabras": [
+       {
+        "t": "¡Marcha",
+        "ini": 139.16,
+        "fin": 139.56
+       },
+       {
+        "t": "con",
+        "ini": 139.72,
+        "fin": 139.9
+       },
+       {
+        "t": "nosotros",
+        "ini": 139.98,
+        "fin": 140.56
+       },
+       {
+        "t": "por",
+        "ini": 140.64,
+        "fin": 140.76
+       },
+       {
+        "t": "el",
+        "ini": 140.84,
+        "fin": 140.96
+       },
+       {
+        "t": "museo,",
+        "ini": 141.04,
+        "fin": 141.62
+       },
+       {
+        "t": "fila",
+        "ini": 141.84,
+        "fin": 142.16
+       },
+       {
+        "t": "a",
+        "ini": 142.16,
+        "fin": 142.18
+       },
+       {
+        "t": "fila!",
+        "ini": 142.36,
+        "fin": 143.0
+       }
+      ],
+      "trad": "March with us through the museum, line by line!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "¡Fue inventado, fue construido hace muchísimo tiempo!",
+      "ini": 143.04,
+      "fin": 147.3,
+      "palabras": [
+       {
+        "t": "¡Fue",
+        "ini": 143.04,
+        "fin": 143.48
+       },
+       {
+        "t": "inventado,",
+        "ini": 143.52,
+        "fin": 144.28
+       },
+       {
+        "t": "fue",
+        "ini": 144.42,
+        "fin": 144.58
+       },
+       {
+        "t": "construido",
+        "ini": 144.68,
+        "fin": 145.36
+       },
+       {
+        "t": "hace",
+        "ini": 145.52,
+        "fin": 145.84
+       },
+       {
+        "t": "muchísimo",
+        "ini": 145.88,
+        "fin": 146.42
+       },
+       {
+        "t": "tiempo!",
+        "ini": 146.56,
+        "fin": 147.3
+       }
+      ],
+      "trad": "It was invented, it was built a very, very long time ago!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "¡Fue pintado, fue escrito, y ahora lo sabemos!",
+      "ini": 147.32,
+      "fin": 151.46,
+      "palabras": [
+       {
+        "t": "¡Fue",
+        "ini": 147.32,
+        "fin": 147.74
+       },
+       {
+        "t": "pintado,",
+        "ini": 147.86,
+        "fin": 148.48
+       },
+       {
+        "t": "fue",
+        "ini": 148.64,
+        "fin": 148.82
+       },
+       {
+        "t": "escrito,",
+        "ini": 148.98,
+        "fin": 149.56
+       },
+       {
+        "t": "y",
+        "ini": 149.68,
+        "fin": 149.74
+       },
+       {
+        "t": "ahora",
+        "ini": 149.8,
+        "fin": 150.16
+       },
+       {
+        "t": "lo",
+        "ini": 150.22,
+        "fin": 150.34
+       },
+       {
+        "t": "sabemos!",
+        "ini": 150.5,
+        "fin": 151.46
+       }
+      ],
+      "trad": "It was painted, it was written, and now we know!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "¿Por quién? ¿Y dónde? ¿Y cuándo? ¡Izquierda, derecha, vamos!",
+      "ini": 151.52,
+      "fin": 155.96,
+      "palabras": [
+       {
+        "t": "¿Por",
+        "ini": 151.52,
+        "fin": 151.7
+       },
+       {
+        "t": "quién?",
+        "ini": 151.8,
+        "fin": 152.06
+       },
+       {
+        "t": "¿Y",
+        "ini": 152.18,
+        "fin": 152.3
+       },
+       {
+        "t": "dónde?",
+        "ini": 152.36,
+        "fin": 152.68
+       },
+       {
+        "t": "¿Y",
+        "ini": 152.7,
+        "fin": 152.78
+       },
+       {
+        "t": "cuándo?",
+        "ini": 152.86,
+        "fin": 153.26
+       },
+       {
+        "t": "¡Izquierda,",
+        "ini": 153.62,
+        "fin": 154.32
+       },
+       {
+        "t": "derecha,",
+        "ini": 154.72,
+        "fin": 155.36
+       },
+       {
+        "t": "vamos!",
+        "ini": 155.52,
+        "fin": 155.96
+       }
+      ],
+      "trad": "By whom? And where? And when? Left, right, let's go!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "¡Marcha con nosotros por el museo, fila a fila!",
+      "ini": 156.0,
+      "fin": 159.88,
+      "palabras": [
+       {
+        "t": "¡Marcha",
+        "ini": 156.0,
+        "fin": 156.36
+       },
+       {
+        "t": "con",
+        "ini": 156.56,
+        "fin": 156.74
+       },
+       {
+        "t": "nosotros",
+        "ini": 156.82,
+        "fin": 157.4
+       },
+       {
+        "t": "por",
+        "ini": 157.48,
+        "fin": 157.62
+       },
+       {
+        "t": "el",
+        "ini": 157.68,
+        "fin": 157.8
+       },
+       {
+        "t": "museo,",
+        "ini": 157.88,
+        "fin": 158.48
+       },
+       {
+        "t": "fila",
+        "ini": 158.68,
+        "fin": 159.0
+       },
+       {
+        "t": "a",
+        "ini": 159.0,
+        "fin": 159.02
+       },
+       {
+        "t": "fila!",
+        "ini": 159.2,
+        "fin": 159.88
+       }
+      ],
+      "trad": "March with us through the museum, line by line!"
+     },
+     {
+      "seccion": "Outro",
+      "texto": "Y esta canción fue escrita por… ¡nosotros! ¡Izquierda, derecha, adiós!",
+      "ini": 160.2,
+      "fin": 166.96,
+      "palabras": [
+       {
+        "t": "Y",
+        "ini": 160.2,
+        "fin": 160.26
+       },
+       {
+        "t": "esta",
+        "ini": 160.32,
+        "fin": 160.56
+       },
+       {
+        "t": "canción",
+        "ini": 160.6,
+        "fin": 160.98
+       },
+       {
+        "t": "fue",
+        "ini": 161.02,
+        "fin": 161.12
+       },
+       {
+        "t": "escrita",
+        "ini": 161.14,
+        "fin": 161.6
+       },
+       {
+        "t": "por…",
+        "ini": 161.7,
+        "fin": 162.06
+       },
+       {
+        "t": "¡nosotros!",
+        "ini": 162.06,
+        "fin": 163.9
+       },
+       {
+        "t": "¡Izquierda,",
+        "ini": 164.16,
+        "fin": 164.8
+       },
+       {
+        "t": "derecha,",
+        "ini": 165.26,
+        "fin": 165.92
+       },
+       {
+        "t": "adiós!",
+        "ini": 166.34,
+        "fin": 166.96
+       }
+      ],
+      "trad": "And this song was written by… us! Left, right, goodbye!"
+     }
+    ],
+    "duracion": 168.48
+   },
+   "preguntas": [
+    {
+     "en": "Where was paper invented?",
+     "en_op": [
+      "In China",
+      "In Egypt",
+      "In Max's house"
+     ],
+     "es": "¿Dónde fue inventado el papel?",
+     "es_op": [
+      "En China",
+      "En Egipto",
+      "En casa de Max"
+     ]
+    },
+    {
+     "en": "Who was the Mona Lisa painted by?",
+     "en_op": [
+      "By Leonardo da Vinci",
+      "By Cervantes",
+      "By Max's dog"
+     ],
+     "es": "¿Por quién fue pintada la Mona Lisa?",
+     "es_op": [
+      "Por Leonardo da Vinci",
+      "Por Cervantes",
+      "Por el perro de Max"
+     ]
+    },
+    {
+     "en": "What did Max do when the bone fell?",
+     "en_op": [
+      "He told the truth",
+      "He ran away",
+      "He hid behind a pyramid"
+     ],
+     "es": "¿Qué hizo Max cuando se cayó el hueso?",
+     "es_op": [
+      "Dijo la verdad",
+      "Salió corriendo",
+      "Se escondió detrás de una pirámide"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "29-esperando-a-leo",
+   "titulo_en": "Waiting for Leo",
+   "titulo_es": "Esperando a Leo",
+   "ensena_en": "verbs with a preposition: wait for, look for, listen to, look at, think about, depend on, laugh at, ask for, dream of (in Spanish some take no preposition, like buscar, escuchar, mirar, pedir, and others take a different one, like pensar en, soñar con, reírse de), inside a funny story about a school band whose drummer is late for the concert",
+   "ensena_es": "los verbos con preposición: en inglés llevan preposición y en español a veces no la llevan o llevan otra (wait for = esperar a, look for = buscar, listen to = escuchar, look at = mirar, think about = pensar en, depend on = depender de, laugh at = reírse de, ask for = pedir, dream of = soñar con) y la «a» de persona (esperar a Leo, buscar a Leo), en la historia de risa de una banda del cole cuyo batería llega tarde al concierto",
+   "en": {
+    "lineas": [
+     {
+      "seccion": "Intro",
+      "texto": "Leo? Leo? Hello? Leo, where are you? The show starts now!",
+      "ini": 0.94,
+      "fin": 6.86,
+      "palabras": [
+       {
+        "t": "Leo?",
+        "ini": 0.94,
+        "fin": 1.28
+       },
+       {
+        "t": "Leo?",
+        "ini": 1.74,
+        "fin": 2.14
+       },
+       {
+        "t": "Hello?",
+        "ini": 2.74,
+        "fin": 3.2
+       },
+       {
+        "t": "Leo,",
+        "ini": 3.96,
+        "fin": 4.34
+       },
+       {
+        "t": "where",
+        "ini": 4.72,
+        "fin": 4.92
+       },
+       {
+        "t": "are",
+        "ini": 4.96,
+        "fin": 5.16
+       },
+       {
+        "t": "you?",
+        "ini": 5.24,
+        "fin": 5.38
+       },
+       {
+        "t": "The",
+        "ini": 5.68,
+        "fin": 5.76
+       },
+       {
+        "t": "show",
+        "ini": 5.8,
+        "fin": 5.98
+       },
+       {
+        "t": "starts",
+        "ini": 6.12,
+        "fin": 6.44
+       },
+       {
+        "t": "now!",
+        "ini": 6.52,
+        "fin": 6.86
+       }
+      ],
+      "trad": "¿Leo? ¿Leo? ¿Hola? Leo, ¿dónde estás? ¡El concierto empieza ya!"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "The concert starts at six, and the hall is full of moms,",
+      "ini": 7.6,
+      "fin": 10.9,
+      "palabras": [
+       {
+        "t": "The",
+        "ini": 7.6,
+        "fin": 7.66
+       },
+       {
+        "t": "concert",
+        "ini": 7.72,
+        "fin": 8.1
+       },
+       {
+        "t": "starts",
+        "ini": 8.18,
+        "fin": 8.42
+       },
+       {
+        "t": "at",
+        "ini": 8.44,
+        "fin": 8.52
+       },
+       {
+        "t": "six,",
+        "ini": 8.58,
+        "fin": 8.92
+       },
+       {
+        "t": "and",
+        "ini": 9.36,
+        "fin": 9.46
+       },
+       {
+        "t": "the",
+        "ini": 9.48,
+        "fin": 9.54
+       },
+       {
+        "t": "hall",
+        "ini": 9.6,
+        "fin": 9.84
+       },
+       {
+        "t": "is",
+        "ini": 9.88,
+        "fin": 10.02
+       },
+       {
+        "t": "full",
+        "ini": 10.08,
+        "fin": 10.22
+       },
+       {
+        "t": "of",
+        "ini": 10.26,
+        "fin": 10.36
+       },
+       {
+        "t": "moms,",
+        "ini": 10.42,
+        "fin": 10.9
+       }
+      ],
+      "trad": "El concierto empieza a las seis, y la sala está llena de mamás,"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "my guitar is ready, but where's Leo with his drums?",
+      "ini": 11.5,
+      "fin": 14.72,
+      "palabras": [
+       {
+        "t": "my",
+        "ini": 11.5,
+        "fin": 11.68
+       },
+       {
+        "t": "guitar",
+        "ini": 11.72,
+        "fin": 12.18
+       },
+       {
+        "t": "is",
+        "ini": 12.26,
+        "fin": 12.4
+       },
+       {
+        "t": "ready,",
+        "ini": 12.48,
+        "fin": 12.74
+       },
+       {
+        "t": "but",
+        "ini": 12.9,
+        "fin": 13.06
+       },
+       {
+        "t": "where's",
+        "ini": 13.12,
+        "fin": 13.34
+       },
+       {
+        "t": "Leo",
+        "ini": 13.4,
+        "fin": 13.76
+       },
+       {
+        "t": "with",
+        "ini": 13.84,
+        "fin": 13.98
+       },
+       {
+        "t": "his",
+        "ini": 14.0,
+        "fin": 14.14
+       },
+       {
+        "t": "drums?",
+        "ini": 14.2,
+        "fin": 14.72
+       }
+      ],
+      "trad": "mi guitarra está lista, pero ¿dónde está Leo con su batería?"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "We're waiting for Leo, we're looking for Leo everywhere,",
+      "ini": 15.14,
+      "fin": 18.32,
+      "palabras": [
+       {
+        "t": "We're",
+        "ini": 15.14,
+        "fin": 15.22
+       },
+       {
+        "t": "waiting",
+        "ini": 15.28,
+        "fin": 15.58
+       },
+       {
+        "t": "for",
+        "ini": 15.68,
+        "fin": 15.92
+       },
+       {
+        "t": "Leo,",
+        "ini": 16.02,
+        "fin": 16.38
+       },
+       {
+        "t": "we're",
+        "ini": 16.48,
+        "fin": 16.62
+       },
+       {
+        "t": "looking",
+        "ini": 16.68,
+        "fin": 16.9
+       },
+       {
+        "t": "for",
+        "ini": 16.94,
+        "fin": 17.08
+       },
+       {
+        "t": "Leo",
+        "ini": 17.14,
+        "fin": 17.54
+       },
+       {
+        "t": "everywhere,",
+        "ini": 17.7,
+        "fin": 18.32
+       }
+      ],
+      "trad": "Estamos esperando a Leo, estamos buscando a Leo por todas partes,"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "I look for him behind the curtain, and under every chair!",
+      "ini": 18.96,
+      "fin": 22.1,
+      "palabras": [
+       {
+        "t": "I",
+        "ini": 18.96,
+        "fin": 19.0
+       },
+       {
+        "t": "look",
+        "ini": 19.06,
+        "fin": 19.22
+       },
+       {
+        "t": "for",
+        "ini": 19.26,
+        "fin": 19.36
+       },
+       {
+        "t": "him",
+        "ini": 19.44,
+        "fin": 19.72
+       },
+       {
+        "t": "behind",
+        "ini": 19.8,
+        "fin": 20.22
+       },
+       {
+        "t": "the",
+        "ini": 20.24,
+        "fin": 20.32
+       },
+       {
+        "t": "curtain,",
+        "ini": 20.38,
+        "fin": 20.7
+       },
+       {
+        "t": "and",
+        "ini": 20.82,
+        "fin": 20.92
+       },
+       {
+        "t": "under",
+        "ini": 21.02,
+        "fin": 21.3
+       },
+       {
+        "t": "every",
+        "ini": 21.46,
+        "fin": 21.68
+       },
+       {
+        "t": "chair!",
+        "ini": 21.76,
+        "fin": 22.1
+       }
+      ],
+      "trad": "¡Lo busco detrás del telón y debajo de cada silla!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "We're waiting for Leo, waiting, waiting for Leo!",
+      "ini": 23.18,
+      "fin": 26.12,
+      "palabras": [
+       {
+        "t": "We're",
+        "ini": 23.18,
+        "fin": 23.28
+       },
+       {
+        "t": "waiting",
+        "ini": 23.32,
+        "fin": 23.5
+       },
+       {
+        "t": "for",
+        "ini": 23.56,
+        "fin": 23.66
+       },
+       {
+        "t": "Leo,",
+        "ini": 23.7,
+        "fin": 24.22
+       },
+       {
+        "t": "waiting,",
+        "ini": 24.74,
+        "fin": 25.08
+       },
+       {
+        "t": "waiting",
+        "ini": 25.16,
+        "fin": 25.36
+       },
+       {
+        "t": "for",
+        "ini": 25.42,
+        "fin": 25.52
+       },
+       {
+        "t": "Leo!",
+        "ini": 25.58,
+        "fin": 26.12
+       }
+      ],
+      "trad": "¡Estamos esperando a Leo, esperando, esperando a Leo!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "We're looking for Leo, looking high and low, oh-oh!",
+      "ini": 26.94,
+      "fin": 30.3,
+      "palabras": [
+       {
+        "t": "We're",
+        "ini": 26.94,
+        "fin": 27.04
+       },
+       {
+        "t": "looking",
+        "ini": 27.08,
+        "fin": 27.26
+       },
+       {
+        "t": "for",
+        "ini": 27.3,
+        "fin": 27.4
+       },
+       {
+        "t": "Leo,",
+        "ini": 27.46,
+        "fin": 27.98
+       },
+       {
+        "t": "looking",
+        "ini": 28.5,
+        "fin": 28.94
+       },
+       {
+        "t": "high",
+        "ini": 29.0,
+        "fin": 29.18
+       },
+       {
+        "t": "and",
+        "ini": 29.22,
+        "fin": 29.3
+       },
+       {
+        "t": "low,",
+        "ini": 29.36,
+        "fin": 29.58
+       },
+       {
+        "t": "oh-oh!",
+        "ini": 29.72,
+        "fin": 30.3
+       }
+      ],
+      "trad": "¡Estamos buscando a Leo, buscando por todas partes, oh-oh!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "Listen to the crowd! They're asking for the show!",
+      "ini": 30.4,
+      "fin": 33.44,
+      "palabras": [
+       {
+        "t": "Listen",
+        "ini": 30.4,
+        "fin": 30.8
+       },
+       {
+        "t": "to",
+        "ini": 30.9,
+        "fin": 31.04
+       },
+       {
+        "t": "the",
+        "ini": 31.1,
+        "fin": 31.16
+       },
+       {
+        "t": "crowd!",
+        "ini": 31.22,
+        "fin": 31.66
+       },
+       {
+        "t": "They're",
+        "ini": 32.02,
+        "fin": 32.24
+       },
+       {
+        "t": "asking",
+        "ini": 32.34,
+        "fin": 32.68
+       },
+       {
+        "t": "for",
+        "ini": 32.74,
+        "fin": 32.9
+       },
+       {
+        "t": "the",
+        "ini": 32.94,
+        "fin": 33.02
+       },
+       {
+        "t": "show!",
+        "ini": 33.08,
+        "fin": 33.44
+       }
+      ],
+      "trad": "¡Escucha al público! ¡Está pidiendo el concierto!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "Leo, Leo, where did you go?",
+      "ini": 34.2,
+      "fin": 37.22,
+      "palabras": [
+       {
+        "t": "Leo,",
+        "ini": 34.2,
+        "fin": 34.74
+       },
+       {
+        "t": "Leo,",
+        "ini": 35.16,
+        "fin": 35.76
+       },
+       {
+        "t": "where",
+        "ini": 36.28,
+        "fin": 36.48
+       },
+       {
+        "t": "did",
+        "ini": 36.54,
+        "fin": 36.74
+       },
+       {
+        "t": "you",
+        "ini": 36.78,
+        "fin": 36.86
+       },
+       {
+        "t": "go?",
+        "ini": 36.92,
+        "fin": 37.22
+       }
+      ],
+      "trad": "Leo, Leo, ¿adónde has ido?"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "Mia on the keyboard says: «I'm thinking about our song!»",
+      "ini": 37.94,
+      "fin": 41.08,
+      "palabras": [
+       {
+        "t": "Mia",
+        "ini": 37.94,
+        "fin": 38.32
+       },
+       {
+        "t": "on",
+        "ini": 38.5,
+        "fin": 38.62
+       },
+       {
+        "t": "the",
+        "ini": 38.66,
+        "fin": 38.72
+       },
+       {
+        "t": "keyboard",
+        "ini": 38.78,
+        "fin": 39.3
+       },
+       {
+        "t": "says:",
+        "ini": 39.38,
+        "fin": 39.6
+       },
+       {
+        "t": "«I'm",
+        "ini": 39.64,
+        "fin": 39.78
+       },
+       {
+        "t": "thinking",
+        "ini": 39.84,
+        "fin": 40.1
+       },
+       {
+        "t": "about",
+        "ini": 40.2,
+        "fin": 40.46
+       },
+       {
+        "t": "our",
+        "ini": 40.48,
+        "fin": 40.58
+       },
+       {
+        "t": "song!»",
+        "ini": 40.7,
+        "fin": 41.08
+       }
+      ],
+      "trad": "Mía, la del teclado, dice: «¡Estoy pensando en nuestra canción!»"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "Sam on the bass says: «Everything depends on Leo's beat!»",
+      "ini": 41.68,
+      "fin": 44.78,
+      "palabras": [
+       {
+        "t": "Sam",
+        "ini": 41.68,
+        "fin": 41.94
+       },
+       {
+        "t": "on",
+        "ini": 41.98,
+        "fin": 42.06
+       },
+       {
+        "t": "the",
+        "ini": 42.08,
+        "fin": 42.14
+       },
+       {
+        "t": "bass",
+        "ini": 42.18,
+        "fin": 42.38
+       },
+       {
+        "t": "says:",
+        "ini": 42.42,
+        "fin": 42.62
+       },
+       {
+        "t": "«Everything",
+        "ini": 42.68,
+        "fin": 43.3
+       },
+       {
+        "t": "depends",
+        "ini": 43.36,
+        "fin": 43.86
+       },
+       {
+        "t": "on",
+        "ini": 43.92,
+        "fin": 44.06
+       },
+       {
+        "t": "Leo's",
+        "ini": 44.1,
+        "fin": 44.4
+       },
+       {
+        "t": "beat!»",
+        "ini": 44.48,
+        "fin": 44.78
+       }
+      ],
+      "trad": "Sam, el del bajo, dice: «¡Todo depende del ritmo de Leo!»"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "The teacher looks at the clock and says: «Five more minutes, kids!»",
+      "ini": 45.36,
+      "fin": 48.66,
+      "palabras": [
+       {
+        "t": "The",
+        "ini": 45.36,
+        "fin": 45.44
+       },
+       {
+        "t": "teacher",
+        "ini": 45.5,
+        "fin": 45.9
+       },
+       {
+        "t": "looks",
+        "ini": 45.98,
+        "fin": 46.18
+       },
+       {
+        "t": "at",
+        "ini": 46.2,
+        "fin": 46.28
+       },
+       {
+        "t": "the",
+        "ini": 46.32,
+        "fin": 46.38
+       },
+       {
+        "t": "clock",
+        "ini": 46.42,
+        "fin": 46.68
+       },
+       {
+        "t": "and",
+        "ini": 46.7,
+        "fin": 46.8
+       },
+       {
+        "t": "says:",
+        "ini": 46.9,
+        "fin": 47.26
+       },
+       {
+        "t": "«Five",
+        "ini": 47.36,
+        "fin": 47.58
+       },
+       {
+        "t": "more",
+        "ini": 47.66,
+        "fin": 47.8
+       },
+       {
+        "t": "minutes,",
+        "ini": 47.86,
+        "fin": 48.12
+       },
+       {
+        "t": "kids!»",
+        "ini": 48.24,
+        "fin": 48.66
+       }
+      ],
+      "trad": "La profesora mira el reloj y dice: «¡Cinco minutos más, niños!»"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "And the crowd laughs at my brother, dancing in his socks!",
+      "ini": 49.04,
+      "fin": 52.52,
+      "palabras": [
+       {
+        "t": "And",
+        "ini": 49.04,
+        "fin": 49.12
+       },
+       {
+        "t": "the",
+        "ini": 49.14,
+        "fin": 49.2
+       },
+       {
+        "t": "crowd",
+        "ini": 49.24,
+        "fin": 49.48
+       },
+       {
+        "t": "laughs",
+        "ini": 49.52,
+        "fin": 49.74
+       },
+       {
+        "t": "at",
+        "ini": 49.78,
+        "fin": 49.94
+       },
+       {
+        "t": "my",
+        "ini": 50.0,
+        "fin": 50.16
+       },
+       {
+        "t": "brother,",
+        "ini": 50.22,
+        "fin": 50.64
+       },
+       {
+        "t": "dancing",
+        "ini": 51.16,
+        "fin": 51.66
+       },
+       {
+        "t": "in",
+        "ini": 51.74,
+        "fin": 51.82
+       },
+       {
+        "t": "his",
+        "ini": 51.86,
+        "fin": 51.98
+       },
+       {
+        "t": "socks!",
+        "ini": 52.02,
+        "fin": 52.52
+       }
+      ],
+      "trad": "¡Y el público se ríe de mi hermano, que baila en calcetines!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "We're waiting for Leo, waiting, waiting for Leo!",
+      "ini": 53.42,
+      "fin": 56.36,
+      "palabras": [
+       {
+        "t": "We're",
+        "ini": 53.42,
+        "fin": 53.52
+       },
+       {
+        "t": "waiting",
+        "ini": 53.56,
+        "fin": 53.76
+       },
+       {
+        "t": "for",
+        "ini": 53.82,
+        "fin": 53.9
+       },
+       {
+        "t": "Leo,",
+        "ini": 53.96,
+        "fin": 54.44
+       },
+       {
+        "t": "waiting,",
+        "ini": 54.96,
+        "fin": 55.3
+       },
+       {
+        "t": "waiting",
+        "ini": 55.4,
+        "fin": 55.6
+       },
+       {
+        "t": "for",
+        "ini": 55.66,
+        "fin": 55.74
+       },
+       {
+        "t": "Leo!",
+        "ini": 55.78,
+        "fin": 56.36
+       }
+      ],
+      "trad": "¡Estamos esperando a Leo, esperando, esperando a Leo!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "We're looking for Leo, looking high and low, oh-oh!",
+      "ini": 57.18,
+      "fin": 60.54,
+      "palabras": [
+       {
+        "t": "We're",
+        "ini": 57.18,
+        "fin": 57.28
+       },
+       {
+        "t": "looking",
+        "ini": 57.3,
+        "fin": 57.5
+       },
+       {
+        "t": "for",
+        "ini": 57.54,
+        "fin": 57.64
+       },
+       {
+        "t": "Leo,",
+        "ini": 57.68,
+        "fin": 58.22
+       },
+       {
+        "t": "looking",
+        "ini": 58.72,
+        "fin": 59.16
+       },
+       {
+        "t": "high",
+        "ini": 59.22,
+        "fin": 59.42
+       },
+       {
+        "t": "and",
+        "ini": 59.44,
+        "fin": 59.54
+       },
+       {
+        "t": "low,",
+        "ini": 59.58,
+        "fin": 59.82
+       },
+       {
+        "t": "oh-oh!",
+        "ini": 59.96,
+        "fin": 60.54
+       }
+      ],
+      "trad": "¡Estamos buscando a Leo, buscando por todas partes, oh-oh!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "Listen to the crowd! They're asking for the show!",
+      "ini": 60.62,
+      "fin": 63.68,
+      "palabras": [
+       {
+        "t": "Listen",
+        "ini": 60.62,
+        "fin": 61.02
+       },
+       {
+        "t": "to",
+        "ini": 61.12,
+        "fin": 61.28
+       },
+       {
+        "t": "the",
+        "ini": 61.32,
+        "fin": 61.38
+       },
+       {
+        "t": "crowd!",
+        "ini": 61.44,
+        "fin": 61.88
+       },
+       {
+        "t": "They're",
+        "ini": 62.26,
+        "fin": 62.48
+       },
+       {
+        "t": "asking",
+        "ini": 62.56,
+        "fin": 62.9
+       },
+       {
+        "t": "for",
+        "ini": 62.98,
+        "fin": 63.16
+       },
+       {
+        "t": "the",
+        "ini": 63.2,
+        "fin": 63.24
+       },
+       {
+        "t": "show!",
+        "ini": 63.32,
+        "fin": 63.68
+       }
+      ],
+      "trad": "¡Escucha al público! ¡Está pidiendo el concierto!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "Leo, Leo, where did you go?",
+      "ini": 64.4,
+      "fin": 67.46,
+      "palabras": [
+       {
+        "t": "Leo,",
+        "ini": 64.4,
+        "fin": 64.98
+       },
+       {
+        "t": "Leo,",
+        "ini": 65.38,
+        "fin": 66.02
+       },
+       {
+        "t": "where",
+        "ini": 66.52,
+        "fin": 66.7
+       },
+       {
+        "t": "did",
+        "ini": 66.78,
+        "fin": 66.96
+       },
+       {
+        "t": "you",
+        "ini": 67.02,
+        "fin": 67.08
+       },
+       {
+        "t": "go?",
+        "ini": 67.14,
+        "fin": 67.46
+       }
+      ],
+      "trad": "Leo, Leo, ¿adónde has ido?"
+     },
+     {
+      "seccion": "Bridge",
+      "texto": "Wait for! Look for! Listen to! Look at!",
+      "ini": 68.18,
+      "fin": 74.78,
+      "palabras": [
+       {
+        "t": "Wait",
+        "ini": 68.18,
+        "fin": 68.52
+       },
+       {
+        "t": "for!",
+        "ini": 68.68,
+        "fin": 68.98
+       },
+       {
+        "t": "Look",
+        "ini": 70.08,
+        "fin": 70.42
+       },
+       {
+        "t": "for!",
+        "ini": 70.54,
+        "fin": 70.88
+       },
+       {
+        "t": "Listen",
+        "ini": 71.96,
+        "fin": 72.34
+       },
+       {
+        "t": "to!",
+        "ini": 72.48,
+        "fin": 72.76
+       },
+       {
+        "t": "Look",
+        "ini": 73.86,
+        "fin": 74.16
+       },
+       {
+        "t": "at!",
+        "ini": 74.4,
+        "fin": 74.78
+       }
+      ],
+      "trad": "¡Esperar a! ¡Buscar! ¡Escuchar! ¡Mirar!"
+     },
+     {
+      "seccion": "Bridge",
+      "texto": "Think about! Dream of! Laugh at! Ask for!",
+      "ini": 75.72,
+      "fin": 82.2,
+      "palabras": [
+       {
+        "t": "Think",
+        "ini": 75.72,
+        "fin": 75.98
+       },
+       {
+        "t": "about!",
+        "ini": 76.06,
+        "fin": 76.58
+       },
+       {
+        "t": "Dream",
+        "ini": 77.62,
+        "fin": 78.0
+       },
+       {
+        "t": "of!",
+        "ini": 78.18,
+        "fin": 78.44
+       },
+       {
+        "t": "Laugh",
+        "ini": 79.52,
+        "fin": 79.92
+       },
+       {
+        "t": "at!",
+        "ini": 80.04,
+        "fin": 80.3
+       },
+       {
+        "t": "Ask",
+        "ini": 81.48,
+        "fin": 81.76
+       },
+       {
+        "t": "for!",
+        "ini": 81.88,
+        "fin": 82.2
+       }
+      ],
+      "trad": "¡Pensar en! ¡Soñar con! ¡Reírse de! ¡Pedir!"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "I run to the other door and… there is Leo, sitting there!",
+      "ini": 83.12,
+      "fin": 86.36,
+      "palabras": [
+       {
+        "t": "I",
+        "ini": 83.12,
+        "fin": 83.22
+       },
+       {
+        "t": "run",
+        "ini": 83.32,
+        "fin": 83.5
+       },
+       {
+        "t": "to",
+        "ini": 83.56,
+        "fin": 83.64
+       },
+       {
+        "t": "the",
+        "ini": 83.68,
+        "fin": 83.78
+       },
+       {
+        "t": "other",
+        "ini": 83.88,
+        "fin": 84.12
+       },
+       {
+        "t": "door",
+        "ini": 84.24,
+        "fin": 84.48
+       },
+       {
+        "t": "and…",
+        "ini": 84.52,
+        "fin": 84.66
+       },
+       {
+        "t": "there",
+        "ini": 84.76,
+        "fin": 84.94
+       },
+       {
+        "t": "is",
+        "ini": 85.0,
+        "fin": 85.16
+       },
+       {
+        "t": "Leo,",
+        "ini": 85.22,
+        "fin": 85.54
+       },
+       {
+        "t": "sitting",
+        "ini": 85.66,
+        "fin": 85.98
+       },
+       {
+        "t": "there!",
+        "ini": 86.06,
+        "fin": 86.36
+       }
+      ],
+      "trad": "Corro a la otra puerta y… ¡allí está Leo, sentado!"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "«I was waiting for you here! I was looking for you too!»",
+      "ini": 86.6,
+      "fin": 90.24,
+      "palabras": [
+       {
+        "t": "«I",
+        "ini": 86.6,
+        "fin": 86.78
+       },
+       {
+        "t": "was",
+        "ini": 86.86,
+        "fin": 87.02
+       },
+       {
+        "t": "waiting",
+        "ini": 87.08,
+        "fin": 87.48
+       },
+       {
+        "t": "for",
+        "ini": 87.56,
+        "fin": 87.74
+       },
+       {
+        "t": "you",
+        "ini": 87.82,
+        "fin": 87.96
+       },
+       {
+        "t": "here!",
+        "ini": 88.06,
+        "fin": 88.3
+       },
+       {
+        "t": "I",
+        "ini": 88.64,
+        "fin": 88.7
+       },
+       {
+        "t": "was",
+        "ini": 88.76,
+        "fin": 88.92
+       },
+       {
+        "t": "looking",
+        "ini": 88.98,
+        "fin": 89.36
+       },
+       {
+        "t": "for",
+        "ini": 89.48,
+        "fin": 89.62
+       },
+       {
+        "t": "you",
+        "ini": 89.7,
+        "fin": 89.82
+       },
+       {
+        "t": "too!»",
+        "ini": 89.94,
+        "fin": 90.24
+       }
+      ],
+      "trad": "«¡Os estaba esperando aquí! ¡Yo también os buscaba!»"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "We laugh and run inside, and he plays the drums so loud,",
+      "ini": 90.76,
+      "fin": 94.0,
+      "palabras": [
+       {
+        "t": "We",
+        "ini": 90.76,
+        "fin": 90.82
+       },
+       {
+        "t": "laugh",
+        "ini": 90.9,
+        "fin": 91.1
+       },
+       {
+        "t": "and",
+        "ini": 91.14,
+        "fin": 91.26
+       },
+       {
+        "t": "run",
+        "ini": 91.38,
+        "fin": 91.56
+       },
+       {
+        "t": "inside,",
+        "ini": 91.62,
+        "fin": 92.28
+       },
+       {
+        "t": "and",
+        "ini": 92.38,
+        "fin": 92.5
+       },
+       {
+        "t": "he",
+        "ini": 92.54,
+        "fin": 92.66
+       },
+       {
+        "t": "plays",
+        "ini": 92.72,
+        "fin": 92.96
+       },
+       {
+        "t": "the",
+        "ini": 93.0,
+        "fin": 93.08
+       },
+       {
+        "t": "drums",
+        "ini": 93.12,
+        "fin": 93.32
+       },
+       {
+        "t": "so",
+        "ini": 93.4,
+        "fin": 93.56
+       },
+       {
+        "t": "loud,",
+        "ini": 93.66,
+        "fin": 94.0
+       }
+      ],
+      "trad": "Nos reímos y corremos dentro, y toca la batería tan fuerte,"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "I dreamed of this concert, and now the whole crowd is dancing!",
+      "ini": 94.56,
+      "fin": 97.52,
+      "palabras": [
+       {
+        "t": "I",
+        "ini": 94.56,
+        "fin": 94.6
+       },
+       {
+        "t": "dreamed",
+        "ini": 94.66,
+        "fin": 94.9
+       },
+       {
+        "t": "of",
+        "ini": 94.98,
+        "fin": 95.08
+       },
+       {
+        "t": "this",
+        "ini": 95.14,
+        "fin": 95.28
+       },
+       {
+        "t": "concert,",
+        "ini": 95.36,
+        "fin": 95.76
+       },
+       {
+        "t": "and",
+        "ini": 95.86,
+        "fin": 96.0
+       },
+       {
+        "t": "now",
+        "ini": 96.1,
+        "fin": 96.24
+       },
+       {
+        "t": "the",
+        "ini": 96.3,
+        "fin": 96.36
+       },
+       {
+        "t": "whole",
+        "ini": 96.4,
+        "fin": 96.52
+       },
+       {
+        "t": "crowd",
+        "ini": 96.56,
+        "fin": 96.82
+       },
+       {
+        "t": "is",
+        "ini": 96.86,
+        "fin": 96.96
+       },
+       {
+        "t": "dancing!",
+        "ini": 97.04,
+        "fin": 97.52
+       }
+      ],
+      "trad": "¡Soñé con este concierto, y ahora todo el público está bailando!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "We're waiting for Leo, waiting, waiting for Leo!",
+      "ini": 98.76,
+      "fin": 101.72,
+      "palabras": [
+       {
+        "t": "We're",
+        "ini": 98.76,
+        "fin": 98.86
+       },
+       {
+        "t": "waiting",
+        "ini": 98.92,
+        "fin": 99.1
+       },
+       {
+        "t": "for",
+        "ini": 99.16,
+        "fin": 99.26
+       },
+       {
+        "t": "Leo,",
+        "ini": 99.32,
+        "fin": 99.8
+       },
+       {
+        "t": "waiting,",
+        "ini": 100.32,
+        "fin": 100.66
+       },
+       {
+        "t": "waiting",
+        "ini": 100.76,
+        "fin": 100.96
+       },
+       {
+        "t": "for",
+        "ini": 101.0,
+        "fin": 101.1
+       },
+       {
+        "t": "Leo!",
+        "ini": 101.16,
+        "fin": 101.72
+       }
+      ],
+      "trad": "¡Estamos esperando a Leo, esperando, esperando a Leo!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "We're looking for Leo, looking high and low, oh-oh!",
+      "ini": 102.52,
+      "fin": 105.84,
+      "palabras": [
+       {
+        "t": "We're",
+        "ini": 102.52,
+        "fin": 102.64
+       },
+       {
+        "t": "looking",
+        "ini": 102.68,
+        "fin": 102.86
+       },
+       {
+        "t": "for",
+        "ini": 102.9,
+        "fin": 103.0
+       },
+       {
+        "t": "Leo,",
+        "ini": 103.06,
+        "fin": 103.6
+       },
+       {
+        "t": "looking",
+        "ini": 104.08,
+        "fin": 104.52
+       },
+       {
+        "t": "high",
+        "ini": 104.6,
+        "fin": 104.8
+       },
+       {
+        "t": "and",
+        "ini": 104.82,
+        "fin": 104.9
+       },
+       {
+        "t": "low,",
+        "ini": 104.96,
+        "fin": 105.18
+       },
+       {
+        "t": "oh-oh!",
+        "ini": 105.3,
+        "fin": 105.84
+       }
+      ],
+      "trad": "¡Estamos buscando a Leo, buscando por todas partes, oh-oh!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "Listen to the crowd! They're asking for the show!",
+      "ini": 105.96,
+      "fin": 109.04,
+      "palabras": [
+       {
+        "t": "Listen",
+        "ini": 105.96,
+        "fin": 106.38
+       },
+       {
+        "t": "to",
+        "ini": 106.48,
+        "fin": 106.64
+       },
+       {
+        "t": "the",
+        "ini": 106.68,
+        "fin": 106.76
+       },
+       {
+        "t": "crowd!",
+        "ini": 106.82,
+        "fin": 107.28
+       },
+       {
+        "t": "They're",
+        "ini": 107.64,
+        "fin": 107.84
+       },
+       {
+        "t": "asking",
+        "ini": 107.94,
+        "fin": 108.28
+       },
+       {
+        "t": "for",
+        "ini": 108.34,
+        "fin": 108.52
+       },
+       {
+        "t": "the",
+        "ini": 108.56,
+        "fin": 108.62
+       },
+       {
+        "t": "show!",
+        "ini": 108.68,
+        "fin": 109.04
+       }
+      ],
+      "trad": "¡Escucha al público! ¡Está pidiendo el concierto!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "Leo, Leo, where did you go?",
+      "ini": 109.8,
+      "fin": 112.82,
+      "palabras": [
+       {
+        "t": "Leo,",
+        "ini": 109.8,
+        "fin": 110.32
+       },
+       {
+        "t": "Leo,",
+        "ini": 110.74,
+        "fin": 111.36
+       },
+       {
+        "t": "where",
+        "ini": 111.88,
+        "fin": 112.04
+       },
+       {
+        "t": "did",
+        "ini": 112.14,
+        "fin": 112.32
+       },
+       {
+        "t": "you",
+        "ini": 112.36,
+        "fin": 112.44
+       },
+       {
+        "t": "go?",
+        "ini": 112.52,
+        "fin": 112.82
+       }
+      ],
+      "trad": "Leo, Leo, ¿adónde has ido?"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "We're waiting for Leo, waiting, waiting for Leo!",
+      "ini": 113.9,
+      "fin": 116.82,
+      "palabras": [
+       {
+        "t": "We're",
+        "ini": 113.9,
+        "fin": 113.98
+       },
+       {
+        "t": "waiting",
+        "ini": 114.04,
+        "fin": 114.22
+       },
+       {
+        "t": "for",
+        "ini": 114.28,
+        "fin": 114.38
+       },
+       {
+        "t": "Leo,",
+        "ini": 114.44,
+        "fin": 114.92
+       },
+       {
+        "t": "waiting,",
+        "ini": 115.44,
+        "fin": 115.76
+       },
+       {
+        "t": "waiting",
+        "ini": 115.88,
+        "fin": 116.08
+       },
+       {
+        "t": "for",
+        "ini": 116.14,
+        "fin": 116.22
+       },
+       {
+        "t": "Leo!",
+        "ini": 116.28,
+        "fin": 116.82
+       }
+      ],
+      "trad": "¡Estamos esperando a Leo, esperando, esperando a Leo!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "We're looking for Leo, looking high and low, oh-oh!",
+      "ini": 117.66,
+      "fin": 120.98,
+      "palabras": [
+       {
+        "t": "We're",
+        "ini": 117.66,
+        "fin": 117.74
+       },
+       {
+        "t": "looking",
+        "ini": 117.78,
+        "fin": 117.98
+       },
+       {
+        "t": "for",
+        "ini": 118.0,
+        "fin": 118.1
+       },
+       {
+        "t": "Leo,",
+        "ini": 118.16,
+        "fin": 118.7
+       },
+       {
+        "t": "looking",
+        "ini": 119.2,
+        "fin": 119.64
+       },
+       {
+        "t": "high",
+        "ini": 119.72,
+        "fin": 119.9
+       },
+       {
+        "t": "and",
+        "ini": 119.94,
+        "fin": 120.0
+       },
+       {
+        "t": "low,",
+        "ini": 120.06,
+        "fin": 120.3
+       },
+       {
+        "t": "oh-oh!",
+        "ini": 120.42,
+        "fin": 120.98
+       }
+      ],
+      "trad": "¡Estamos buscando a Leo, buscando por todas partes, oh-oh!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "Listen to the crowd! They're asking for the show!",
+      "ini": 121.1,
+      "fin": 124.16,
+      "palabras": [
+       {
+        "t": "Listen",
+        "ini": 121.1,
+        "fin": 121.5
+       },
+       {
+        "t": "to",
+        "ini": 121.6,
+        "fin": 121.76
+       },
+       {
+        "t": "the",
+        "ini": 121.8,
+        "fin": 121.88
+       },
+       {
+        "t": "crowd!",
+        "ini": 121.92,
+        "fin": 122.36
+       },
+       {
+        "t": "They're",
+        "ini": 122.74,
+        "fin": 122.96
+       },
+       {
+        "t": "asking",
+        "ini": 123.06,
+        "fin": 123.4
+       },
+       {
+        "t": "for",
+        "ini": 123.46,
+        "fin": 123.64
+       },
+       {
+        "t": "the",
+        "ini": 123.68,
+        "fin": 123.74
+       },
+       {
+        "t": "show!",
+        "ini": 123.8,
+        "fin": 124.16
+       }
+      ],
+      "trad": "¡Escucha al público! ¡Está pidiendo el concierto!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "Leo, Leo, where did you go?",
+      "ini": 124.9,
+      "fin": 127.76,
+      "palabras": [
+       {
+        "t": "Leo,",
+        "ini": 124.9,
+        "fin": 125.44
+       },
+       {
+        "t": "Leo,",
+        "ini": 125.88,
+        "fin": 126.48
+       },
+       {
+        "t": "where",
+        "ini": 127.0,
+        "fin": 127.2
+       },
+       {
+        "t": "did",
+        "ini": 127.26,
+        "fin": 127.46
+       },
+       {
+        "t": "you",
+        "ini": 127.5,
+        "fin": 127.56
+       },
+       {
+        "t": "go?",
+        "ini": 127.62,
+        "fin": 127.76
+       }
+      ],
+      "trad": "Leo, Leo, ¿adónde has ido?"
+     },
+     {
+      "seccion": "Outro",
+      "texto": "Sorry, guys! Next time, let's wait at the same door! One, two, three, four!",
+      "ini": 127.92,
+      "fin": 131.0,
+      "palabras": [
+       {
+        "t": "Sorry,",
+        "ini": 127.92,
+        "fin": 128.16
+       },
+       {
+        "t": "guys!",
+        "ini": 128.22,
+        "fin": 128.48
+       },
+       {
+        "t": "Next",
+        "ini": 128.6,
+        "fin": 128.76
+       },
+       {
+        "t": "time,",
+        "ini": 128.8,
+        "fin": 128.94
+       },
+       {
+        "t": "let's",
+        "ini": 129.0,
+        "fin": 129.14
+       },
+       {
+        "t": "wait",
+        "ini": 129.18,
+        "fin": 129.3
+       },
+       {
+        "t": "at",
+        "ini": 129.34,
+        "fin": 129.38
+       },
+       {
+        "t": "the",
+        "ini": 129.42,
+        "fin": 129.48
+       },
+       {
+        "t": "same",
+        "ini": 129.54,
+        "fin": 129.7
+       },
+       {
+        "t": "door!",
+        "ini": 129.74,
+        "fin": 129.9
+       },
+       {
+        "t": "One,",
+        "ini": 129.98,
+        "fin": 130.08
+       },
+       {
+        "t": "two,",
+        "ini": 130.32,
+        "fin": 130.42
+       },
+       {
+        "t": "three,",
+        "ini": 130.5,
+        "fin": 130.66
+       },
+       {
+        "t": "four!",
+        "ini": 130.74,
+        "fin": 131.0
+       }
+      ],
+      "trad": "¡Perdón, chicos! ¡La próxima vez, esperemos en la misma puerta! ¡Uno, dos, tres, cuatro!"
+     }
+    ],
+    "duracion": 135.07
+   },
+   "es": {
+    "lineas": [
+     {
+      "seccion": "Intro",
+      "texto": "¿Leo? ¿Leo? ¿Hola? Leo, ¿dónde estás? ¡El concierto empieza ya!",
+      "ini": 0.14,
+      "fin": 6.1,
+      "palabras": [
+       {
+        "t": "¿Leo?",
+        "ini": 0.14,
+        "fin": 0.58
+       },
+       {
+        "t": "¿Leo?",
+        "ini": 0.58,
+        "fin": 2.26
+       },
+       {
+        "t": "¿Hola?",
+        "ini": 2.26,
+        "fin": 3.3
+       },
+       {
+        "t": "Leo,",
+        "ini": 3.82,
+        "fin": 4.14
+       },
+       {
+        "t": "¿dónde",
+        "ini": 4.14,
+        "fin": 4.28
+       },
+       {
+        "t": "estás?",
+        "ini": 4.28,
+        "fin": 4.6
+       },
+       {
+        "t": "¡El",
+        "ini": 4.74,
+        "fin": 4.96
+       },
+       {
+        "t": "concierto",
+        "ini": 5.0,
+        "fin": 5.42
+       },
+       {
+        "t": "empieza",
+        "ini": 5.5,
+        "fin": 5.8
+       },
+       {
+        "t": "ya!",
+        "ini": 5.88,
+        "fin": 6.1
+       }
+      ],
+      "trad": "Leo? Leo? Hello? Leo, where are you? The concert starts now!"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "El concierto empieza a las seis y la sala está llena de mamás,",
+      "ini": 7.94,
+      "fin": 11.22,
+      "palabras": [
+       {
+        "t": "El",
+        "ini": 7.94,
+        "fin": 8.02
+       },
+       {
+        "t": "concierto",
+        "ini": 8.06,
+        "fin": 8.42
+       },
+       {
+        "t": "empieza",
+        "ini": 8.46,
+        "fin": 8.88
+       },
+       {
+        "t": "a",
+        "ini": 8.9,
+        "fin": 8.94
+       },
+       {
+        "t": "las",
+        "ini": 9.0,
+        "fin": 9.1
+       },
+       {
+        "t": "seis",
+        "ini": 9.16,
+        "fin": 9.36
+       },
+       {
+        "t": "y",
+        "ini": 9.4,
+        "fin": 9.44
+       },
+       {
+        "t": "la",
+        "ini": 9.48,
+        "fin": 9.54
+       },
+       {
+        "t": "sala",
+        "ini": 9.6,
+        "fin": 9.78
+       },
+       {
+        "t": "está",
+        "ini": 9.82,
+        "fin": 10.04
+       },
+       {
+        "t": "llena",
+        "ini": 10.06,
+        "fin": 10.36
+       },
+       {
+        "t": "de",
+        "ini": 10.44,
+        "fin": 10.54
+       },
+       {
+        "t": "mamás,",
+        "ini": 10.66,
+        "fin": 11.22
+       }
+      ],
+      "trad": "The concert starts at six, and the hall is full of moms,"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "mi guitarra está lista, pero ¿dónde está Leo con su batería?",
+      "ini": 11.7,
+      "fin": 15.0,
+      "palabras": [
+       {
+        "t": "mi",
+        "ini": 11.7,
+        "fin": 11.8
+       },
+       {
+        "t": "guitarra",
+        "ini": 11.82,
+        "fin": 12.32
+       },
+       {
+        "t": "está",
+        "ini": 12.46,
+        "fin": 12.76
+       },
+       {
+        "t": "lista,",
+        "ini": 12.82,
+        "fin": 13.08
+       },
+       {
+        "t": "pero",
+        "ini": 13.16,
+        "fin": 13.34
+       },
+       {
+        "t": "¿dónde",
+        "ini": 13.36,
+        "fin": 13.62
+       },
+       {
+        "t": "está",
+        "ini": 13.64,
+        "fin": 13.82
+       },
+       {
+        "t": "Leo",
+        "ini": 13.84,
+        "fin": 14.02
+       },
+       {
+        "t": "con",
+        "ini": 14.06,
+        "fin": 14.16
+       },
+       {
+        "t": "su",
+        "ini": 14.22,
+        "fin": 14.3
+       },
+       {
+        "t": "batería?",
+        "ini": 14.34,
+        "fin": 15.0
+       }
+      ],
+      "trad": "My guitar is ready, but where is Leo with his drums?"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "Estamos esperando a Leo, buscamos a Leo por todas partes,",
+      "ini": 15.4,
+      "fin": 19.04,
+      "palabras": [
+       {
+        "t": "Estamos",
+        "ini": 15.4,
+        "fin": 15.74
+       },
+       {
+        "t": "esperando",
+        "ini": 15.8,
+        "fin": 16.4
+       },
+       {
+        "t": "a",
+        "ini": 16.44,
+        "fin": 16.52
+       },
+       {
+        "t": "Leo,",
+        "ini": 16.58,
+        "fin": 16.9
+       },
+       {
+        "t": "buscamos",
+        "ini": 17.02,
+        "fin": 17.48
+       },
+       {
+        "t": "a",
+        "ini": 17.52,
+        "fin": 17.58
+       },
+       {
+        "t": "Leo",
+        "ini": 17.64,
+        "fin": 17.88
+       },
+       {
+        "t": "por",
+        "ini": 17.98,
+        "fin": 18.14
+       },
+       {
+        "t": "todas",
+        "ini": 18.22,
+        "fin": 18.5
+       },
+       {
+        "t": "partes,",
+        "ini": 18.58,
+        "fin": 19.04
+       }
+      ],
+      "trad": "We're waiting for Leo, we're looking for Leo everywhere,"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "lo busco detrás del telón, ¡y debajo de cada silla!",
+      "ini": 19.42,
+      "fin": 22.2,
+      "palabras": [
+       {
+        "t": "lo",
+        "ini": 19.42,
+        "fin": 19.48
+       },
+       {
+        "t": "busco",
+        "ini": 19.52,
+        "fin": 19.7
+       },
+       {
+        "t": "detrás",
+        "ini": 19.74,
+        "fin": 19.98
+       },
+       {
+        "t": "del",
+        "ini": 20.02,
+        "fin": 20.16
+       },
+       {
+        "t": "telón,",
+        "ini": 20.24,
+        "fin": 20.58
+       },
+       {
+        "t": "¡y",
+        "ini": 20.68,
+        "fin": 20.78
+       },
+       {
+        "t": "debajo",
+        "ini": 20.82,
+        "fin": 21.24
+       },
+       {
+        "t": "de",
+        "ini": 21.28,
+        "fin": 21.34
+       },
+       {
+        "t": "cada",
+        "ini": 21.42,
+        "fin": 21.64
+       },
+       {
+        "t": "silla!",
+        "ini": 21.76,
+        "fin": 22.2
+       }
+      ],
+      "trad": "I look for him behind the curtain, and under every chair!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¡Estamos esperando a Leo, esperando a Leo!",
+      "ini": 22.22,
+      "fin": 26.12,
+      "palabras": [
+       {
+        "t": "¡Estamos",
+        "ini": 22.22,
+        "fin": 23.3
+       },
+       {
+        "t": "esperando",
+        "ini": 23.34,
+        "fin": 23.96
+       },
+       {
+        "t": "a",
+        "ini": 24.0,
+        "fin": 24.1
+       },
+       {
+        "t": "Leo,",
+        "ini": 24.16,
+        "fin": 24.56
+       },
+       {
+        "t": "esperando",
+        "ini": 24.74,
+        "fin": 25.46
+       },
+       {
+        "t": "a",
+        "ini": 25.46,
+        "fin": 25.52
+       },
+       {
+        "t": "Leo!",
+        "ini": 25.56,
+        "fin": 26.12
+       }
+      ],
+      "trad": "We're waiting for Leo, waiting for Leo!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¡Buscamos a Leo por todas partes, oh-oh!",
+      "ini": 26.18,
+      "fin": 29.66,
+      "palabras": [
+       {
+        "t": "¡Buscamos",
+        "ini": 26.18,
+        "fin": 27.28
+       },
+       {
+        "t": "a",
+        "ini": 27.34,
+        "fin": 27.42
+       },
+       {
+        "t": "Leo",
+        "ini": 27.46,
+        "fin": 27.82
+       },
+       {
+        "t": "por",
+        "ini": 27.88,
+        "fin": 28.0
+       },
+       {
+        "t": "todas",
+        "ini": 28.04,
+        "fin": 28.32
+       },
+       {
+        "t": "partes,",
+        "ini": 28.4,
+        "fin": 29.04
+       },
+       {
+        "t": "oh-oh!",
+        "ini": 29.28,
+        "fin": 29.66
+       }
+      ],
+      "trad": "We're looking for Leo everywhere, oh-oh!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¡Escucha al público! ¡Pide el concierto!",
+      "ini": 29.66,
+      "fin": 33.66,
+      "palabras": [
+       {
+        "t": "¡Escucha",
+        "ini": 29.66,
+        "fin": 31.14
+       },
+       {
+        "t": "al",
+        "ini": 31.18,
+        "fin": 31.26
+       },
+       {
+        "t": "público!",
+        "ini": 31.36,
+        "fin": 31.9
+       },
+       {
+        "t": "¡Pide",
+        "ini": 32.26,
+        "fin": 32.64
+       },
+       {
+        "t": "el",
+        "ini": 32.74,
+        "fin": 32.9
+       },
+       {
+        "t": "concierto!",
+        "ini": 32.96,
+        "fin": 33.66
+       }
+      ],
+      "trad": "Listen to the audience! They're asking for the concert!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "Leo, Leo, ¿adónde has ido?",
+      "ini": 34.4,
+      "fin": 36.26,
+      "palabras": [
+       {
+        "t": "Leo,",
+        "ini": 34.4,
+        "fin": 34.74
+       },
+       {
+        "t": "Leo,",
+        "ini": 34.86,
+        "fin": 35.24
+       },
+       {
+        "t": "¿adónde",
+        "ini": 35.44,
+        "fin": 35.76
+       },
+       {
+        "t": "has",
+        "ini": 35.8,
+        "fin": 35.94
+       },
+       {
+        "t": "ido?",
+        "ini": 36.06,
+        "fin": 36.26
+       }
+      ],
+      "trad": "Leo, Leo, where have you gone?"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "Mía, la del teclado, dice: «¡Estoy pensando en nuestra canción!»",
+      "ini": 38.18,
+      "fin": 41.54,
+      "palabras": [
+       {
+        "t": "Mía,",
+        "ini": 38.18,
+        "fin": 38.34
+       },
+       {
+        "t": "la",
+        "ini": 38.42,
+        "fin": 38.5
+       },
+       {
+        "t": "del",
+        "ini": 38.54,
+        "fin": 38.7
+       },
+       {
+        "t": "teclado,",
+        "ini": 38.76,
+        "fin": 39.16
+       },
+       {
+        "t": "dice:",
+        "ini": 39.26,
+        "fin": 39.48
+       },
+       {
+        "t": "«¡Estoy",
+        "ini": 39.5,
+        "fin": 39.66
+       },
+       {
+        "t": "pensando",
+        "ini": 39.7,
+        "fin": 40.18
+       },
+       {
+        "t": "en",
+        "ini": 40.26,
+        "fin": 40.46
+       },
+       {
+        "t": "nuestra",
+        "ini": 40.5,
+        "fin": 40.9
+       },
+       {
+        "t": "canción!»",
+        "ini": 41.0,
+        "fin": 41.54
+       }
+      ],
+      "trad": "Mia, the keyboard player, says: «I'm thinking about our song!»"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "Sam, el del bajo, dice: «¡Todo depende del ritmo de Leo!»",
+      "ini": 41.92,
+      "fin": 45.1,
+      "palabras": [
+       {
+        "t": "Sam,",
+        "ini": 41.92,
+        "fin": 42.18
+       },
+       {
+        "t": "el",
+        "ini": 42.28,
+        "fin": 42.36
+       },
+       {
+        "t": "del",
+        "ini": 42.42,
+        "fin": 42.6
+       },
+       {
+        "t": "bajo,",
+        "ini": 42.66,
+        "fin": 42.96
+       },
+       {
+        "t": "dice:",
+        "ini": 43.04,
+        "fin": 43.28
+       },
+       {
+        "t": "«¡Todo",
+        "ini": 43.28,
+        "fin": 43.44
+       },
+       {
+        "t": "depende",
+        "ini": 43.48,
+        "fin": 43.9
+       },
+       {
+        "t": "del",
+        "ini": 43.94,
+        "fin": 44.02
+       },
+       {
+        "t": "ritmo",
+        "ini": 44.06,
+        "fin": 44.28
+       },
+       {
+        "t": "de",
+        "ini": 44.32,
+        "fin": 44.46
+       },
+       {
+        "t": "Leo!»",
+        "ini": 44.54,
+        "fin": 45.1
+       }
+      ],
+      "trad": "Sam, the bass player, says: «Everything depends on Leo's rhythm!»"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "La profe mira el reloj y dice: «¡Cinco minutos más, chicos!»",
+      "ini": 45.62,
+      "fin": 48.78,
+      "palabras": [
+       {
+        "t": "La",
+        "ini": 45.62,
+        "fin": 45.68
+       },
+       {
+        "t": "profe",
+        "ini": 45.72,
+        "fin": 45.94
+       },
+       {
+        "t": "mira",
+        "ini": 45.98,
+        "fin": 46.18
+       },
+       {
+        "t": "el",
+        "ini": 46.22,
+        "fin": 46.28
+       },
+       {
+        "t": "reloj",
+        "ini": 46.34,
+        "fin": 46.68
+       },
+       {
+        "t": "y",
+        "ini": 46.72,
+        "fin": 46.78
+       },
+       {
+        "t": "dice:",
+        "ini": 46.82,
+        "fin": 47.22
+       },
+       {
+        "t": "«¡Cinco",
+        "ini": 47.36,
+        "fin": 47.68
+       },
+       {
+        "t": "minutos",
+        "ini": 47.76,
+        "fin": 48.08
+       },
+       {
+        "t": "más,",
+        "ini": 48.12,
+        "fin": 48.26
+       },
+       {
+        "t": "chicos!»",
+        "ini": 48.32,
+        "fin": 48.78
+       }
+      ],
+      "trad": "The teacher looks at the clock and says: «Five more minutes, kids!»"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "¡Y el público se ríe de mi hermano, que baila en calcetines!",
+      "ini": 49.02,
+      "fin": 52.54,
+      "palabras": [
+       {
+        "t": "¡Y",
+        "ini": 49.02,
+        "fin": 49.08
+       },
+       {
+        "t": "el",
+        "ini": 49.12,
+        "fin": 49.2
+       },
+       {
+        "t": "público",
+        "ini": 49.28,
+        "fin": 49.58
+       },
+       {
+        "t": "se",
+        "ini": 49.64,
+        "fin": 49.72
+       },
+       {
+        "t": "ríe",
+        "ini": 49.78,
+        "fin": 49.94
+       },
+       {
+        "t": "de",
+        "ini": 49.98,
+        "fin": 50.04
+       },
+       {
+        "t": "mi",
+        "ini": 50.06,
+        "fin": 50.12
+       },
+       {
+        "t": "hermano,",
+        "ini": 50.14,
+        "fin": 50.64
+       },
+       {
+        "t": "que",
+        "ini": 51.04,
+        "fin": 51.14
+       },
+       {
+        "t": "baila",
+        "ini": 51.18,
+        "fin": 51.48
+       },
+       {
+        "t": "en",
+        "ini": 51.5,
+        "fin": 51.62
+       },
+       {
+        "t": "calcetines!",
+        "ini": 51.66,
+        "fin": 52.54
+       }
+      ],
+      "trad": "And the audience laughs at my brother, who dances in his socks!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¡Estamos esperando a Leo, esperando a Leo!",
+      "ini": 52.56,
+      "fin": 56.32,
+      "palabras": [
+       {
+        "t": "¡Estamos",
+        "ini": 52.56,
+        "fin": 53.2
+       },
+       {
+        "t": "esperando",
+        "ini": 53.58,
+        "fin": 54.22
+       },
+       {
+        "t": "a",
+        "ini": 54.28,
+        "fin": 54.34
+       },
+       {
+        "t": "Leo,",
+        "ini": 54.4,
+        "fin": 54.78
+       },
+       {
+        "t": "esperando",
+        "ini": 55.0,
+        "fin": 55.7
+       },
+       {
+        "t": "a",
+        "ini": 55.74,
+        "fin": 55.74
+       },
+       {
+        "t": "Leo!",
+        "ini": 55.78,
+        "fin": 56.32
+       }
+      ],
+      "trad": "We're waiting for Leo, waiting for Leo!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¡Buscamos a Leo por todas partes, oh-oh!",
+      "ini": 56.34,
+      "fin": 59.9,
+      "palabras": [
+       {
+        "t": "¡Buscamos",
+        "ini": 56.34,
+        "fin": 57.52
+       },
+       {
+        "t": "a",
+        "ini": 57.58,
+        "fin": 57.66
+       },
+       {
+        "t": "Leo",
+        "ini": 57.7,
+        "fin": 58.02
+       },
+       {
+        "t": "por",
+        "ini": 58.12,
+        "fin": 58.22
+       },
+       {
+        "t": "todas",
+        "ini": 58.28,
+        "fin": 58.56
+       },
+       {
+        "t": "partes,",
+        "ini": 58.64,
+        "fin": 59.28
+       },
+       {
+        "t": "oh-oh!",
+        "ini": 59.52,
+        "fin": 59.9
+       }
+      ],
+      "trad": "We're looking for Leo everywhere, oh-oh!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¡Escucha al público! ¡Pide el concierto!",
+      "ini": 60.84,
+      "fin": 63.92,
+      "palabras": [
+       {
+        "t": "¡Escucha",
+        "ini": 60.84,
+        "fin": 61.38
+       },
+       {
+        "t": "al",
+        "ini": 61.42,
+        "fin": 61.5
+       },
+       {
+        "t": "público!",
+        "ini": 61.58,
+        "fin": 62.14
+       },
+       {
+        "t": "¡Pide",
+        "ini": 62.5,
+        "fin": 62.9
+       },
+       {
+        "t": "el",
+        "ini": 62.98,
+        "fin": 63.14
+       },
+       {
+        "t": "concierto!",
+        "ini": 63.2,
+        "fin": 63.92
+       }
+      ],
+      "trad": "Listen to the audience! They're asking for the concert!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "Leo, Leo, ¿adónde has ido?",
+      "ini": 64.62,
+      "fin": 66.7,
+      "palabras": [
+       {
+        "t": "Leo,",
+        "ini": 64.62,
+        "fin": 64.98
+       },
+       {
+        "t": "Leo,",
+        "ini": 65.08,
+        "fin": 65.5
+       },
+       {
+        "t": "¿adónde",
+        "ini": 65.68,
+        "fin": 66.02
+       },
+       {
+        "t": "has",
+        "ini": 66.04,
+        "fin": 66.18
+       },
+       {
+        "t": "ido?",
+        "ini": 66.28,
+        "fin": 66.7
+       }
+      ],
+      "trad": "Leo, Leo, where have you gone?"
+     },
+     {
+      "seccion": "Bridge",
+      "texto": "¡Esperar a! ¡Buscar! ¡Escuchar! ¡Mirar!",
+      "ini": 69.15,
+      "fin": 74.42,
+      "palabras": [
+       {
+        "t": "¡Esperar",
+        "ini": 69.15,
+        "fin": 69.6
+       },
+       {
+        "t": "a!",
+        "ini": 70.1,
+        "fin": 70.48
+       },
+       {
+        "t": "¡Buscar!",
+        "ini": 70.76,
+        "fin": 71.48
+       },
+       {
+        "t": "¡Escuchar!",
+        "ini": 71.94,
+        "fin": 73.3
+       },
+       {
+        "t": "¡Mirar!",
+        "ini": 73.36,
+        "fin": 74.42
+       }
+      ],
+      "trad": "Wait for! Look for! Listen to! Look at!"
+     },
+     {
+      "seccion": "Bridge",
+      "texto": "¡Pensar en! ¡Soñar con! ¡Reírse de! ¡Pedir!",
+      "ini": 75.81,
+      "fin": 81.88,
+      "palabras": [
+       {
+        "t": "¡Pensar",
+        "ini": 75.81,
+        "fin": 76.26
+       },
+       {
+        "t": "en!",
+        "ini": 76.76,
+        "fin": 77.02
+       },
+       {
+        "t": "¡Soñar",
+        "ini": 77.1,
+        "fin": 78.08
+       },
+       {
+        "t": "con!",
+        "ini": 78.56,
+        "fin": 78.96
+       },
+       {
+        "t": "¡Reírse",
+        "ini": 79.02,
+        "fin": 79.92
+       },
+       {
+        "t": "de!",
+        "ini": 80.02,
+        "fin": 80.22
+       },
+       {
+        "t": "¡Pedir!",
+        "ini": 80.92,
+        "fin": 81.88
+       }
+      ],
+      "trad": "Think about! Dream of! Laugh at! Ask for!"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "Corro a la otra puerta y… ¡allí está Leo, sentado!",
+      "ini": 83.3,
+      "fin": 86.66,
+      "palabras": [
+       {
+        "t": "Corro",
+        "ini": 83.3,
+        "fin": 83.6
+       },
+       {
+        "t": "a",
+        "ini": 83.64,
+        "fin": 83.7
+       },
+       {
+        "t": "la",
+        "ini": 83.74,
+        "fin": 83.82
+       },
+       {
+        "t": "otra",
+        "ini": 83.86,
+        "fin": 84.1
+       },
+       {
+        "t": "puerta",
+        "ini": 84.22,
+        "fin": 84.58
+       },
+       {
+        "t": "y…",
+        "ini": 84.64,
+        "fin": 84.76
+       },
+       {
+        "t": "¡allí",
+        "ini": 85.08,
+        "fin": 85.24
+       },
+       {
+        "t": "está",
+        "ini": 85.28,
+        "fin": 85.52
+       },
+       {
+        "t": "Leo,",
+        "ini": 85.56,
+        "fin": 85.74
+       },
+       {
+        "t": "sentado!",
+        "ini": 85.88,
+        "fin": 86.66
+       }
+      ],
+      "trad": "I run to the other door and… there's Leo, sitting there!"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "«¡Os estaba esperando aquí! ¡Yo también os buscaba!»",
+      "ini": 86.84,
+      "fin": 90.46,
+      "palabras": [
+       {
+        "t": "«¡Os",
+        "ini": 86.84,
+        "fin": 87.04
+       },
+       {
+        "t": "estaba",
+        "ini": 87.12,
+        "fin": 87.6
+       },
+       {
+        "t": "esperando",
+        "ini": 87.64,
+        "fin": 88.28
+       },
+       {
+        "t": "aquí!",
+        "ini": 88.32,
+        "fin": 88.58
+       },
+       {
+        "t": "¡Yo",
+        "ini": 88.7,
+        "fin": 88.84
+       },
+       {
+        "t": "también",
+        "ini": 88.98,
+        "fin": 89.44
+       },
+       {
+        "t": "os",
+        "ini": 89.5,
+        "fin": 89.62
+       },
+       {
+        "t": "buscaba!»",
+        "ini": 89.68,
+        "fin": 90.46
+       }
+      ],
+      "trad": "«I was waiting for you here! I was looking for you too!»"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "Nos reímos y corremos dentro, y él toca la batería muy fuerte,",
+      "ini": 90.88,
+      "fin": 94.38,
+      "palabras": [
+       {
+        "t": "Nos",
+        "ini": 90.88,
+        "fin": 91.0
+       },
+       {
+        "t": "reímos",
+        "ini": 91.12,
+        "fin": 91.54
+       },
+       {
+        "t": "y",
+        "ini": 91.58,
+        "fin": 91.62
+       },
+       {
+        "t": "corremos",
+        "ini": 91.7,
+        "fin": 92.1
+       },
+       {
+        "t": "dentro,",
+        "ini": 92.16,
+        "fin": 92.44
+       },
+       {
+        "t": "y",
+        "ini": 92.48,
+        "fin": 92.54
+       },
+       {
+        "t": "él",
+        "ini": 92.58,
+        "fin": 92.66
+       },
+       {
+        "t": "toca",
+        "ini": 92.74,
+        "fin": 93.06
+       },
+       {
+        "t": "la",
+        "ini": 93.1,
+        "fin": 93.18
+       },
+       {
+        "t": "batería",
+        "ini": 93.22,
+        "fin": 93.8
+       },
+       {
+        "t": "muy",
+        "ini": 93.84,
+        "fin": 93.98
+       },
+       {
+        "t": "fuerte,",
+        "ini": 94.04,
+        "fin": 94.38
+       }
+      ],
+      "trad": "We laugh and run inside, and he plays the drums really loud,"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "¡soñé con este concierto, y ahora baila todo el público!",
+      "ini": 94.48,
+      "fin": 97.72,
+      "palabras": [
+       {
+        "t": "¡soñé",
+        "ini": 94.48,
+        "fin": 94.76
+       },
+       {
+        "t": "con",
+        "ini": 94.86,
+        "fin": 95.0
+       },
+       {
+        "t": "este",
+        "ini": 95.06,
+        "fin": 95.28
+       },
+       {
+        "t": "concierto,",
+        "ini": 95.34,
+        "fin": 95.96
+       },
+       {
+        "t": "y",
+        "ini": 96.26,
+        "fin": 96.3
+       },
+       {
+        "t": "ahora",
+        "ini": 96.34,
+        "fin": 96.5
+       },
+       {
+        "t": "baila",
+        "ini": 96.56,
+        "fin": 96.88
+       },
+       {
+        "t": "todo",
+        "ini": 97.02,
+        "fin": 97.28
+       },
+       {
+        "t": "el",
+        "ini": 97.32,
+        "fin": 97.44
+       },
+       {
+        "t": "público!",
+        "ini": 97.5,
+        "fin": 97.72
+       }
+      ],
+      "trad": "I dreamed of this concert, and now the whole crowd is dancing!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "¡Estamos esperando a Leo, esperando a Leo!",
+      "ini": 97.72,
+      "fin": 101.68,
+      "palabras": [
+       {
+        "t": "¡Estamos",
+        "ini": 97.72,
+        "fin": 98.54
+       },
+       {
+        "t": "esperando",
+        "ini": 98.96,
+        "fin": 99.58
+       },
+       {
+        "t": "a",
+        "ini": 99.62,
+        "fin": 99.68
+       },
+       {
+        "t": "Leo,",
+        "ini": 99.76,
+        "fin": 100.14
+       },
+       {
+        "t": "esperando",
+        "ini": 100.38,
+        "fin": 101.06
+       },
+       {
+        "t": "a",
+        "ini": 101.08,
+        "fin": 101.1
+       },
+       {
+        "t": "Leo!",
+        "ini": 101.18,
+        "fin": 101.68
+       }
+      ],
+      "trad": "We're waiting for Leo, waiting for Leo!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "¡Buscamos a Leo por todas partes, oh-oh!",
+      "ini": 101.72,
+      "fin": 105.24,
+      "palabras": [
+       {
+        "t": "¡Buscamos",
+        "ini": 101.72,
+        "fin": 102.88
+       },
+       {
+        "t": "a",
+        "ini": 102.92,
+        "fin": 103.02
+       },
+       {
+        "t": "Leo",
+        "ini": 103.08,
+        "fin": 103.36
+       },
+       {
+        "t": "por",
+        "ini": 103.48,
+        "fin": 103.58
+       },
+       {
+        "t": "todas",
+        "ini": 103.64,
+        "fin": 103.92
+       },
+       {
+        "t": "partes,",
+        "ini": 104.02,
+        "fin": 104.6
+       },
+       {
+        "t": "oh-oh!",
+        "ini": 104.86,
+        "fin": 105.24
+       }
+      ],
+      "trad": "We're looking for Leo everywhere, oh-oh!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "¡Escucha al público! ¡Pide el concierto!",
+      "ini": 106.2,
+      "fin": 109.26,
+      "palabras": [
+       {
+        "t": "¡Escucha",
+        "ini": 106.2,
+        "fin": 106.74
+       },
+       {
+        "t": "al",
+        "ini": 106.78,
+        "fin": 106.86
+       },
+       {
+        "t": "público!",
+        "ini": 106.96,
+        "fin": 107.5
+       },
+       {
+        "t": "¡Pide",
+        "ini": 107.84,
+        "fin": 108.3
+       },
+       {
+        "t": "el",
+        "ini": 108.42,
+        "fin": 108.5
+       },
+       {
+        "t": "concierto!",
+        "ini": 108.56,
+        "fin": 109.26
+       }
+      ],
+      "trad": "Listen to the audience! They're asking for the concert!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "Leo, Leo, ¿adónde has ido?",
+      "ini": 110.02,
+      "fin": 112.04,
+      "palabras": [
+       {
+        "t": "Leo,",
+        "ini": 110.02,
+        "fin": 110.34
+       },
+       {
+        "t": "Leo,",
+        "ini": 110.46,
+        "fin": 110.86
+       },
+       {
+        "t": "¿adónde",
+        "ini": 111.04,
+        "fin": 111.36
+       },
+       {
+        "t": "has",
+        "ini": 111.38,
+        "fin": 111.54
+       },
+       {
+        "t": "ido?",
+        "ini": 111.68,
+        "fin": 112.04
+       }
+      ],
+      "trad": "Leo, Leo, where have you gone?"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "¡Estamos esperando a Leo, esperando a Leo!",
+      "ini": 113.23,
+      "fin": 116.82,
+      "palabras": [
+       {
+        "t": "¡Estamos",
+        "ini": 113.23,
+        "fin": 113.68
+       },
+       {
+        "t": "esperando",
+        "ini": 114.08,
+        "fin": 114.7
+       },
+       {
+        "t": "a",
+        "ini": 114.74,
+        "fin": 114.8
+       },
+       {
+        "t": "Leo,",
+        "ini": 114.88,
+        "fin": 115.26
+       },
+       {
+        "t": "esperando",
+        "ini": 115.48,
+        "fin": 116.16
+       },
+       {
+        "t": "a",
+        "ini": 116.2,
+        "fin": 116.22
+       },
+       {
+        "t": "Leo!",
+        "ini": 116.3,
+        "fin": 116.82
+       }
+      ],
+      "trad": "We're waiting for Leo, waiting for Leo!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "¡Buscamos a Leo por todas partes, oh-oh!",
+      "ini": 116.84,
+      "fin": 120.36,
+      "palabras": [
+       {
+        "t": "¡Buscamos",
+        "ini": 116.84,
+        "fin": 118.0
+       },
+       {
+        "t": "a",
+        "ini": 118.06,
+        "fin": 118.12
+       },
+       {
+        "t": "Leo",
+        "ini": 118.2,
+        "fin": 118.5
+       },
+       {
+        "t": "por",
+        "ini": 118.6,
+        "fin": 118.7
+       },
+       {
+        "t": "todas",
+        "ini": 118.76,
+        "fin": 119.04
+       },
+       {
+        "t": "partes,",
+        "ini": 119.12,
+        "fin": 119.74
+       },
+       {
+        "t": "oh-oh!",
+        "ini": 119.98,
+        "fin": 120.36
+       }
+      ],
+      "trad": "We're looking for Leo everywhere, oh-oh!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "¡Escucha al público! ¡Pide el concierto!",
+      "ini": 121.32,
+      "fin": 124.38,
+      "palabras": [
+       {
+        "t": "¡Escucha",
+        "ini": 121.32,
+        "fin": 121.86
+       },
+       {
+        "t": "al",
+        "ini": 121.9,
+        "fin": 121.98
+       },
+       {
+        "t": "público!",
+        "ini": 122.08,
+        "fin": 122.66
+       },
+       {
+        "t": "¡Pide",
+        "ini": 122.98,
+        "fin": 123.36
+       },
+       {
+        "t": "el",
+        "ini": 123.5,
+        "fin": 123.6
+       },
+       {
+        "t": "concierto!",
+        "ini": 123.68,
+        "fin": 124.38
+       }
+      ],
+      "trad": "Listen to the audience! They're asking for the concert!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "Leo, Leo, ¿adónde has ido?",
+      "ini": 125.12,
+      "fin": 127.16,
+      "palabras": [
+       {
+        "t": "Leo,",
+        "ini": 125.12,
+        "fin": 125.46
+       },
+       {
+        "t": "Leo,",
+        "ini": 125.58,
+        "fin": 125.98
+       },
+       {
+        "t": "¿adónde",
+        "ini": 126.16,
+        "fin": 126.48
+       },
+       {
+        "t": "has",
+        "ini": 126.5,
+        "fin": 126.66
+       },
+       {
+        "t": "ido?",
+        "ini": 126.8,
+        "fin": 127.16
+       }
+      ],
+      "trad": "Leo, Leo, where have you gone?"
+     },
+     {
+      "seccion": "Outro",
+      "texto": "¡Perdón, chicos! ¡La próxima vez, esperamos en la misma puerta! ¡Un, dos, tres, cuatro!",
+      "ini": 127.2,
+      "fin": 132.42,
+      "palabras": [
+       {
+        "t": "¡Perdón,",
+        "ini": 127.2,
+        "fin": 128.06
+       },
+       {
+        "t": "chicos!",
+        "ini": 128.12,
+        "fin": 128.52
+       },
+       {
+        "t": "¡La",
+        "ini": 128.58,
+        "fin": 128.66
+       },
+       {
+        "t": "próxima",
+        "ini": 128.7,
+        "fin": 129.04
+       },
+       {
+        "t": "vez,",
+        "ini": 129.08,
+        "fin": 129.2
+       },
+       {
+        "t": "esperamos",
+        "ini": 129.28,
+        "fin": 129.66
+       },
+       {
+        "t": "en",
+        "ini": 129.72,
+        "fin": 129.76
+       },
+       {
+        "t": "la",
+        "ini": 129.8,
+        "fin": 129.84
+       },
+       {
+        "t": "misma",
+        "ini": 129.88,
+        "fin": 130.08
+       },
+       {
+        "t": "puerta!",
+        "ini": 130.14,
+        "fin": 130.5
+       },
+       {
+        "t": "¡Un,",
+        "ini": 130.6,
+        "fin": 130.96
+       },
+       {
+        "t": "dos,",
+        "ini": 131.06,
+        "fin": 131.38
+       },
+       {
+        "t": "tres,",
+        "ini": 131.46,
+        "fin": 131.84
+       },
+       {
+        "t": "cuatro!",
+        "ini": 131.96,
+        "fin": 132.42
+       }
+      ],
+      "trad": "Sorry, guys! Next time, let's wait at the same door! One, two, three, four!"
+     }
+    ],
+    "duracion": 135.07
+   },
+   "preguntas": [
+    {
+     "en": "Who were they waiting for?",
+     "en_op": [
+      "Leo",
+      "Mia",
+      "The teacher"
+     ],
+     "es": "¿A quién estaban esperando?",
+     "es_op": [
+      "A Leo",
+      "A Mía",
+      "A la profe"
+     ]
+    },
+    {
+     "en": "Where was Leo?",
+     "en_op": [
+      "At the other door",
+      "At home",
+      "Under a chair"
+     ],
+     "es": "¿Dónde estaba Leo?",
+     "es_op": [
+      "En la otra puerta",
+      "En casa",
+      "Debajo de una silla"
+     ]
+    },
+    {
+     "en": "Complete: «We're waiting ___ Leo.»",
+     "en_op": [
+      "for",
+      "at",
+      "to"
+     ],
+     "es": "Completa: «Estamos esperando ___ Leo.»",
+     "es_op": [
+      "a",
+      "en",
+      "con"
+     ]
+    }
+   ]
   }
  ]
 }
