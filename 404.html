@@ -9,7 +9,11 @@
 /* [14-dic] Si la página fija de un cuento o una canción aún no se ha subido, se abre con el lector de siempre */
 (function () {
   var m = location.pathname.match(/^(.*\/)(cuento|story|cancion|song)\/([a-z0-9-]{1,120})\.html$/);
-  if (!m) return;
+  if (!m) {
+    m = location.pathname.match(/^(.*\/)(cuentos|stories|aprende-ingles|learn-spanish)\//);      // [15-dic] una página por tema: a la portada
+    if (m) location.replace(m[1] + (m[2] === "stories" || m[2] === "learn-spanish" ? "?lang=en" : ""));
+    return;
+  }
   var en = m[2] === "story" || m[2] === "song";
   location.replace(m[1] + (m[2] === "cuento" || m[2] === "story" ? "lector.html" : "cancion.html") + "?id=" + m[3] + (en ? "&lang=en" : "") + location.hash);
 })();

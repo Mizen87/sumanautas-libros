@@ -35,6 +35,10 @@
       });
     });
     [].forEach.call(document.querySelectorAll(".oir"), function (b) { etiqueta(b, "oir"); });
+    [].forEach.call(document.querySelectorAll("[data-en-href]"), function (x) {   // [15-dic] las páginas por tema: cada idioma, la suya
+      if (x.dataset.esHref === undefined) x.dataset.esHref = x.getAttribute("href");
+      x.setAttribute("href", idioma === "en" ? x.dataset.enHref : x.dataset.esHref);
+    });
     // [14-dic] a su página fija (la que guarda Google): cuento/<id>.html o story/<id>.html, cancion/<id>.html o song/<id>.html
     [].forEach.call(document.querySelectorAll("[data-lector]"), function (a) {   // el lector se abre en el mismo idioma
       a.href = (idioma === "en" ? "story/" : "cuento/") + encodeURIComponent(a.dataset.lector) + ".html";

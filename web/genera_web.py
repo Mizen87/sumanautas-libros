@@ -332,6 +332,14 @@ def tiendas(clase=""):
     return f'<span class="tiendas">{badge_app(clase)}{badge_play(clase)}</span>'
 
 
+def tiendas_en(idi):
+    """[15-dic] Los botones de las tiendas ya en inglés (en las páginas sin app.js no hay quien los traduzca)."""
+    h = tiendas()
+    if idi != "en": return h
+    h = re.sub(r'aria-label="[^"]*"(\s+)data-en-aria="([^"]*)"', r'aria-label="\2"', h)
+    return re.sub(r'(<small) data-en="([^"]*)">[^<]*<', r'\1>\2<', h)
+
+
 def tarjeta(b, n, ultima):
     t = TRAMOS[b["tramo"]]
     idq = urllib.parse.quote(b["id"])
@@ -445,6 +453,7 @@ def seccion_canciones(lista):
 <section id="canciones" class="canciones envoltorio" aria-labelledby="h-can">
   <h2 class="titulo-seccion" id="h-can" data-en="Songs to learn Spanish">Canciones para aprender inglés</h2>
   <p class="entradilla" data-en="Original songs sung in Spanish, with the lyrics lighting up word by word as they're sung and the translation at the touch of a button. Grammar for real (the past, comparing, the future…) with a catchy chorus for the little ones.">Canciones originales cantadas en inglés, con la letra iluminándose palabra a palabra al cantar y la traducción con un botón. Gramática de verdad (el pasado, comparar, el futuro…) con un estribillo pegadizo para los peques.</p>
+{chips_canciones()}
 {infantil}
   <ul class="lista-canciones">{tarjetas}
   </ul>
@@ -460,6 +469,21 @@ def contador():
     except Exception: return ""
     if not re.fullmatch(r"[a-z0-9-]{2,50}", codigo or ""): return ""
     return f'<script data-goatcounter="https://{codigo}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>'
+
+
+def chips_temas():
+    """[15-dic] En la portada, los temas de los cuentos (a sus páginas); web/app.js cambia el enlace con la web en inglés."""
+    if not temas().get("temas"): return ""
+    ks = ["dormir", "valentia", "honestidad", "emociones", "amistad", "generosidad", "perseverancia"]
+    a = "".join(f'<a href="{url_tema(k, "es")}" data-en-href="{url_tema(k, "en")}" data-en="{e(nombre_tema(k, "en"))}">{e(nombre_tema(k, "es"))}</a>' for k in ks)
+    return (f'<nav class="temas" aria-label="Cuentos por tema" data-en-aria="Stories by topic">{a}'
+            f'<a class="todos" href="{url_tema("", "es")}" data-en-href="{url_tema("", "en")}" data-en="All topics and ages →">Todos los temas y edades →</a></nav>')
+
+
+def chips_canciones():
+    if not temas().get("temas"): return ""
+    return (f'<nav class="temas" aria-label="Canciones por gramática" data-en-aria="Songs by grammar topic">'
+            f'<a class="todos" href="{url_canciones("es")}" data-en-href="{url_canciones("en")}" data-en="By grammar topic: preterite, ser vs. estar… →">Por gramática: past simple, comparativos… →</a></nav>')
 
 
 def pagina(libros, actualizado, lista_canciones=()):
@@ -568,6 +592,7 @@ def pagina(libros, actualizado, lista_canciones=()):
   <h2 class="titulo-seccion" id="h-bib" data-en="The story library">La biblioteca de cuentos</h2>
   <p class="entradilla" data-en="{total} original stories full of values and humour, illustrated and read aloud in Spanish and English. Open one to read it with its pictures and listen to it, page by page.">{total} cuentos originales con valores y humor, ilustrados y narrados en voz alta en español y en inglés. Abre uno para leerlo con sus dibujos y escucharlo página a página.</p>
   <div class="semanal"><span data-en="📬 New stories arrive every week · Updated {f_en}">📬 Cada semana llegan cuentos nuevos · Actualizado el {f_es}</span></div>
+  {chips_temas()}
   <div class="filtros" role="group" aria-label="Filtrar por edad" data-en-aria="Filter by age">
     {''.join(filtros)}
   </div>
@@ -729,7 +754,9 @@ def cancion_html():
 # NUNCA se tocan catalogo.json, libros/ ni canciones/: de ahí descarga el juego.
 FIJAS_CUENTO = {"es": "cuento", "en": "story"}
 FIJAS_CANCION = {"es": "cancion", "en": "song"}
-SUBIR_FIJAS = ["cuento", "story", "cancion", "song", "sitemap.xml", "404.html"]
+TEMAS_CUENTOS = {"es": "cuentos", "en": "stories"}                      # [15-dic] las páginas por tema y por edad (web/temas.json)
+TEMAS_CANCIONES = {"es": "aprende-ingles", "en": "learn-spanish"}       # [15-dic] las canciones por punto de gramática
+SUBIR_FIJAS = ["cuento", "story", "cancion", "song", "cuentos", "stories", "aprende-ingles", "learn-spanish", "sitemap.xml", "404.html"]
 PUBLICO = {   # para quién es cada cuento (descripción): es, en
     "peques": ("niños de 4 a 6 años", "children aged 4 to 6"),
     "exploradores": ("niños de 7 a 10 años", "children aged 7 to 10"),
@@ -774,37 +801,78 @@ def valor_corto(b):
     return v[:1].lower() + v[1:] if v else ""
 
 
+_TEMAS = None
+
+
+def temas():
+    """web/temas.json (escrito a mano): los temas de los cuentos, lo que enseña cada canción y los textos de las páginas por tema."""
+    global _TEMAS
+    if _TEMAS is None:
+        try: _TEMAS = json.load(open(os.path.join(WEB, "temas.json"), encoding="utf-8"))
+        except Exception as ex:
+            aviso("sin web/temas.json (sin páginas por tema):", ex); _TEMAS = {}
+    return _TEMAS
+
+
+# para un cuento nuevo que aún no está en web/temas.json: su tema por las palabras de su valor (catalogo.json → semilla.valor)
+REGLAS_TEMA = [("valentia", r"valent|valiente|atrev|miedo"), ("honestidad", r"verdad|honest|mentir|integridad|m[eé]rito"),
+               ("perdon", r"perd[oó]n|perdonar|vengar|saber perder|segunda oportunidad"), ("paciencia", r"pacien|calma|espera"),
+               ("emociones", r"celos|enfad|emoci|triste|verg[uü]enza|autoestima|guap|t[ií]mid"),
+               ("responsabilidad", r"responsab|cumplir|consecuen|rumor|excusa|hacerse cargo|dar la cara"),
+               ("perseverancia", r"persever|rendirse|constancia|esfuerzo|ayuda cuando|ingenio"),
+               ("generosidad", r"generos|compart|gratitud|agradec|amab|ayudar|cuidar"),
+               ("amistad", r"amist|amig|leal|equipo|cooper|junt"), ("empatia", r"empat|lugar del otro|respet|escuch|aparien|fuera|humill"),
+               ("pensar", r"pensar|curios|observ|comprob|pregunt|humild|acusar|decidir")]
+
+
+def tema_cuento(b):
+    """El tema del cuento [es, en] («la generosidad», «sharing») para su título, y sus temas (claves de web/temas.json)."""
+    t = (temas().get("cuentos") or {}).get(b["id"])
+    if t: return t["t"], t["g"]
+    valor = ((b.get("semilla") or {}).get("valor") or "").lower()
+    g = [k for k, r in REGLAS_TEMA if re.search(r, valor)][:1]
+    if temas(): aviso(f"cuento sin tema en web/temas.json (automático: {g or 'ninguno'} por «{valor[:60]}»): añádelo:", b["id"])
+    return [valor_corto(b), ""], g
+
+
+def une(titulo, resto):
+    """«Tita y el pez pegajoso: cuento sobre…» o, si el título ya acaba en ! ? …, «¿Cuántos calcetines, abuelo? Canción…»."""
+    return f"{titulo} {resto[:1].upper()}{resto[1:]}" if titulo[-1:] in "!?…." else f"{titulo}: {resto}"
+
+
 def seo_cuento(b):
     """El título y la descripción de su página fija [es, en]. Van también en web/cuentos/<id>.json («seo»): web/lector.js los pone
-    al cambiar de idioma (y en lector.html?id=…), así siempre dicen lo mismo."""
+    al cambiar de idioma (y en lector.html?id=…), así siempre dicen lo mismo. [15-dic] con su tema, que es lo que se busca."""
     tes, ten = b["titulo"][0], b["titulo"][1] if len(b["titulo"]) > 1 else b["titulo"][0]
-    tipo, pub, v = TIPO_CUENTO[b["tramo"]], PUBLICO[b["tramo"]], valor_corto(b)
-    return {"t": [f"{tes} · {tipo[0]} | Sumanautas", f"{ten} · {tipo[1]} | Sumanautas"],
-            "d": [f"{tes}: un cuento para {pub[0]}" + (f" sobre {v}" if v else "") +
+    tipo, pub = TIPO_CUENTO[b["tramo"]], PUBLICO[b["tramo"]]
+    (tag_es, tag_en), _ = tema_cuento(b)
+    return {"t": [(une(tes, f"cuento sobre {tag_es}") if tag_es else f"{tes} · {tipo[0]}") + " | Sumanautas",
+                  (une(ten, f"a story about {tag_en}") if tag_en else f"{ten} · {tipo[1]}") + " | Sumanautas"],
+            "d": [une(tes, f"un cuento para {pub[0]}") + (f" sobre {tag_es}" if tag_es else "") +
                   ". Léelo y escúchalo gratis, con sus dibujos, en español e inglés.",
-                  f"{ten}: a story for {pub[1]}. Read it and listen to it for free, with its pictures, in English and Spanish."]}
+                  une(ten, f"a story for {pub[1]}") + (f" about {tag_en}" if tag_en else "") +
+                  ". Read it and listen to it for free, with its pictures, in English and Spanish."]}
+
+
+def tema_cancion(i):
+    """Lo que enseña la canción [es, en]: [para la web en español, la gramática del INGLÉS; en inglés, la del ESPAÑOL]."""
+    t = (temas().get("canciones") or {}).get(i)
+    if not t and temas(): aviso("canción sin tema en web/temas.json: añádelo:", i)
+    return t or ["inglés", "Spanish"]
 
 
 def seo_cancion(c, inf):
     """El título y la descripción de cancion/<id>.html (web en español: cantada en inglés) y de song/<id>.html (web en inglés:
-    cantada en español) [es, en]. Van también en web/canciones.json («seo»): web/cancion.js los pone al cambiar de canción."""
-    t, d = [], []
-    for idi in ("es", "en"):
-        tit, tr = (c["titulo_en"], c["titulo_es"]) if idi == "es" else (c["titulo_es"], c["titulo_en"])
-        par = f" ({tr})" if tr and tr != tit else ""
-        if idi == "es":
-            t.append(f"{tit}{par} · {'Canción infantil en inglés' if inf else 'Canción para aprender inglés'} | Sumanautas")
-            d.append(f"Canción para niños de 1 a 3 años, cantada en inglés: «{tit}»{par}. Con la letra iluminándose y su traducción al "
-                     "español. Gratis y sin anuncios." if inf else
-                     f"Canción original para aprender inglés cantando: «{tit}»{par}. Con la letra iluminándose palabra a palabra y su "
-                     "traducción al español. Gratis y sin anuncios.")
-        else:
-            t.append(f"{tit}{par} · {'Toddler song in Spanish' if inf else 'Song to learn Spanish'} | Sumanautas")
-            d.append(f"Song for little ones aged 1 to 3, sung in Spanish: “{tit}”{par}. With the lyrics lighting up and their English "
-                     "translation. Free and ad-free." if inf else
-                     f"Original song to learn Spanish by singing: “{tit}”{par}. With the lyrics lighting up word by word and their "
-                     "English translation. Free and ad-free.")
-    return {"t": t, "d": d}
+    cantada en español) [es, en]. Van también en web/canciones.json («seo»): web/cancion.js los pone al cambiar de canción.
+    [15-dic] con lo que enseña: «canción para aprender el past simple», «Spanish song for kids to learn the preterite»."""
+    tes, ten = tema_cancion(c["id"])
+    aq, al = c["titulo_en"], c["titulo_es"]
+    return {"t": [une(aq, f"canción {'infantil ' if inf else ''}para aprender {tes}") + " | Sumanautas",
+                  une(al, f"Spanish song for {'toddlers' if inf else 'kids'} to learn {ten}") + " | Sumanautas"],
+            "d": [f"«{aq}» ({al}): canción {'infantil' if inf else 'original'} para aprender inglés cantando: {tes}. La letra se ilumina "
+                  "palabra a palabra, con su traducción al español. Gratis y sin anuncios.",
+                  f"“{al}” ({aq}): an original Spanish song for {'toddlers' if inf else 'kids'} to learn {ten}. The lyrics light up word by "
+                  "word, with an English translation. Free, with no ads."]}
 
 
 def alternas(url_es, url_en):
@@ -897,7 +965,8 @@ def pagina_cuento(b, datos, idi):
   {''.join(cuerpo)}
   <h2>{e(fin_t)}</h2>
   <p>{e(fin_p)}</p>
-  {tiendas()}
+  {tiendas_en(idi)}
+  <p>{'More stories about' if en else 'Más cuentos sobre'}: {enlaces_tema(b, idi)}</p>
   <p><a href="./{'?lang=en' if en else ''}">{'See all the Sumanautas stories' if en else 'Ver todos los cuentos de Sumanautas'}</a></p>
 </article></main>
 <nav class="lpie" hidden>
@@ -927,10 +996,9 @@ def pagina_cancion(c, idi):
     letra, otra = x[m]["l"], x["en" if m == "es" else "es"]["l"]
     lineas = "".join(f'<li>{e(ln[0])}<span class="tr" lang="{idi}">{e(ln[3] or (otra[i] if i < len(otra) else ln)[0])}</span></li>'
                      for i, ln in enumerate(letra))
-    sobre = ((("Toddler song (ages 1 to 3), sung in Spanish" if c.get("_inf") else "Original song to learn Spanish, sung in Spanish")
-              + " · lyrics and English translation") if en else
-             (("Canción infantil (de 1 a 3 años), cantada en inglés" if c.get("_inf") else "Canción original para aprender inglés, cantada en inglés")
-              + " · letra y traducción al español"))
+    tema = tema_cancion(c["id"])[1 if en else 0]
+    sobre = (f"{'Toddler song (ages 1 to 3)' if c.get('_inf') else 'Original song'} to learn {tema}, sung in Spanish · lyrics and English translation"
+             if en else f"Canción {'infantil (de 1 a 3 años) ' if c.get('_inf') else ''}para aprender {tema}, cantada en inglés · letra y traducción al español")
     return f"""<!doctype html>
 <html lang="{idi}" data-sitio="{SITIO}" data-cancion="{e(c['id'])}" data-idioma="{idi}">
 <head>
@@ -949,8 +1017,8 @@ def pagina_cancion(c, idi):
   <p class="sub">{e(trad)}</p>
   <p>{e(sobre)}</p>
   <ol class="previo-letra" lang="{m}">{lineas}</ol>
-  {tiendas()}
-  <p><a href="./{'?lang=en' if en else ''}#canciones">{'See all the songs' if en else 'Ver todas las canciones'}</a></p>
+  {tiendas_en(idi)}
+  <p><a href="{url_canciones(idi)}">{'More Spanish songs for kids, by grammar topic' if en else 'Más canciones para aprender inglés, por gramática'}</a></p>
 </article></main>
 <template id="badge">{tiendas()}</template>
 <script src="web/cancion.js?v={version('cancion.js')}"></script>
@@ -960,6 +1028,241 @@ def pagina_cancion(c, idi):
 """
 
 
+# ── [15-dic-2026, él: «¿cómo seguimos para salir en Google?»] PÁGINAS POR TEMA, POR EDAD Y POR GRAMÁTICA ──
+# Nadie busca «El castor que medía a mordiscos», pero sí «cuento sobre no rendirse» o «canción para aprender el past simple». Cada
+# tema tiene su página en español e inglés, con una introducción escrita a mano (web/temas.json) y sus cuentos o canciones.
+CSS_TEMA = (".idioma a{display:inline-flex;align-items:center;gap:6px;color:#fff;font:900 14px/1 var(--f-titulo);min-width:44px;min-height:36px;"
+            "padding:0 12px;border-radius:999px;text-decoration:none;box-sizing:border-box}.idioma a[aria-current]{background:#fff;color:var(--cielo-osc)}"
+            ".tema-cab{text-align:center;max-width:860px;margin:0 auto;padding:10px 0 28px}.migas{font:800 15px/1.3 var(--f-titulo);margin:14px 0 8px}"
+            ".migas a{color:#fff}.tema-cab h1{font:900 clamp(30px,6vw,54px)/1.08 var(--f-titulo);margin:6px 0 16px;text-wrap:balance;"
+            "text-shadow:0 3px 0 rgba(10,40,100,.22)}.tema-intro{font-size:clamp(16px,2vw,19px);line-height:1.6;margin:0 auto 20px;max-width:760px}"
+            ".tema-cab .tiendas{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}.cuenta{font:900 clamp(20px,3vw,26px)/1.2 var(--f-titulo);"
+            "margin:8px 0 18px;text-align:center}.sobre{margin:0;font:800 15px/1.3 var(--f-titulo);color:var(--cielo-osc)}.cancion .tema{margin:10px 6px 0;"
+            "font:900 16px/1.25 var(--f-titulo);color:var(--cielo-osc);min-height:2.5em;display:flex;align-items:center;justify-content:center;text-align:center}"
+            ".cancion .tema+h3{margin-top:4px;font-size:16px}.temas-sec{margin:44px 0 0;text-align:center}.temas-sec h2{font:900 clamp(22px,3.6vw,30px)/1.2 var(--f-titulo);"
+            "margin:0 0 14px}.tarjetas-tema{list-style:none;margin:0;padding:0;display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}"
+            ".tarjetas-tema a{display:flex;flex-direction:column;gap:4px;background:#fff;border-radius:18px;padding:16px 18px;box-shadow:var(--sombra);"
+            "text-decoration:none;color:var(--tinta);text-align:left;border:2px solid transparent;height:100%;box-sizing:border-box}"
+            ".tarjetas-tema a:hover{border-color:var(--cielo)}.tarjetas-tema b{font:900 18px/1.2 var(--f-titulo)}.tarjetas-tema span{color:var(--tinta-2);font-size:14.5px}")
+JS_TEMA = """(function(){var a=new Audio(),s=null;a.preload="none";
+function et(b,t,on){var x=b.querySelector(".txt");if(x)x.textContent=t;b.classList.toggle("sonando",on);b.setAttribute("aria-pressed",String(on));}
+function para(){if(s)et(s,s.dataset.oir,false);s=null;try{a.pause();a.currentTime=0}catch(e){}}
+document.addEventListener("click",function(e){var b=e.target.closest?e.target.closest(".oir"):null;if(!b)return;if(s===b){para();return}
+para();s=b;et(b,b.dataset.parar,true);a.src=b.dataset.audio;var p=a.play();if(p&&p.catch)p.catch(function(){para()});});
+a.addEventListener("ended",para);a.addEventListener("error",function(){if(s)para()});
+var g=document.querySelector("a.googleplay");if(g&&/Android/i.test(navigator.userAgent))[].forEach.call(document.querySelectorAll("a.leer"),function(x){x.href=g.href});})();"""
+
+
+def url_tema(k, idi):
+    """cuentos/sobre-la-valentia.html, stories/about-courage.html…; "" = el índice (cuentos/, stories/)."""
+    t = temas().get("temas", {}).get(k) or temas().get("edades", {}).get(k) or (temas().get("dormir") if k == "dormir" else None)
+    return f"{TEMAS_CUENTOS[idi]}/" + (f"{t['u'][0 if idi == 'es' else 1]}.html" if t else "")
+
+
+def url_canciones(idi, peques=False):
+    u = temas().get("canciones_peques", {}).get("u", ["", ""])[0 if idi == "es" else 1]
+    return f"{TEMAS_CANCIONES[idi]}/" + (f"{u}.html" if peques and u else "")
+
+
+def nombre_tema(k, idi):
+    n = 0 if idi == "es" else 1
+    return (temas().get("temas", {}).get(k) or temas().get("edades", {}).get(k) or temas().get("dormir") or {}).get("c", ["", ""])[n]
+
+
+def enlaces_tema(b, idi):
+    _, g = tema_cuento(b)
+    n = 0 if idi == "es" else 1
+    e1 = [f'<a href="{url_tema(k, idi)}">{e(temas()["temas"][k]["n"][n])}</a>' for k in g if k in temas().get("temas", {})]
+    e1.append(f'<a href="{url_tema(b["tramo"], idi)}">{e(nombre_tema(b["tramo"], idi).lower() if idi == "es" else nombre_tema(b["tramo"], idi))}</a>')
+    return " · ".join(e1)
+
+
+def palabras(datos, idi): return sum(len(re.findall(r"\S+", p["en"] if idi == "en" else p["es"])) for p in datos["paginas"])
+
+
+def minutos(datos, idi): return max(1, round(palabras(datos, idi) / 140))
+
+
+def tarjeta_tema(b, idi):
+    """La tarjeta de un cuento en su página por tema (como la de la portada, ya en su idioma)."""
+    en = idi == "en"; k = 1 if en else 0
+    tr, idq = TRAMOS[b["tramo"]], urllib.parse.quote(b["id"])
+    tit, (tag, _g) = b["_datos"]["titulo"][k], tema_cuento(b)
+    url, m = fija_cuento(b["id"], idi), minutos(b["_datos"], idi)
+    oir = ""
+    if f"{idi}_p1.mp3" in b.get("archivos", []):
+        oir = (f'<button type="button" class="oir" aria-pressed="false" data-audio="libros/{idq}/{idi}_p1.mp3" data-oir="{"Listen" if en else "Escuchar"}" '
+               f'data-parar="{"Stop" if en else "Parar"}"><span class="ico" aria-hidden="true"></span><span class="txt">{"Listen" if en else "Escuchar"}</span></button>')
+    return f"""
+    <li class="cuento t-{b['tramo']}">
+      <a class="tapa" href="{url}"><img src="web/portadas/{idq}.jpg" width="480" height="640" loading="lazy" decoding="async" alt="{e(('Cover of “%s”' if en else 'Portada de «%s»') % tit)}"></a>
+      <div class="info">
+        <p class="edad">{e(tr[3] if en else tr[2])} · {m} min</p>
+        <h3><a href="{url}">{e(tit)}</a></h3>
+        {f'<p class="sobre">{e(("About " if en else "Sobre ") + tag[k])}</p>' if tag[k] else ''}
+        <p class="trozo">{e(b['_trozo_en'] if en else b['_trozo_es'])}</p>
+      </div>
+      <div class="botones"><div class="fila">{oir}<a class="leer-l" href="{url}"><span class="libro" aria-hidden="true"></span><span>{'Read' if en else 'Leer'}</span></a></div></div>
+    </li>"""
+
+
+def tarjeta_gramatica(c, idi):
+    en = idi == "en"; tema = tema_cancion(c["id"])[1 if en else 0]
+    tit, sub = (c["titulo_es"], c["titulo_en"]) if en else (c["titulo_en"], c["titulo_es"])
+    url, idq = fija_cancion(c["id"], idi), urllib.parse.quote(c["id"])
+    return f"""
+    <li class="cancion">
+      <a class="tapa-c" href="{url}"><img src="web/canciones/{idq}.jpg" width="480" height="480" loading="lazy" decoding="async" alt=""></a>
+      <p class="tema">{e(tema[:1].upper() + tema[1:])}</p>
+      <h3><a href="{url}">{e(tit)}</a></h3>
+      <p class="sub">{e(sub)}</p>
+    </li>"""
+
+
+def tarjetas_enlace(filas):
+    return '<ul class="tarjetas-tema">' + "".join(f'<li><a href="{u}"><b>{e(t)}</b><span>{e(s)}</span></a></li>' for u, t, s in filas) + "</ul>"
+
+
+def otros_temas(idi, cuentas, menos=""):
+    """Al final de cada página: los demás temas, las edades, los cortos y las canciones."""
+    en = idi == "en"
+    n = lambda c: (f"{c} stor{'y' if c == 1 else 'ies'}" if en else f"{c} cuento{'' if c == 1 else 's'}")
+    f1 = [(url_tema(k, idi), nombre_tema(k, idi), n(cuentas[k])) for k in temas()["temas"] if k != menos and cuentas.get(k)]
+    f2 = [(url_tema("dormir", idi), nombre_tema("dormir", idi), n(cuentas["dormir"]))] if menos != "dormir" and cuentas.get("dormir") else []
+    f2 += [(url_tema(k, idi), nombre_tema(k, idi), n(cuentas[k])) for k in temas()["edades"] if k != menos and cuentas.get(k)]
+    f3 = [(url_canciones(idi), temas()["canciones_indice"]["c"][1 if en else 0], "By grammar topic, with lyrics" if en else "Por gramática, con la letra"),
+          (url_canciones(idi, True), temas()["canciones_peques"]["c"][1 if en else 0], "Greetings, colors, animals…" if en else "Saludos, colores, animales…")]
+    return (f'<section class="temas-sec"><h2>{"Stories by topic" if en else "Cuentos por tema"}</h2>{tarjetas_enlace(f1)}</section>'
+            f'<section class="temas-sec"><h2>{"By age, and for bedtime" if en else "Por edad y para dormir"}</h2>{tarjetas_enlace(f2)}</section>'
+            f'<section class="temas-sec"><h2>{"Songs to learn Spanish" if en else "Canciones para aprender inglés"}</h2>{tarjetas_enlace(f3)}</section>')
+
+
+def pagina_tema(idi, url_es, url_en, titulo, desc, h1, intro, miga, cuenta, cuerpo, final, imagen="web/og.jpg", tam=(1200, 630)):
+    """La plantilla de las páginas por tema, edad y gramática: la cabecera y el pie de la portada, en su idioma."""
+    en = idi == "en"
+    url = url_en if en else url_es
+    bandera = lambda i, act: (f'<a href="{url_es if i == "es" else url_en}" lang="{i}" hreflang="{i}"{" aria-current=" + chr(34) + "page" + chr(34) if act else ""}>'
+                              f'<img class="bandera" src="web/bandera_{"es" if i == "es" else "gb"}.png" alt="" width="20" height="14">{i.upper()}</a>')
+    return f"""<!doctype html>
+<html lang="{idi}">
+<head>
+{cabeza_fija(idi, titulo, desc, url, url_es, url_en, imagen, tam[0], tam[1], "website", "estilo.css", CSS_TEMA)}
+</head>
+<body>
+<header class="cielo">
+  <div class="envoltorio">
+    <nav class="barra" aria-label="Sumanautas">
+      <a class="marca" href="./{'?lang=en' if en else ''}"><img src="web/icono.jpg?v={version('icono.jpg')}" width="38" height="38" alt="">Sumanautas</a>
+      <a class="web" href="{JUCABIME}">jucabime.com</a>
+      <div class="idioma" role="group" aria-label="{'Language' if en else 'Idioma'}">{bandera('es', not en)}{bandera('en', en)}</div>
+    </nav>
+    <div class="tema-cab">
+      <p class="migas"><a href="./{'?lang=en' if en else ''}">Sumanautas</a> › {miga}</p>
+      <h1>{e(h1)}</h1>
+      <p class="tema-intro">{e(intro)}</p>
+      {tiendas_en(idi)}
+    </div>
+  </div>
+  <svg class="ola" viewBox="0 0 1440 56" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path fill="#fff8ec" d="M0 30C240 66 480 2 720 22s480 30 720 2V56H0Z"/></svg>
+</header>
+<main class="biblioteca envoltorio">
+  {f'<h2 class="cuenta">{e(cuenta)}</h2>' if cuenta else ''}
+  {cuerpo}
+  {final}
+  <section class="ganas" aria-labelledby="h-ganas">
+    <h2 id="h-ganas">{'And in the game, even more!' if en else '¡Y en el juego, mucho más!'}</h2>
+    <p>{'In Sumanautas every story is narrated aloud with the words lighting up as you go and questions at the end, inside a 3D adventure full of things to learn. And new stories arrive every week!' if en else 'En Sumanautas cada cuento se lee narrado en voz alta, con las palabras iluminándose al leer y preguntas al final, dentro de una aventura en 3D llena de cosas que aprender. ¡Y cada semana llegan cuentos nuevos!'}</p>
+    {tiendas_en(idi)}
+  </section>
+</main>
+<footer class="pie">
+  <div class="envoltorio">
+    <nav aria-label="{'Links' if en else 'Enlaces'}">
+      <a href="{JUCABIME}">jucabime.com</a>
+      <a href="{APP_STORE}" rel="noopener">{'Sumanautas on the App Store' if en else 'Sumanautas en el App Store'}</a>
+      <a href="{GOOGLE_PLAY}" rel="noopener">{'Sumanautas on Google Play' if en else 'Sumanautas en Google Play'}</a>
+      <a href="privacidad.html">{'Privacy' if en else 'Privacidad'}</a>
+      <a href="soporte.html">{'Support' if en else 'Soporte'}</a>
+    </nav>
+    <p>© {datetime.date.today().year} jucabime</p>
+    <p class="marcas">{'Apple, the Apple logo and App Store are trademarks of Apple Inc., registered in the U.S. and other countries.' if en else 'Apple, el logotipo de Apple y App Store son marcas comerciales de Apple Inc., registradas en EE. UU. y en otros países.'}</p>
+    <p class="marcas">{'Google Play and the Google Play logo are trademarks of Google LLC.' if en else 'Google Play y el logotipo de Google Play son marcas de Google LLC.'}</p>
+  </div>
+</footer>
+<script>{JS_TEMA}</script>
+{contador()}
+</body>
+</html>
+"""
+
+
+def paginas_temas(libros, lista_c):
+    """{ruta: html} de cuentos/ y stories/ (índice, temas, edades y cortos para dormir) y de aprende-ingles/ y learn-spanish/."""
+    T = temas()
+    if not T.get("temas"): return {}
+    por_orden = sorted(libros, key=lambda b: palabras(b["_datos"], "es"))          # los más cortos primero
+    grupos = {k: [b for b in por_orden if k in tema_cuento(b)[1]] for k in T["temas"]}
+    grupos.update({k: [b for b in por_orden if b["tramo"] == k] for k in T["edades"]})
+    grupos["dormir"] = [b for b in por_orden if palabras(b["_datos"], "es") <= 700]
+    cuentas = {k: len(v) for k, v in grupos.items()}
+    out = {}
+    for idi in ("es", "en"):
+        en = idi == "en"; n = 1 if en else 0
+        miga_c = f'<a href="{url_tema("", idi)}">{"Stories" if en else "Cuentos"}</a>'
+        for k, libs in grupos.items():
+            if not libs: continue
+            mins = [minutos(b["_datos"], idi) for b in libs]; a, z = min(mins), max(mins)
+            rango = (f"{a} to {z} minutes" if a != z else f"{a} minute{'' if a == 1 else 's'}") if en else (f"de {a} a {z} minutos" if a != z else f"de {a} minuto{'' if a == 1 else 's'}")
+            N = len(libs); t = T["temas"].get(k) or T["edades"].get(k) or T["dormir"]
+            if k in T["temas"]:
+                h1 = f"Stories for kids about {t['n'][1]}" if en else f"Cuentos para niños sobre {t['n'][0]}"
+                tit = f"{h1}, free with audio | Sumanautas" if en else f"{h1}, gratis y con audio | Sumanautas"
+                desc = (f"{N} short stories about {t['n'][1]} to read and listen to for free, with pictures, in English and Spanish: {rango}, for every age."
+                        if en else f"{N} cuentos cortos sobre {t['n'][0]} para leer y escuchar gratis, con dibujos, en español e inglés: {rango}, para todas las edades.")
+            elif k in T["edades"]:
+                h1 = f"Stories {t['t'][1]}" if en else f"Cuentos {t['t'][0]}"
+                tit = f"{h1}, free with audio | Sumanautas" if en else f"{h1}, gratis y con audio | Sumanautas"
+                desc = (f"{N} stories {t['t'][1]} to read and listen to for free, {rango} long, with pictures, in English and Spanish."
+                        if en else f"{N} cuentos {t['t'][0]} para leer y escuchar gratis, {rango}, con dibujos, en español e inglés.")
+            else:
+                h1 = "Short bedtime stories" if en else "Cuentos cortos para dormir"
+                tit = f"{h1}, {rango}, free | Sumanautas" if en else f"{h1}, {rango}, gratis | Sumanautas"
+                desc = (f"{N} short bedtime stories, {rango} long, to read or to listen to with the lights off. Free, in English and Spanish."
+                        if en else f"{N} cuentos cortos para dormir, {rango}, para leer o escuchar con la luz apagada. Gratis, en español e inglés.")
+            cuenta = (f"{N} stor{'y' if N == 1 else 'ies'} · {rango}" if en else f"{N} cuento{'' if N == 1 else 's'} · {rango}")
+            out[url_tema(k, idi)] = pagina_tema(idi, url_tema(k, "es"), url_tema(k, "en"), tit, desc, h1, t["i"][n], miga_c, cuenta,
+                                                '<ul class="cuentos">' + "".join(tarjeta_tema(b, idi) for b in libs) + "\n  </ul>", otros_temas(idi, cuentas, k),
+                                                f"web/portadas/{urllib.parse.quote(libs[0]['id'])}.jpg", (480, 640))
+        h1 = "Stories for kids, by topic and by age" if en else "Cuentos para niños, por tema y por edad"
+        out[url_tema("", idi) + "index.html"] = pagina_tema(
+            idi, url_tema("", "es"), url_tema("", "en"), f"{h1} | Sumanautas",
+            (f"{len(libros)} free stories for kids, sorted by topic (courage, honesty, friendship…), by age and by length, to read and listen to in English and Spanish."
+             if en else f"{len(libros)} cuentos gratis para niños, por tema (la valentía, la honestidad, la amistad…), por edad y por duración, para leer y escuchar en español e inglés."),
+            h1, T["indice"]["i"][n], "Stories" if en else "Cuentos", "", "", otros_temas(idi, cuentas))
+        gram = [c for c in lista_c if not c.get("_inf")]; peq = [c for c in lista_c if c.get("_inf")]
+        gram = sorted(gram, key=lambda c: c["id"])
+        miga_i = f'<a href="{url_canciones(idi)}">{"Spanish songs" if en else "Canciones en inglés"}</a>'
+        for es_peq, lista in ((False, gram), (True, peq)):
+            if not lista: continue
+            t = T["canciones_peques" if es_peq else "canciones_indice"]
+            h1 = t["c"][n]; N = len(lista)
+            if es_peq:
+                tit = f"{h1}, free with lyrics | Sumanautas" if en else f"{h1}, gratis y con letra | Sumanautas"
+                desc = (f"{N} free songs in Spanish for toddlers: greetings, body parts, colors, animals… With lyrics and English translation." if en
+                        else f"{N} canciones gratis en inglés para niños de 1 a 3 años: saludos, el cuerpo, los colores, los animales… Con letra y traducción.")
+            else:
+                tit = "Free Spanish songs for kids, by grammar topic | Sumanautas" if en else "Canciones para aprender inglés, por gramática | Sumanautas"
+                desc = (f"{N} free, original songs in Spanish for kids, one per grammar point: preterite, ser vs. estar, gustar… With lyrics and English translation." if en
+                        else f"{N} canciones originales para aprender inglés, una por punto de gramática: past simple, comparativos, present perfect… Con letra y traducción, gratis.")
+            cuenta = f"{N} songs, with lyrics and translation" if en else f"{N} canciones, con letra y traducción"
+            ruta = url_canciones(idi, es_peq)
+            out[ruta + ("index.html" if ruta.endswith("/") else "")] = pagina_tema(
+                idi, url_canciones("es", es_peq), url_canciones("en", es_peq), tit, desc, h1, t["i"][n], ("Spanish songs" if en else "Canciones en inglés") if not es_peq else miga_i,
+                cuenta, '<ul class="lista-canciones">' + "".join(tarjeta_gramatica(c, idi) for c in lista) + "\n  </ul>", otros_temas(idi, cuentas),
+                f"web/canciones/{urllib.parse.quote(lista[0]['id'])}.jpg", (480, 480))
+    return out
+
+
 def paginas_fijas(libros, lista_c):
     """Escribe cuento/, story/, cancion/ y song/ (solo lo que cambia) y quita las de cuentos o canciones que ya no están."""
     quiere = {}
@@ -967,12 +1270,13 @@ def paginas_fijas(libros, lista_c):
         for idi in ("es", "en"): quiere[fija_cuento(b["id"], idi)] = pagina_cuento(b, b["_datos"], idi)
     for c in lista_c:
         for idi in ("es", "en"): quiere[fija_cancion(c["id"], idi)] = pagina_cancion(c, idi)
+    quiere.update(paginas_temas(libros, lista_c))
     cambiadas = 0
     for ruta, texto in quiere.items():
         f = os.path.join(BIB, urllib.parse.unquote(ruta))
         os.makedirs(os.path.dirname(f), exist_ok=True)
         cambiadas += escribe_si_cambia(f, texto)
-    for carpeta in list(FIJAS_CUENTO.values()) + list(FIJAS_CANCION.values()):
+    for carpeta in list(FIJAS_CUENTO.values()) + list(FIJAS_CANCION.values()) + list(TEMAS_CUENTOS.values()) + list(TEMAS_CANCIONES.values()):
         for f in glob.glob(os.path.join(BIB, carpeta, "*.html")):
             if f"{carpeta}/{urllib.parse.quote(os.path.basename(f)[:-5])}.html" not in quiere:
                 os.remove(f); print("  fuera:", os.path.relpath(f, BIB))
@@ -987,6 +1291,11 @@ def sitemap(libros, lista_c, actualizado):
         return [f"  <url><loc>{e(SITIO + u)}</loc>{alt}</url>" for u in (u_es, u_en)]
     for b in libros: filas += par(fija_cuento(b["id"], "es"), fija_cuento(b["id"], "en"))
     for c in lista_c: filas += par(fija_cancion(c["id"], "es"), fija_cancion(c["id"], "en"))
+    if temas().get("temas"):
+        usados = {k for b in libros for k in tema_cuento(b)[1]}
+        for k in [""] + [k for k in temas()["temas"] if k in usados] + [k for k in temas()["edades"] if any(b["tramo"] == k for b in libros)] + ["dormir"]:
+            filas += par(url_tema(k, "es"), url_tema(k, "en"))
+        if lista_c: filas += par(url_canciones("es"), url_canciones("en")) + par(url_canciones("es", True), url_canciones("en", True))
     return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
             'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "\n".join(filas) + "\n</urlset>\n")
 
@@ -1002,7 +1311,11 @@ PAGINA_404 = """<!doctype html>
 /* [14-dic] Si la página fija de un cuento o una canción aún no se ha subido, se abre con el lector de siempre */
 (function () {
   var m = location.pathname.match(/^(.*\\/)(cuento|story|cancion|song)\\/([a-z0-9-]{1,120})\\.html$/);
-  if (!m) return;
+  if (!m) {
+    m = location.pathname.match(/^(.*\\/)(cuentos|stories|aprende-ingles|learn-spanish)\\//);      // [15-dic] una página por tema: a la portada
+    if (m) location.replace(m[1] + (m[2] === "stories" || m[2] === "learn-spanish" ? "?lang=en" : ""));
+    return;
+  }
   var en = m[2] === "story" || m[2] === "song";
   location.replace(m[1] + (m[2] === "cuento" || m[2] === "story" ? "lector.html" : "cancion.html") + "?id=" + m[3] + (en ? "&lang=en" : "") + location.hash);
 })();
