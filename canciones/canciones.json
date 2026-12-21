@@ -107462,6 +107462,6265 @@
      ]
     }
    ]
+  },
+  {
+   "id": "30-todavia-no",
+   "titulo_en": "Not Yet!",
+   "titulo_es": "¡Todavía no!",
+   "ensena_en": "the present perfect with already, just and yet (Have you packed your bags yet? Not yet! I've just made the sandwiches. We've already put them on. Nobody has seen him), inside a funny story about a family leaving for the snow who can't find the sled or the dog",
+   "ensena_es": "el pretérito perfecto con ya, acabar de y todavía no (¿Ya habéis hecho las maletas? ¡Todavía no! Acabo de hacer bocadillos. Ya nos las hemos puesto. Nadie lo ha visto), con el «vosotros», en la historia de risa de una familia que se va a la nieve y no encuentra ni el trineo ni al perro",
+   "en": {
+    "lineas": [
+     {
+      "seccion": "Chorus (a cappella)",
+      "texto": "Have you packed your bags yet?",
+      "ini": 0.5,
+      "fin": 3.24,
+      "palabras": [
+       {
+        "t": "Have",
+        "ini": 0.5,
+        "fin": 0.76
+       },
+       {
+        "t": "you",
+        "ini": 0.8,
+        "fin": 0.88
+       },
+       {
+        "t": "packed",
+        "ini": 0.96,
+        "fin": 1.46
+       },
+       {
+        "t": "your",
+        "ini": 1.76,
+        "fin": 1.86
+       },
+       {
+        "t": "bags",
+        "ini": 1.96,
+        "fin": 2.88
+       },
+       {
+        "t": "yet?",
+        "ini": 2.98,
+        "fin": 3.24
+       }
+      ],
+      "trad": "¿Habéis hecho las maletas ya?"
+     },
+     {
+      "seccion": "Chorus (a cappella)",
+      "texto": "Not yet! Not yet!",
+      "ini": 4.44,
+      "fin": 7.18,
+      "palabras": [
+       {
+        "t": "Not",
+        "ini": 4.44,
+        "fin": 4.8
+       },
+       {
+        "t": "yet!",
+        "ini": 4.92,
+        "fin": 5.22
+       },
+       {
+        "t": "Not",
+        "ini": 6.4,
+        "fin": 6.76
+       },
+       {
+        "t": "yet!",
+        "ini": 6.9,
+        "fin": 7.18
+       }
+      ],
+      "trad": "¡Todavía no! ¡Todavía no!"
+     },
+     {
+      "seccion": "Chorus (a cappella)",
+      "texto": "We've just found the scarves and the hats!",
+      "ini": 8.38,
+      "fin": 11.28,
+      "palabras": [
+       {
+        "t": "We've",
+        "ini": 8.38,
+        "fin": 8.58
+       },
+       {
+        "t": "just",
+        "ini": 8.64,
+        "fin": 8.8
+       },
+       {
+        "t": "found",
+        "ini": 8.86,
+        "fin": 9.34
+       },
+       {
+        "t": "the",
+        "ini": 9.6,
+        "fin": 9.7
+       },
+       {
+        "t": "scarves",
+        "ini": 9.8,
+        "fin": 10.36
+       },
+       {
+        "t": "and",
+        "ini": 10.4,
+        "fin": 10.56
+       },
+       {
+        "t": "the",
+        "ini": 10.6,
+        "fin": 10.72
+       },
+       {
+        "t": "hats!",
+        "ini": 10.8,
+        "fin": 11.28
+       }
+      ],
+      "trad": "¡Acabamos de encontrar las bufandas y los gorros!"
+     },
+     {
+      "seccion": "Chorus (a cappella)",
+      "texto": "The snow is waiting! Hurry up, let's go!",
+      "ini": 12.06,
+      "fin": 15.58,
+      "palabras": [
+       {
+        "t": "The",
+        "ini": 12.06,
+        "fin": 12.16
+       },
+       {
+        "t": "snow",
+        "ini": 12.26,
+        "fin": 12.54
+       },
+       {
+        "t": "is",
+        "ini": 12.58,
+        "fin": 12.74
+       },
+       {
+        "t": "waiting!",
+        "ini": 12.78,
+        "fin": 13.58
+       },
+       {
+        "t": "Hurry",
+        "ini": 14.26,
+        "fin": 14.7
+       },
+       {
+        "t": "up,",
+        "ini": 14.84,
+        "fin": 14.94
+       },
+       {
+        "t": "let's",
+        "ini": 15.02,
+        "fin": 15.22
+       },
+       {
+        "t": "go!",
+        "ini": 15.28,
+        "fin": 15.58
+       }
+      ],
+      "trad": "¡La nieve está esperando! ¡Daos prisa, vámonos!"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "It's Saturday, and we're going to the snow,",
+      "ini": 16.02,
+      "fin": 18.9,
+      "palabras": [
+       {
+        "t": "It's",
+        "ini": 16.02,
+        "fin": 16.18
+       },
+       {
+        "t": "Saturday,",
+        "ini": 16.24,
+        "fin": 16.94
+       },
+       {
+        "t": "and",
+        "ini": 17.26,
+        "fin": 17.4
+       },
+       {
+        "t": "we're",
+        "ini": 17.48,
+        "fin": 17.66
+       },
+       {
+        "t": "going",
+        "ini": 17.74,
+        "fin": 18.14
+       },
+       {
+        "t": "to",
+        "ini": 18.22,
+        "fin": 18.38
+       },
+       {
+        "t": "the",
+        "ini": 18.44,
+        "fin": 18.52
+       },
+       {
+        "t": "snow,",
+        "ini": 18.58,
+        "fin": 18.9
+       }
+      ],
+      "trad": "Es sábado, y nos vamos a la nieve,"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "Dad has already packed the car, he's honking down below!",
+      "ini": 19.44,
+      "fin": 22.8,
+      "palabras": [
+       {
+        "t": "Dad",
+        "ini": 19.44,
+        "fin": 19.82
+       },
+       {
+        "t": "has",
+        "ini": 19.86,
+        "fin": 19.96
+       },
+       {
+        "t": "already",
+        "ini": 20.0,
+        "fin": 20.54
+       },
+       {
+        "t": "packed",
+        "ini": 20.66,
+        "fin": 20.88
+       },
+       {
+        "t": "the",
+        "ini": 20.92,
+        "fin": 20.98
+       },
+       {
+        "t": "car,",
+        "ini": 21.04,
+        "fin": 21.34
+       },
+       {
+        "t": "he's",
+        "ini": 21.44,
+        "fin": 21.62
+       },
+       {
+        "t": "honking",
+        "ini": 21.68,
+        "fin": 22.08
+       },
+       {
+        "t": "down",
+        "ini": 22.16,
+        "fin": 22.36
+       },
+       {
+        "t": "below!",
+        "ini": 22.4,
+        "fin": 22.8
+       }
+      ],
+      "trad": "¡Papá ya ha cargado el coche, está pitando abajo!"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "I've just made the sandwiches. And now, let's see:",
+      "ini": 23.7,
+      "fin": 26.78,
+      "palabras": [
+       {
+        "t": "I've",
+        "ini": 23.7,
+        "fin": 23.84
+       },
+       {
+        "t": "just",
+        "ini": 23.9,
+        "fin": 24.06
+       },
+       {
+        "t": "made",
+        "ini": 24.12,
+        "fin": 24.34
+       },
+       {
+        "t": "the",
+        "ini": 24.38,
+        "fin": 24.48
+       },
+       {
+        "t": "sandwiches.",
+        "ini": 24.58,
+        "fin": 25.34
+       },
+       {
+        "t": "And",
+        "ini": 25.38,
+        "fin": 25.52
+       },
+       {
+        "t": "now,",
+        "ini": 25.62,
+        "fin": 25.88
+       },
+       {
+        "t": "let's",
+        "ini": 26.3,
+        "fin": 26.54
+       },
+       {
+        "t": "see:",
+        "ini": 26.58,
+        "fin": 26.78
+       }
+      ],
+      "trad": "Acabo de hacer los sándwiches. Y ahora, a ver:"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "Kids, are you ready to go?",
+      "ini": 27.54,
+      "fin": 29.5,
+      "palabras": [
+       {
+        "t": "Kids,",
+        "ini": 27.54,
+        "fin": 28.02
+       },
+       {
+        "t": "are",
+        "ini": 28.1,
+        "fin": 28.28
+       },
+       {
+        "t": "you",
+        "ini": 28.34,
+        "fin": 28.44
+       },
+       {
+        "t": "ready",
+        "ini": 28.52,
+        "fin": 28.96
+       },
+       {
+        "t": "to",
+        "ini": 29.02,
+        "fin": 29.16
+       },
+       {
+        "t": "go?",
+        "ini": 29.28,
+        "fin": 29.5
+       }
+      ],
+      "trad": "Niños, ¿estáis listos para irnos?"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "Have you packed your bags yet?",
+      "ini": 31.96,
+      "fin": 34.76,
+      "palabras": [
+       {
+        "t": "Have",
+        "ini": 31.96,
+        "fin": 32.24
+       },
+       {
+        "t": "you",
+        "ini": 32.28,
+        "fin": 32.38
+       },
+       {
+        "t": "packed",
+        "ini": 32.46,
+        "fin": 32.94
+       },
+       {
+        "t": "your",
+        "ini": 33.24,
+        "fin": 33.38
+       },
+       {
+        "t": "bags",
+        "ini": 33.48,
+        "fin": 34.4
+       },
+       {
+        "t": "yet?",
+        "ini": 34.48,
+        "fin": 34.76
+       }
+      ],
+      "trad": "¿Habéis hecho las maletas ya?"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "Not yet! Not yet!",
+      "ini": 35.9,
+      "fin": 38.6,
+      "palabras": [
+       {
+        "t": "Not",
+        "ini": 35.9,
+        "fin": 36.24
+       },
+       {
+        "t": "yet!",
+        "ini": 36.4,
+        "fin": 36.72
+       },
+       {
+        "t": "Not",
+        "ini": 37.86,
+        "fin": 38.12
+       },
+       {
+        "t": "yet!",
+        "ini": 38.34,
+        "fin": 38.6
+       }
+      ],
+      "trad": "¡Todavía no! ¡Todavía no!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "We've just found the scarves and the hats!",
+      "ini": 39.86,
+      "fin": 42.78,
+      "palabras": [
+       {
+        "t": "We've",
+        "ini": 39.86,
+        "fin": 40.08
+       },
+       {
+        "t": "just",
+        "ini": 40.12,
+        "fin": 40.28
+       },
+       {
+        "t": "found",
+        "ini": 40.36,
+        "fin": 40.82
+       },
+       {
+        "t": "the",
+        "ini": 41.1,
+        "fin": 41.2
+       },
+       {
+        "t": "scarves",
+        "ini": 41.28,
+        "fin": 41.84
+       },
+       {
+        "t": "and",
+        "ini": 41.88,
+        "fin": 42.04
+       },
+       {
+        "t": "the",
+        "ini": 42.08,
+        "fin": 42.2
+       },
+       {
+        "t": "hats!",
+        "ini": 42.28,
+        "fin": 42.78
+       }
+      ],
+      "trad": "¡Acabamos de encontrar las bufandas y los gorros!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "The snow is waiting! Hurry up, let's go!",
+      "ini": 43.54,
+      "fin": 47.12,
+      "palabras": [
+       {
+        "t": "The",
+        "ini": 43.54,
+        "fin": 43.64
+       },
+       {
+        "t": "snow",
+        "ini": 43.74,
+        "fin": 44.0
+       },
+       {
+        "t": "is",
+        "ini": 44.08,
+        "fin": 44.22
+       },
+       {
+        "t": "waiting!",
+        "ini": 44.26,
+        "fin": 45.0
+       },
+       {
+        "t": "Hurry",
+        "ini": 45.72,
+        "fin": 46.16
+       },
+       {
+        "t": "up,",
+        "ini": 46.3,
+        "fin": 46.4
+       },
+       {
+        "t": "let's",
+        "ini": 46.48,
+        "fin": 46.7
+       },
+       {
+        "t": "go!",
+        "ini": 46.76,
+        "fin": 47.12
+       }
+      ],
+      "trad": "¡La nieve está esperando! ¡Daos prisa, vámonos!"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "Have you put on your boots yet?",
+      "ini": 47.76,
+      "fin": 49.52,
+      "palabras": [
+       {
+        "t": "Have",
+        "ini": 47.76,
+        "fin": 47.98
+       },
+       {
+        "t": "you",
+        "ini": 48.04,
+        "fin": 48.12
+       },
+       {
+        "t": "put",
+        "ini": 48.2,
+        "fin": 48.48
+       },
+       {
+        "t": "on",
+        "ini": 48.56,
+        "fin": 48.68
+       },
+       {
+        "t": "your",
+        "ini": 48.76,
+        "fin": 48.86
+       },
+       {
+        "t": "boots",
+        "ini": 48.92,
+        "fin": 49.18
+       },
+       {
+        "t": "yet?",
+        "ini": 49.24,
+        "fin": 49.52
+       }
+      ],
+      "trad": "¿Os habéis puesto las botas ya?"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "Yes! We've already put them on!",
+      "ini": 50.68,
+      "fin": 53.6,
+      "palabras": [
+       {
+        "t": "Yes!",
+        "ini": 50.68,
+        "fin": 51.12
+       },
+       {
+        "t": "We've",
+        "ini": 51.7,
+        "fin": 51.94
+       },
+       {
+        "t": "already",
+        "ini": 52.0,
+        "fin": 52.48
+       },
+       {
+        "t": "put",
+        "ini": 52.54,
+        "fin": 52.82
+       },
+       {
+        "t": "them",
+        "ini": 52.9,
+        "fin": 53.16
+       },
+       {
+        "t": "on!",
+        "ini": 53.24,
+        "fin": 53.6
+       }
+      ],
+      "trad": "¡Sí! ¡Ya nos las hemos puesto!"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "Have you found the sled yet?",
+      "ini": 55.58,
+      "fin": 58.28,
+      "palabras": [
+       {
+        "t": "Have",
+        "ini": 55.58,
+        "fin": 55.84
+       },
+       {
+        "t": "you",
+        "ini": 55.88,
+        "fin": 55.98
+       },
+       {
+        "t": "found",
+        "ini": 56.06,
+        "fin": 56.52
+       },
+       {
+        "t": "the",
+        "ini": 56.82,
+        "fin": 56.94
+       },
+       {
+        "t": "sled",
+        "ini": 57.04,
+        "fin": 57.9
+       },
+       {
+        "t": "yet?",
+        "ini": 58.08,
+        "fin": 58.28
+       }
+      ],
+      "trad": "¿Habéis encontrado el trineo ya?"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "Not yet! It's not in the garage!",
+      "ini": 59.5,
+      "fin": 62.76,
+      "palabras": [
+       {
+        "t": "Not",
+        "ini": 59.5,
+        "fin": 59.8
+       },
+       {
+        "t": "yet!",
+        "ini": 60.0,
+        "fin": 60.26
+       },
+       {
+        "t": "It's",
+        "ini": 60.78,
+        "fin": 60.96
+       },
+       {
+        "t": "not",
+        "ini": 61.02,
+        "fin": 61.26
+       },
+       {
+        "t": "in",
+        "ini": 61.32,
+        "fin": 61.44
+       },
+       {
+        "t": "the",
+        "ini": 61.52,
+        "fin": 61.68
+       },
+       {
+        "t": "garage!",
+        "ini": 61.76,
+        "fin": 62.76
+       }
+      ],
+      "trad": "¡Todavía no! ¡No está en el garaje!"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "Has anybody seen the dog?",
+      "ini": 63.26,
+      "fin": 65.28,
+      "palabras": [
+       {
+        "t": "Has",
+        "ini": 63.26,
+        "fin": 63.5
+       },
+       {
+        "t": "anybody",
+        "ini": 63.54,
+        "fin": 64.26
+       },
+       {
+        "t": "seen",
+        "ini": 64.34,
+        "fin": 64.66
+       },
+       {
+        "t": "the",
+        "ini": 64.72,
+        "fin": 64.8
+       },
+       {
+        "t": "dog?",
+        "ini": 64.92,
+        "fin": 65.28
+       }
+      ],
+      "trad": "¿Alguien ha visto al perro?"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "No! Nobody has seen him!",
+      "ini": 66.44,
+      "fin": 70.76,
+      "palabras": [
+       {
+        "t": "No!",
+        "ini": 66.44,
+        "fin": 66.78
+       },
+       {
+        "t": "Nobody",
+        "ini": 67.88,
+        "fin": 68.58
+       },
+       {
+        "t": "has",
+        "ini": 68.62,
+        "fin": 68.8
+       },
+       {
+        "t": "seen",
+        "ini": 68.86,
+        "fin": 69.78
+       },
+       {
+        "t": "him!",
+        "ini": 69.88,
+        "fin": 70.76
+       }
+      ],
+      "trad": "¡No! ¡Nadie lo ha visto!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "Have you packed your bags yet?",
+      "ini": 71.36,
+      "fin": 74.02,
+      "palabras": [
+       {
+        "t": "Have",
+        "ini": 71.36,
+        "fin": 71.58
+       },
+       {
+        "t": "you",
+        "ini": 71.62,
+        "fin": 71.7
+       },
+       {
+        "t": "packed",
+        "ini": 71.8,
+        "fin": 72.28
+       },
+       {
+        "t": "your",
+        "ini": 72.58,
+        "fin": 72.7
+       },
+       {
+        "t": "bags",
+        "ini": 72.78,
+        "fin": 73.76
+       },
+       {
+        "t": "yet?",
+        "ini": 73.84,
+        "fin": 74.02
+       }
+      ],
+      "trad": "¿Habéis hecho las maletas ya?"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "Not yet! Not yet!",
+      "ini": 75.24,
+      "fin": 78.04,
+      "palabras": [
+       {
+        "t": "Not",
+        "ini": 75.24,
+        "fin": 75.58
+       },
+       {
+        "t": "yet!",
+        "ini": 75.76,
+        "fin": 76.04
+       },
+       {
+        "t": "Not",
+        "ini": 77.22,
+        "fin": 77.52
+       },
+       {
+        "t": "yet!",
+        "ini": 77.7,
+        "fin": 78.04
+       }
+      ],
+      "trad": "¡Todavía no! ¡Todavía no!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "We've just found the scarves and the hats!",
+      "ini": 79.18,
+      "fin": 82.12,
+      "palabras": [
+       {
+        "t": "We've",
+        "ini": 79.18,
+        "fin": 79.4
+       },
+       {
+        "t": "just",
+        "ini": 79.48,
+        "fin": 79.62
+       },
+       {
+        "t": "found",
+        "ini": 79.68,
+        "fin": 80.16
+       },
+       {
+        "t": "the",
+        "ini": 80.44,
+        "fin": 80.54
+       },
+       {
+        "t": "scarves",
+        "ini": 80.62,
+        "fin": 81.16
+       },
+       {
+        "t": "and",
+        "ini": 81.2,
+        "fin": 81.38
+       },
+       {
+        "t": "the",
+        "ini": 81.42,
+        "fin": 81.54
+       },
+       {
+        "t": "hats!",
+        "ini": 81.64,
+        "fin": 82.12
+       }
+      ],
+      "trad": "¡Acabamos de encontrar las bufandas y los gorros!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "The snow is waiting! Hurry up, let's go!",
+      "ini": 82.9,
+      "fin": 86.42,
+      "palabras": [
+       {
+        "t": "The",
+        "ini": 82.9,
+        "fin": 82.98
+       },
+       {
+        "t": "snow",
+        "ini": 83.08,
+        "fin": 83.36
+       },
+       {
+        "t": "is",
+        "ini": 83.44,
+        "fin": 83.58
+       },
+       {
+        "t": "waiting!",
+        "ini": 83.64,
+        "fin": 84.3
+       },
+       {
+        "t": "Hurry",
+        "ini": 85.08,
+        "fin": 85.54
+       },
+       {
+        "t": "up,",
+        "ini": 85.66,
+        "fin": 85.74
+       },
+       {
+        "t": "let's",
+        "ini": 85.82,
+        "fin": 86.04
+       },
+       {
+        "t": "go!",
+        "ini": 86.08,
+        "fin": 86.42
+       }
+      ],
+      "trad": "¡La nieve está esperando! ¡Daos prisa, vámonos!"
+     },
+     {
+      "seccion": "Bridge (a cappella)",
+      "texto": "Already! I've already done it!",
+      "ini": 87.16,
+      "fin": 90.0,
+      "palabras": [
+       {
+        "t": "Already!",
+        "ini": 87.16,
+        "fin": 88.0
+       },
+       {
+        "t": "I've",
+        "ini": 88.4,
+        "fin": 88.8
+       },
+       {
+        "t": "already",
+        "ini": 88.86,
+        "fin": 89.4
+       },
+       {
+        "t": "done",
+        "ini": 89.5,
+        "fin": 89.8
+       },
+       {
+        "t": "it!",
+        "ini": 89.86,
+        "fin": 90.0
+       }
+      ],
+      "trad": "¡Ya! ¡Ya lo he hecho!"
+     },
+     {
+      "seccion": "Bridge (a cappella)",
+      "texto": "Just! I've just done it!",
+      "ini": 90.98,
+      "fin": 93.92,
+      "palabras": [
+       {
+        "t": "Just!",
+        "ini": 90.98,
+        "fin": 91.42
+       },
+       {
+        "t": "I've",
+        "ini": 92.74,
+        "fin": 92.88
+       },
+       {
+        "t": "just",
+        "ini": 92.98,
+        "fin": 93.32
+       },
+       {
+        "t": "done",
+        "ini": 93.42,
+        "fin": 93.74
+       },
+       {
+        "t": "it!",
+        "ini": 93.8,
+        "fin": 93.92
+       }
+      ],
+      "trad": "¡Acabo de! ¡Acabo de hacerlo!"
+     },
+     {
+      "seccion": "Bridge (a cappella)",
+      "texto": "Not yet! I haven't done it yet!",
+      "ini": 94.92,
+      "fin": 98.58,
+      "palabras": [
+       {
+        "t": "Not",
+        "ini": 94.92,
+        "fin": 95.26
+       },
+       {
+        "t": "yet!",
+        "ini": 95.46,
+        "fin": 95.86
+       },
+       {
+        "t": "I",
+        "ini": 96.76,
+        "fin": 96.82
+       },
+       {
+        "t": "haven't",
+        "ini": 96.94,
+        "fin": 97.34
+       },
+       {
+        "t": "done",
+        "ini": 97.4,
+        "fin": 97.66
+       },
+       {
+        "t": "it",
+        "ini": 97.72,
+        "fin": 97.86
+       },
+       {
+        "t": "yet!",
+        "ini": 98.16,
+        "fin": 98.58
+       }
+      ],
+      "trad": "¡Todavía no! ¡Todavía no lo he hecho!"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "We've looked in the kitchen, we've looked under the beds,",
+      "ini": 110.22,
+      "fin": 113.6,
+      "palabras": [
+       {
+        "t": "We've",
+        "ini": 110.22,
+        "fin": 110.42
+       },
+       {
+        "t": "looked",
+        "ini": 110.46,
+        "fin": 110.7
+       },
+       {
+        "t": "in",
+        "ini": 110.76,
+        "fin": 110.9
+       },
+       {
+        "t": "the",
+        "ini": 110.94,
+        "fin": 111.06
+       },
+       {
+        "t": "kitchen,",
+        "ini": 111.14,
+        "fin": 111.6
+       },
+       {
+        "t": "we've",
+        "ini": 111.92,
+        "fin": 112.1
+       },
+       {
+        "t": "looked",
+        "ini": 112.16,
+        "fin": 112.4
+       },
+       {
+        "t": "under",
+        "ini": 112.48,
+        "fin": 112.84
+       },
+       {
+        "t": "the",
+        "ini": 112.9,
+        "fin": 113.0
+       },
+       {
+        "t": "beds,",
+        "ini": 113.14,
+        "fin": 113.6
+       }
+      ],
+      "trad": "Hemos buscado en la cocina, hemos buscado debajo de las camas,"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "we run out to the car, and we've just opened the door…",
+      "ini": 113.92,
+      "fin": 117.48,
+      "palabras": [
+       {
+        "t": "we",
+        "ini": 113.92,
+        "fin": 114.02
+       },
+       {
+        "t": "run",
+        "ini": 114.14,
+        "fin": 114.38
+       },
+       {
+        "t": "out",
+        "ini": 114.42,
+        "fin": 114.56
+       },
+       {
+        "t": "to",
+        "ini": 114.58,
+        "fin": 114.8
+       },
+       {
+        "t": "the",
+        "ini": 114.88,
+        "fin": 114.96
+       },
+       {
+        "t": "car,",
+        "ini": 115.06,
+        "fin": 115.4
+       },
+       {
+        "t": "and",
+        "ini": 115.62,
+        "fin": 115.78
+       },
+       {
+        "t": "we've",
+        "ini": 115.84,
+        "fin": 116.02
+       },
+       {
+        "t": "just",
+        "ini": 116.1,
+        "fin": 116.34
+       },
+       {
+        "t": "opened",
+        "ini": 116.42,
+        "fin": 116.8
+       },
+       {
+        "t": "the",
+        "ini": 116.84,
+        "fin": 116.94
+       },
+       {
+        "t": "door…",
+        "ini": 117.06,
+        "fin": 117.48
+       }
+      ],
+      "trad": "corremos al coche, y acabamos de abrir la puerta…"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "and the dog is on the sled, with his sunglasses on!",
+      "ini": 117.62,
+      "fin": 121.4,
+      "palabras": [
+       {
+        "t": "and",
+        "ini": 117.62,
+        "fin": 117.78
+       },
+       {
+        "t": "the",
+        "ini": 117.82,
+        "fin": 117.9
+       },
+       {
+        "t": "dog",
+        "ini": 118.04,
+        "fin": 118.34
+       },
+       {
+        "t": "is",
+        "ini": 118.4,
+        "fin": 118.54
+       },
+       {
+        "t": "on",
+        "ini": 118.62,
+        "fin": 118.78
+       },
+       {
+        "t": "the",
+        "ini": 118.82,
+        "fin": 118.9
+       },
+       {
+        "t": "sled,",
+        "ini": 118.98,
+        "fin": 119.4
+       },
+       {
+        "t": "with",
+        "ini": 119.56,
+        "fin": 119.72
+       },
+       {
+        "t": "his",
+        "ini": 119.78,
+        "fin": 119.94
+       },
+       {
+        "t": "sunglasses",
+        "ini": 120.04,
+        "fin": 120.94
+       },
+       {
+        "t": "on!",
+        "ini": 121.1,
+        "fin": 121.4
+       }
+      ],
+      "trad": "¡y el perro está en el trineo, con sus gafas de sol puestas!"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "Woof! He's already packed his ball, and he's ready!",
+      "ini": 122.24,
+      "fin": 125.78,
+      "palabras": [
+       {
+        "t": "Woof!",
+        "ini": 122.24,
+        "fin": 122.44
+       },
+       {
+        "t": "He's",
+        "ini": 122.76,
+        "fin": 122.96
+       },
+       {
+        "t": "already",
+        "ini": 123.08,
+        "fin": 123.4
+       },
+       {
+        "t": "packed",
+        "ini": 123.48,
+        "fin": 123.7
+       },
+       {
+        "t": "his",
+        "ini": 123.74,
+        "fin": 123.88
+       },
+       {
+        "t": "ball,",
+        "ini": 123.98,
+        "fin": 124.36
+       },
+       {
+        "t": "and",
+        "ini": 124.48,
+        "fin": 124.68
+       },
+       {
+        "t": "he's",
+        "ini": 124.72,
+        "fin": 124.9
+       },
+       {
+        "t": "ready!",
+        "ini": 124.98,
+        "fin": 125.78
+       }
+      ],
+      "trad": "¡Guau! ¡Ya ha guardado su pelota, y está listo!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "Have you packed your bags yet?",
+      "ini": 126.44,
+      "fin": 129.18,
+      "palabras": [
+       {
+        "t": "Have",
+        "ini": 126.44,
+        "fin": 126.66
+       },
+       {
+        "t": "you",
+        "ini": 126.72,
+        "fin": 126.8
+       },
+       {
+        "t": "packed",
+        "ini": 126.94,
+        "fin": 127.34
+       },
+       {
+        "t": "your",
+        "ini": 127.68,
+        "fin": 127.8
+       },
+       {
+        "t": "bags",
+        "ini": 127.9,
+        "fin": 128.84
+       },
+       {
+        "t": "yet?",
+        "ini": 128.92,
+        "fin": 129.18
+       }
+      ],
+      "trad": "¿Habéis hecho las maletas ya?"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "Not yet! Not yet!",
+      "ini": 130.32,
+      "fin": 133.04,
+      "palabras": [
+       {
+        "t": "Not",
+        "ini": 130.32,
+        "fin": 130.68
+       },
+       {
+        "t": "yet!",
+        "ini": 130.82,
+        "fin": 131.12
+       },
+       {
+        "t": "Not",
+        "ini": 132.3,
+        "fin": 132.54
+       },
+       {
+        "t": "yet!",
+        "ini": 132.82,
+        "fin": 133.04
+       }
+      ],
+      "trad": "¡Todavía no! ¡Todavía no!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "We've just found the scarves and the hats!",
+      "ini": 134.3,
+      "fin": 137.66,
+      "palabras": [
+       {
+        "t": "We've",
+        "ini": 134.3,
+        "fin": 134.52
+       },
+       {
+        "t": "just",
+        "ini": 134.54,
+        "fin": 134.74
+       },
+       {
+        "t": "found",
+        "ini": 134.8,
+        "fin": 135.24
+       },
+       {
+        "t": "the",
+        "ini": 135.52,
+        "fin": 135.62
+       },
+       {
+        "t": "scarves",
+        "ini": 135.72,
+        "fin": 136.24
+       },
+       {
+        "t": "and",
+        "ini": 136.3,
+        "fin": 136.48
+       },
+       {
+        "t": "the",
+        "ini": 136.52,
+        "fin": 136.64
+       },
+       {
+        "t": "hats!",
+        "ini": 136.76,
+        "fin": 137.66
+       }
+      ],
+      "trad": "¡Acabamos de encontrar las bufandas y los gorros!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "The snow is waiting! Hurry up, let's go!",
+      "ini": 137.98,
+      "fin": 141.62,
+      "palabras": [
+       {
+        "t": "The",
+        "ini": 137.98,
+        "fin": 138.08
+       },
+       {
+        "t": "snow",
+        "ini": 138.18,
+        "fin": 138.44
+       },
+       {
+        "t": "is",
+        "ini": 138.54,
+        "fin": 138.66
+       },
+       {
+        "t": "waiting!",
+        "ini": 138.7,
+        "fin": 139.5
+       },
+       {
+        "t": "Hurry",
+        "ini": 140.16,
+        "fin": 140.64
+       },
+       {
+        "t": "up,",
+        "ini": 140.74,
+        "fin": 140.88
+       },
+       {
+        "t": "let's",
+        "ini": 140.9,
+        "fin": 141.12
+       },
+       {
+        "t": "go!",
+        "ini": 141.2,
+        "fin": 141.62
+       }
+      ],
+      "trad": "¡La nieve está esperando! ¡Daos prisa, vámonos!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "Have you packed your bags yet?",
+      "ini": 142.18,
+      "fin": 144.9,
+      "palabras": [
+       {
+        "t": "Have",
+        "ini": 142.18,
+        "fin": 142.42
+       },
+       {
+        "t": "you",
+        "ini": 142.46,
+        "fin": 142.56
+       },
+       {
+        "t": "packed",
+        "ini": 142.66,
+        "fin": 143.08
+       },
+       {
+        "t": "your",
+        "ini": 143.42,
+        "fin": 143.54
+       },
+       {
+        "t": "bags",
+        "ini": 143.64,
+        "fin": 144.58
+       },
+       {
+        "t": "yet?",
+        "ini": 144.64,
+        "fin": 144.9
+       }
+      ],
+      "trad": "¿Habéis hecho las maletas ya?"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "Not yet! Not yet!",
+      "ini": 146.08,
+      "fin": 148.76,
+      "palabras": [
+       {
+        "t": "Not",
+        "ini": 146.08,
+        "fin": 146.4
+       },
+       {
+        "t": "yet!",
+        "ini": 146.56,
+        "fin": 147.88
+       },
+       {
+        "t": "Not",
+        "ini": 148.04,
+        "fin": 148.28
+       },
+       {
+        "t": "yet!",
+        "ini": 148.54,
+        "fin": 148.76
+       }
+      ],
+      "trad": "¡Todavía no! ¡Todavía no!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "We've just found the scarves and the hats!",
+      "ini": 150.04,
+      "fin": 153.2,
+      "palabras": [
+       {
+        "t": "We've",
+        "ini": 150.04,
+        "fin": 150.26
+       },
+       {
+        "t": "just",
+        "ini": 150.3,
+        "fin": 150.46
+       },
+       {
+        "t": "found",
+        "ini": 150.5,
+        "fin": 150.98
+       },
+       {
+        "t": "the",
+        "ini": 151.26,
+        "fin": 151.36
+       },
+       {
+        "t": "scarves",
+        "ini": 151.46,
+        "fin": 152.0
+       },
+       {
+        "t": "and",
+        "ini": 152.04,
+        "fin": 152.2
+       },
+       {
+        "t": "the",
+        "ini": 152.26,
+        "fin": 152.4
+       },
+       {
+        "t": "hats!",
+        "ini": 152.46,
+        "fin": 153.2
+       }
+      ],
+      "trad": "¡Acabamos de encontrar las bufandas y los gorros!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "The snow is waiting! Hurry up, let's go!",
+      "ini": 153.72,
+      "fin": 157.3,
+      "palabras": [
+       {
+        "t": "The",
+        "ini": 153.72,
+        "fin": 153.82
+       },
+       {
+        "t": "snow",
+        "ini": 153.92,
+        "fin": 154.2
+       },
+       {
+        "t": "is",
+        "ini": 154.26,
+        "fin": 154.4
+       },
+       {
+        "t": "waiting!",
+        "ini": 154.46,
+        "fin": 155.16
+       },
+       {
+        "t": "Hurry",
+        "ini": 155.9,
+        "fin": 156.38
+       },
+       {
+        "t": "up,",
+        "ini": 156.48,
+        "fin": 156.58
+       },
+       {
+        "t": "let's",
+        "ini": 156.64,
+        "fin": 156.86
+       },
+       {
+        "t": "go!",
+        "ini": 156.92,
+        "fin": 157.3
+       }
+      ],
+      "trad": "¡La nieve está esperando! ¡Daos prisa, vámonos!"
+     },
+     {
+      "seccion": "Outro",
+      "texto": "Is everybody in the car? Yes! Snow, here we come!",
+      "ini": 158.08,
+      "fin": 163.46,
+      "palabras": [
+       {
+        "t": "Is",
+        "ini": 158.08,
+        "fin": 158.16
+       },
+       {
+        "t": "everybody",
+        "ini": 158.22,
+        "fin": 158.58
+       },
+       {
+        "t": "in",
+        "ini": 158.64,
+        "fin": 158.72
+       },
+       {
+        "t": "the",
+        "ini": 158.76,
+        "fin": 158.82
+       },
+       {
+        "t": "car?",
+        "ini": 158.9,
+        "fin": 159.24
+       },
+       {
+        "t": "Yes!",
+        "ini": 161.34,
+        "fin": 161.76
+       },
+       {
+        "t": "Snow,",
+        "ini": 162.3,
+        "fin": 162.6
+       },
+       {
+        "t": "here",
+        "ini": 162.7,
+        "fin": 162.86
+       },
+       {
+        "t": "we",
+        "ini": 162.88,
+        "fin": 162.96
+       },
+       {
+        "t": "come!",
+        "ini": 163.04,
+        "fin": 163.46
+       }
+      ],
+      "trad": "¿Está todo el mundo en el coche? ¡Sí! ¡Nieve, allá vamos!"
+     }
+    ],
+    "duracion": 165.19
+   },
+   "es": {
+    "lineas": [
+     {
+      "seccion": "Chorus (a cappella)",
+      "texto": "¿Ya habéis hecho las maletas?",
+      "ini": 0.48,
+      "fin": 3.58,
+      "palabras": [
+       {
+        "t": "¿Ya",
+        "ini": 0.48,
+        "fin": 0.7
+       },
+       {
+        "t": "habéis",
+        "ini": 0.78,
+        "fin": 1.42
+       },
+       {
+        "t": "hecho",
+        "ini": 1.46,
+        "fin": 1.92
+       },
+       {
+        "t": "las",
+        "ini": 2.44,
+        "fin": 2.66
+       },
+       {
+        "t": "maletas?",
+        "ini": 2.74,
+        "fin": 3.58
+       }
+      ],
+      "trad": "Have you packed the suitcases yet?"
+     },
+     {
+      "seccion": "Chorus (a cappella)",
+      "texto": "¡Todavía no! ¡Todavía no!",
+      "ini": 4.85,
+      "fin": 7.62,
+      "palabras": [
+       {
+        "t": "¡Todavía",
+        "ini": 4.85,
+        "fin": 5.3
+       },
+       {
+        "t": "no!",
+        "ini": 5.4,
+        "fin": 5.72
+       },
+       {
+        "t": "¡Todavía",
+        "ini": 5.72,
+        "fin": 7.28
+       },
+       {
+        "t": "no!",
+        "ini": 7.36,
+        "fin": 7.62
+       }
+      ],
+      "trad": "Not yet! Not yet!"
+     },
+     {
+      "seccion": "Chorus (a cappella)",
+      "texto": "¡Acabamos de encontrar las bufandas y los gorros!",
+      "ini": 7.68,
+      "fin": 11.78,
+      "palabras": [
+       {
+        "t": "¡Acabamos",
+        "ini": 7.68,
+        "fin": 8.8
+       },
+       {
+        "t": "de",
+        "ini": 8.86,
+        "fin": 8.92
+       },
+       {
+        "t": "encontrar",
+        "ini": 8.98,
+        "fin": 9.72
+       },
+       {
+        "t": "las",
+        "ini": 9.82,
+        "fin": 10.04
+       },
+       {
+        "t": "bufandas",
+        "ini": 10.1,
+        "fin": 10.78
+       },
+       {
+        "t": "y",
+        "ini": 10.88,
+        "fin": 10.98
+       },
+       {
+        "t": "los",
+        "ini": 11.06,
+        "fin": 11.24
+       },
+       {
+        "t": "gorros!",
+        "ini": 11.3,
+        "fin": 11.78
+       }
+      ],
+      "trad": "We've just found the scarves and the hats!"
+     },
+     {
+      "seccion": "Chorus (a cappella)",
+      "texto": "¡La nieve nos espera! ¡Daos prisa, vámonos!",
+      "ini": 11.78,
+      "fin": 15.4,
+      "palabras": [
+       {
+        "t": "¡La",
+        "ini": 11.78,
+        "fin": 12.2
+       },
+       {
+        "t": "nieve",
+        "ini": 12.28,
+        "fin": 12.72
+       },
+       {
+        "t": "nos",
+        "ini": 12.76,
+        "fin": 13.02
+       },
+       {
+        "t": "espera!",
+        "ini": 13.08,
+        "fin": 13.66
+       },
+       {
+        "t": "¡Daos",
+        "ini": 13.98,
+        "fin": 14.2
+       },
+       {
+        "t": "prisa,",
+        "ini": 14.26,
+        "fin": 14.62
+       },
+       {
+        "t": "vámonos!",
+        "ini": 14.76,
+        "fin": 15.4
+       }
+      ],
+      "trad": "The snow is waiting for us! Hurry up, let's go!"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "Es sábado y nos vamos a la nieve,",
+      "ini": 16.0,
+      "fin": 19.62,
+      "palabras": [
+       {
+        "t": "Es",
+        "ini": 16.0,
+        "fin": 16.14
+       },
+       {
+        "t": "sábado",
+        "ini": 16.26,
+        "fin": 17.56
+       },
+       {
+        "t": "y",
+        "ini": 17.78,
+        "fin": 17.88
+       },
+       {
+        "t": "nos",
+        "ini": 17.96,
+        "fin": 18.16
+       },
+       {
+        "t": "vamos",
+        "ini": 18.24,
+        "fin": 18.66
+       },
+       {
+        "t": "a",
+        "ini": 18.74,
+        "fin": 18.86
+       },
+       {
+        "t": "la",
+        "ini": 18.94,
+        "fin": 19.06
+       },
+       {
+        "t": "nieve,",
+        "ini": 19.16,
+        "fin": 19.62
+       }
+      ],
+      "trad": "It's Saturday and we're going to the snow,"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "¡papá ya ha cargado el coche y está pitando abajo!",
+      "ini": 19.92,
+      "fin": 23.56,
+      "palabras": [
+       {
+        "t": "¡papá",
+        "ini": 19.92,
+        "fin": 20.34
+       },
+       {
+        "t": "ya",
+        "ini": 20.38,
+        "fin": 20.44
+       },
+       {
+        "t": "ha",
+        "ini": 20.46,
+        "fin": 20.5
+       },
+       {
+        "t": "cargado",
+        "ini": 20.52,
+        "fin": 20.96
+       },
+       {
+        "t": "el",
+        "ini": 21.0,
+        "fin": 21.06
+       },
+       {
+        "t": "coche",
+        "ini": 21.14,
+        "fin": 21.58
+       },
+       {
+        "t": "y",
+        "ini": 21.88,
+        "fin": 21.92
+       },
+       {
+        "t": "está",
+        "ini": 21.96,
+        "fin": 22.28
+       },
+       {
+        "t": "pitando",
+        "ini": 22.4,
+        "fin": 22.94
+       },
+       {
+        "t": "abajo!",
+        "ini": 22.98,
+        "fin": 23.56
+       }
+      ],
+      "trad": "Dad has already loaded the car and is honking down below!"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "Acabo de hacer bocadillos. Y ahora, a ver:",
+      "ini": 23.9,
+      "fin": 27.42,
+      "palabras": [
+       {
+        "t": "Acabo",
+        "ini": 23.9,
+        "fin": 24.52
+       },
+       {
+        "t": "de",
+        "ini": 24.6,
+        "fin": 24.8
+       },
+       {
+        "t": "hacer",
+        "ini": 24.84,
+        "fin": 25.5
+       },
+       {
+        "t": "bocadillos.",
+        "ini": 25.6,
+        "fin": 26.5
+       },
+       {
+        "t": "Y",
+        "ini": 26.54,
+        "fin": 26.58
+       },
+       {
+        "t": "ahora,",
+        "ini": 26.62,
+        "fin": 26.92
+       },
+       {
+        "t": "a",
+        "ini": 27.04,
+        "fin": 27.04
+       },
+       {
+        "t": "ver:",
+        "ini": 27.08,
+        "fin": 27.42
+       }
+      ],
+      "trad": "I've just made sandwiches. And now, let's see:"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "Niños, ¿estáis listos para salir?",
+      "ini": 28.02,
+      "fin": 31.2,
+      "palabras": [
+       {
+        "t": "Niños,",
+        "ini": 28.02,
+        "fin": 28.48
+       },
+       {
+        "t": "¿estáis",
+        "ini": 28.52,
+        "fin": 28.96
+       },
+       {
+        "t": "listos",
+        "ini": 29.02,
+        "fin": 29.5
+       },
+       {
+        "t": "para",
+        "ini": 29.76,
+        "fin": 30.1
+       },
+       {
+        "t": "salir?",
+        "ini": 30.22,
+        "fin": 31.2
+       }
+      ],
+      "trad": "Kids, are you ready to go?"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¿Ya habéis hecho las maletas?",
+      "ini": 31.94,
+      "fin": 35.12,
+      "palabras": [
+       {
+        "t": "¿Ya",
+        "ini": 31.94,
+        "fin": 32.14
+       },
+       {
+        "t": "habéis",
+        "ini": 32.22,
+        "fin": 32.92
+       },
+       {
+        "t": "hecho",
+        "ini": 32.96,
+        "fin": 33.4
+       },
+       {
+        "t": "las",
+        "ini": 33.9,
+        "fin": 34.12
+       },
+       {
+        "t": "maletas?",
+        "ini": 34.2,
+        "fin": 35.12
+       }
+      ],
+      "trad": "Have you packed the suitcases yet?"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¡Todavía no! ¡Todavía no!",
+      "ini": 36.37,
+      "fin": 39.18,
+      "palabras": [
+       {
+        "t": "¡Todavía",
+        "ini": 36.37,
+        "fin": 36.82
+       },
+       {
+        "t": "no!",
+        "ini": 36.92,
+        "fin": 37.22
+       },
+       {
+        "t": "¡Todavía",
+        "ini": 37.22,
+        "fin": 38.74
+       },
+       {
+        "t": "no!",
+        "ini": 38.88,
+        "fin": 39.18
+       }
+      ],
+      "trad": "Not yet! Not yet!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¡Acabamos de encontrar las bufandas y los gorros!",
+      "ini": 39.58,
+      "fin": 43.26,
+      "palabras": [
+       {
+        "t": "¡Acabamos",
+        "ini": 39.58,
+        "fin": 40.3
+       },
+       {
+        "t": "de",
+        "ini": 40.32,
+        "fin": 40.38
+       },
+       {
+        "t": "encontrar",
+        "ini": 40.44,
+        "fin": 41.24
+       },
+       {
+        "t": "las",
+        "ini": 41.34,
+        "fin": 41.52
+       },
+       {
+        "t": "bufandas",
+        "ini": 41.58,
+        "fin": 42.26
+       },
+       {
+        "t": "y",
+        "ini": 42.36,
+        "fin": 42.46
+       },
+       {
+        "t": "los",
+        "ini": 42.52,
+        "fin": 42.72
+       },
+       {
+        "t": "gorros!",
+        "ini": 42.78,
+        "fin": 43.26
+       }
+      ],
+      "trad": "We've just found the scarves and the hats!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¡La nieve nos espera! ¡Daos prisa, vámonos!",
+      "ini": 43.52,
+      "fin": 46.96,
+      "palabras": [
+       {
+        "t": "¡La",
+        "ini": 43.52,
+        "fin": 43.68
+       },
+       {
+        "t": "nieve",
+        "ini": 43.76,
+        "fin": 44.18
+       },
+       {
+        "t": "nos",
+        "ini": 44.24,
+        "fin": 44.5
+       },
+       {
+        "t": "espera!",
+        "ini": 44.56,
+        "fin": 45.14
+       },
+       {
+        "t": "¡Daos",
+        "ini": 45.46,
+        "fin": 45.7
+       },
+       {
+        "t": "prisa,",
+        "ini": 45.76,
+        "fin": 46.1
+       },
+       {
+        "t": "vámonos!",
+        "ini": 46.26,
+        "fin": 46.96
+       }
+      ],
+      "trad": "The snow is waiting for us! Hurry up, let's go!"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "¿Ya os habéis puesto las botas?",
+      "ini": 47.42,
+      "fin": 50.38,
+      "palabras": [
+       {
+        "t": "¿Ya",
+        "ini": 47.42,
+        "fin": 47.54
+       },
+       {
+        "t": "os",
+        "ini": 47.58,
+        "fin": 47.7
+       },
+       {
+        "t": "habéis",
+        "ini": 47.76,
+        "fin": 48.66
+       },
+       {
+        "t": "puesto",
+        "ini": 48.92,
+        "fin": 49.38
+       },
+       {
+        "t": "las",
+        "ini": 49.44,
+        "fin": 49.62
+       },
+       {
+        "t": "botas?",
+        "ini": 49.7,
+        "fin": 50.38
+       }
+      ],
+      "trad": "Have you put on your boots yet?"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "¡Sí! ¡Ya nos las hemos puesto!",
+      "ini": 51.51,
+      "fin": 54.58,
+      "palabras": [
+       {
+        "t": "¡Sí!",
+        "ini": 51.51,
+        "fin": 51.96
+       },
+       {
+        "t": "¡Ya",
+        "ini": 51.96,
+        "fin": 53.04
+       },
+       {
+        "t": "nos",
+        "ini": 53.1,
+        "fin": 53.34
+       },
+       {
+        "t": "las",
+        "ini": 53.38,
+        "fin": 53.6
+       },
+       {
+        "t": "hemos",
+        "ini": 53.64,
+        "fin": 54.04
+       },
+       {
+        "t": "puesto!",
+        "ini": 54.12,
+        "fin": 54.58
+       }
+      ],
+      "trad": "Yes! We've already put them on!"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "¿Ya habéis encontrado el trineo?",
+      "ini": 54.58,
+      "fin": 58.0,
+      "palabras": [
+       {
+        "t": "¿Ya",
+        "ini": 54.58,
+        "fin": 55.46
+       },
+       {
+        "t": "habéis",
+        "ini": 55.46,
+        "fin": 56.02
+       },
+       {
+        "t": "encontrado",
+        "ini": 56.1,
+        "fin": 57.0
+       },
+       {
+        "t": "el",
+        "ini": 57.12,
+        "fin": 57.22
+       },
+       {
+        "t": "trineo?",
+        "ini": 57.3,
+        "fin": 58.0
+       }
+      ],
+      "trad": "Have you found the sled yet?"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "¡Todavía no! ¡No está en el garaje!",
+      "ini": 59.95,
+      "fin": 63.0,
+      "palabras": [
+       {
+        "t": "¡Todavía",
+        "ini": 59.95,
+        "fin": 60.4
+       },
+       {
+        "t": "no!",
+        "ini": 60.48,
+        "fin": 60.74
+       },
+       {
+        "t": "¡No",
+        "ini": 60.8,
+        "fin": 61.54
+       },
+       {
+        "t": "está",
+        "ini": 61.58,
+        "fin": 61.84
+       },
+       {
+        "t": "en",
+        "ini": 61.88,
+        "fin": 61.98
+       },
+       {
+        "t": "el",
+        "ini": 62.04,
+        "fin": 62.16
+       },
+       {
+        "t": "garaje!",
+        "ini": 62.22,
+        "fin": 63.0
+       }
+      ],
+      "trad": "Not yet! It's not in the garage!"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "¿Alguien ha visto al perro?",
+      "ini": 63.02,
+      "fin": 65.86,
+      "palabras": [
+       {
+        "t": "¿Alguien",
+        "ini": 63.02,
+        "fin": 64.02
+       },
+       {
+        "t": "ha",
+        "ini": 64.7,
+        "fin": 64.88
+       },
+       {
+        "t": "visto",
+        "ini": 64.92,
+        "fin": 65.22
+       },
+       {
+        "t": "al",
+        "ini": 65.24,
+        "fin": 65.34
+       },
+       {
+        "t": "perro?",
+        "ini": 65.44,
+        "fin": 65.86
+       }
+      ],
+      "trad": "Has anyone seen the dog?"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "¡No! ¡Nadie lo ha visto!",
+      "ini": 67.23,
+      "fin": 69.8,
+      "palabras": [
+       {
+        "t": "¡No!",
+        "ini": 67.23,
+        "fin": 67.68
+       },
+       {
+        "t": "¡Nadie",
+        "ini": 67.68,
+        "fin": 69.04
+       },
+       {
+        "t": "lo",
+        "ini": 69.08,
+        "fin": 69.18
+       },
+       {
+        "t": "ha",
+        "ini": 69.2,
+        "fin": 69.3
+       },
+       {
+        "t": "visto!",
+        "ini": 69.36,
+        "fin": 69.8
+       }
+      ],
+      "trad": "No! Nobody has seen him!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¿Ya habéis hecho las maletas?",
+      "ini": 71.07,
+      "fin": 74.46,
+      "palabras": [
+       {
+        "t": "¿Ya",
+        "ini": 71.07,
+        "fin": 71.52
+       },
+       {
+        "t": "habéis",
+        "ini": 71.56,
+        "fin": 72.28
+       },
+       {
+        "t": "hecho",
+        "ini": 72.34,
+        "fin": 72.76
+       },
+       {
+        "t": "las",
+        "ini": 73.26,
+        "fin": 73.48
+       },
+       {
+        "t": "maletas?",
+        "ini": 73.54,
+        "fin": 74.46
+       }
+      ],
+      "trad": "Have you packed the suitcases yet?"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¡Todavía no! ¡Todavía no!",
+      "ini": 75.69,
+      "fin": 78.44,
+      "palabras": [
+       {
+        "t": "¡Todavía",
+        "ini": 75.69,
+        "fin": 76.14
+       },
+       {
+        "t": "no!",
+        "ini": 76.26,
+        "fin": 76.46
+       },
+       {
+        "t": "¡Todavía",
+        "ini": 76.58,
+        "fin": 78.1
+       },
+       {
+        "t": "no!",
+        "ini": 78.22,
+        "fin": 78.44
+       }
+      ],
+      "trad": "Not yet! Not yet!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¡Acabamos de encontrar las bufandas y los gorros!",
+      "ini": 78.92,
+      "fin": 82.6,
+      "palabras": [
+       {
+        "t": "¡Acabamos",
+        "ini": 78.92,
+        "fin": 79.64
+       },
+       {
+        "t": "de",
+        "ini": 79.68,
+        "fin": 79.76
+       },
+       {
+        "t": "encontrar",
+        "ini": 79.78,
+        "fin": 80.54
+       },
+       {
+        "t": "las",
+        "ini": 80.64,
+        "fin": 80.86
+       },
+       {
+        "t": "bufandas",
+        "ini": 80.92,
+        "fin": 81.62
+       },
+       {
+        "t": "y",
+        "ini": 81.68,
+        "fin": 81.8
+       },
+       {
+        "t": "los",
+        "ini": 81.88,
+        "fin": 82.06
+       },
+       {
+        "t": "gorros!",
+        "ini": 82.12,
+        "fin": 82.6
+       }
+      ],
+      "trad": "We've just found the scarves and the hats!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¡La nieve nos espera! ¡Daos prisa, vámonos!",
+      "ini": 82.66,
+      "fin": 86.32,
+      "palabras": [
+       {
+        "t": "¡La",
+        "ini": 82.66,
+        "fin": 83.04
+       },
+       {
+        "t": "nieve",
+        "ini": 83.12,
+        "fin": 83.54
+       },
+       {
+        "t": "nos",
+        "ini": 83.6,
+        "fin": 83.84
+       },
+       {
+        "t": "espera!",
+        "ini": 83.88,
+        "fin": 84.52
+       },
+       {
+        "t": "¡Daos",
+        "ini": 84.82,
+        "fin": 85.04
+       },
+       {
+        "t": "prisa,",
+        "ini": 85.1,
+        "fin": 85.46
+       },
+       {
+        "t": "vámonos!",
+        "ini": 85.6,
+        "fin": 86.32
+       }
+      ],
+      "trad": "The snow is waiting for us! Hurry up, let's go!"
+     },
+     {
+      "seccion": "Bridge (a cappella)",
+      "texto": "¡Ya! ¡Ya lo he hecho!",
+      "ini": 86.38,
+      "fin": 90.46,
+      "palabras": [
+       {
+        "t": "¡Ya!",
+        "ini": 86.38,
+        "fin": 87.42
+       },
+       {
+        "t": "¡Ya",
+        "ini": 87.46,
+        "fin": 89.24
+       },
+       {
+        "t": "lo",
+        "ini": 89.3,
+        "fin": 89.4
+       },
+       {
+        "t": "he",
+        "ini": 89.48,
+        "fin": 89.66
+       },
+       {
+        "t": "hecho!",
+        "ini": 89.78,
+        "fin": 90.46
+       }
+      ],
+      "trad": "Already! I've already done it!"
+     },
+     {
+      "seccion": "Bridge (a cappella)",
+      "texto": "¡Acabo de! ¡Acabo de hacerlo!",
+      "ini": 90.46,
+      "fin": 94.58,
+      "palabras": [
+       {
+        "t": "¡Acabo",
+        "ini": 90.46,
+        "fin": 91.92
+       },
+       {
+        "t": "de!",
+        "ini": 91.98,
+        "fin": 92.24
+       },
+       {
+        "t": "¡Acabo",
+        "ini": 92.26,
+        "fin": 93.4
+       },
+       {
+        "t": "de",
+        "ini": 93.44,
+        "fin": 93.52
+       },
+       {
+        "t": "hacerlo!",
+        "ini": 93.54,
+        "fin": 94.58
+       }
+      ],
+      "trad": "I've just! I've just done it!"
+     },
+     {
+      "seccion": "Bridge (a cappella)",
+      "texto": "¡Todavía no! ¡Todavía no lo he hecho!",
+      "ini": 97.03,
+      "fin": 102.28,
+      "palabras": [
+       {
+        "t": "¡Todavía",
+        "ini": 97.03,
+        "fin": 97.48
+       },
+       {
+        "t": "no!",
+        "ini": 97.58,
+        "fin": 98.04
+       },
+       {
+        "t": "¡Todavía",
+        "ini": 98.06,
+        "fin": 100.28
+       },
+       {
+        "t": "no",
+        "ini": 100.8,
+        "fin": 101.0
+       },
+       {
+        "t": "lo",
+        "ini": 101.08,
+        "fin": 101.2
+       },
+       {
+        "t": "he",
+        "ini": 101.24,
+        "fin": 101.42
+       },
+       {
+        "t": "hecho!",
+        "ini": 101.6,
+        "fin": 102.28
+       }
+      ],
+      "trad": "Not yet! I haven't done it yet!"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "Hemos mirado en la cocina, debajo de las camas,",
+      "ini": 110.44,
+      "fin": 114.08,
+      "palabras": [
+       {
+        "t": "Hemos",
+        "ini": 110.44,
+        "fin": 110.84
+       },
+       {
+        "t": "mirado",
+        "ini": 110.92,
+        "fin": 111.3
+       },
+       {
+        "t": "en",
+        "ini": 111.32,
+        "fin": 111.36
+       },
+       {
+        "t": "la",
+        "ini": 111.4,
+        "fin": 111.46
+       },
+       {
+        "t": "cocina,",
+        "ini": 111.5,
+        "fin": 112.02
+       },
+       {
+        "t": "debajo",
+        "ini": 112.4,
+        "fin": 113.06
+       },
+       {
+        "t": "de",
+        "ini": 113.14,
+        "fin": 113.3
+       },
+       {
+        "t": "las",
+        "ini": 113.36,
+        "fin": 113.54
+       },
+       {
+        "t": "camas,",
+        "ini": 113.62,
+        "fin": 114.08
+       }
+      ],
+      "trad": "We've looked in the kitchen, under the beds,"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "corremos al coche y acabamos de abrir la puerta…",
+      "ini": 114.36,
+      "fin": 117.96,
+      "palabras": [
+       {
+        "t": "corremos",
+        "ini": 114.36,
+        "fin": 115.3
+       },
+       {
+        "t": "al",
+        "ini": 115.36,
+        "fin": 115.48
+       },
+       {
+        "t": "coche",
+        "ini": 115.58,
+        "fin": 115.94
+       },
+       {
+        "t": "y",
+        "ini": 116.0,
+        "fin": 116.08
+       },
+       {
+        "t": "acabamos",
+        "ini": 116.14,
+        "fin": 116.9
+       },
+       {
+        "t": "de",
+        "ini": 116.94,
+        "fin": 116.98
+       },
+       {
+        "t": "abrir",
+        "ini": 117.02,
+        "fin": 117.28
+       },
+       {
+        "t": "la",
+        "ini": 117.32,
+        "fin": 117.42
+       },
+       {
+        "t": "puerta…",
+        "ini": 117.54,
+        "fin": 117.96
+       }
+      ],
+      "trad": "we run to the car and we've just opened the door…"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "¡y el perro está en el trineo, con gafas de sol!",
+      "ini": 117.98,
+      "fin": 121.46,
+      "palabras": [
+       {
+        "t": "¡y",
+        "ini": 117.98,
+        "fin": 118.32
+       },
+       {
+        "t": "el",
+        "ini": 118.36,
+        "fin": 118.44
+       },
+       {
+        "t": "perro",
+        "ini": 118.54,
+        "fin": 118.82
+       },
+       {
+        "t": "está",
+        "ini": 118.86,
+        "fin": 119.14
+       },
+       {
+        "t": "en",
+        "ini": 119.18,
+        "fin": 119.26
+       },
+       {
+        "t": "el",
+        "ini": 119.28,
+        "fin": 119.36
+       },
+       {
+        "t": "trineo,",
+        "ini": 119.4,
+        "fin": 119.88
+       },
+       {
+        "t": "con",
+        "ini": 120.26,
+        "fin": 120.44
+       },
+       {
+        "t": "gafas",
+        "ini": 120.5,
+        "fin": 120.92
+       },
+       {
+        "t": "de",
+        "ini": 120.98,
+        "fin": 121.1
+       },
+       {
+        "t": "sol!",
+        "ini": 121.22,
+        "fin": 121.46
+       }
+      ],
+      "trad": "And the dog is on the sled, wearing sunglasses!"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "¡Guau! ¡Ya ha metido su pelota, y está listo!",
+      "ini": 121.68,
+      "fin": 125.5,
+      "palabras": [
+       {
+        "t": "¡Guau!",
+        "ini": 121.68,
+        "fin": 122.04
+       },
+       {
+        "t": "¡Ya",
+        "ini": 122.2,
+        "fin": 122.28
+       },
+       {
+        "t": "ha",
+        "ini": 122.28,
+        "fin": 122.3
+       },
+       {
+        "t": "metido",
+        "ini": 122.34,
+        "fin": 122.82
+       },
+       {
+        "t": "su",
+        "ini": 122.94,
+        "fin": 123.08
+       },
+       {
+        "t": "pelota,",
+        "ini": 123.2,
+        "fin": 123.88
+       },
+       {
+        "t": "y",
+        "ini": 124.4,
+        "fin": 124.46
+       },
+       {
+        "t": "está",
+        "ini": 124.5,
+        "fin": 124.86
+       },
+       {
+        "t": "listo!",
+        "ini": 124.92,
+        "fin": 125.5
+       }
+      ],
+      "trad": "Woof! He's already put his ball in, and he's ready!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "¿Ya habéis hecho las maletas?",
+      "ini": 125.54,
+      "fin": 129.54,
+      "palabras": [
+       {
+        "t": "¿Ya",
+        "ini": 125.54,
+        "fin": 126.6
+       },
+       {
+        "t": "habéis",
+        "ini": 126.6,
+        "fin": 127.36
+       },
+       {
+        "t": "hecho",
+        "ini": 127.42,
+        "fin": 127.84
+       },
+       {
+        "t": "las",
+        "ini": 128.34,
+        "fin": 128.56
+       },
+       {
+        "t": "maletas?",
+        "ini": 128.64,
+        "fin": 129.54
+       }
+      ],
+      "trad": "Have you packed the suitcases yet?"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "¡Todavía no! ¡Todavía no!",
+      "ini": 130.75,
+      "fin": 133.62,
+      "palabras": [
+       {
+        "t": "¡Todavía",
+        "ini": 130.75,
+        "fin": 131.2
+       },
+       {
+        "t": "no!",
+        "ini": 131.34,
+        "fin": 131.62
+       },
+       {
+        "t": "¡Todavía",
+        "ini": 131.62,
+        "fin": 133.18
+       },
+       {
+        "t": "no!",
+        "ini": 133.32,
+        "fin": 133.62
+       }
+      ],
+      "trad": "Not yet! Not yet!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "¡Acabamos de encontrar las bufandas y los gorros!",
+      "ini": 133.62,
+      "fin": 137.72,
+      "palabras": [
+       {
+        "t": "¡Acabamos",
+        "ini": 133.62,
+        "fin": 134.72
+       },
+       {
+        "t": "de",
+        "ini": 134.76,
+        "fin": 134.82
+       },
+       {
+        "t": "encontrar",
+        "ini": 134.86,
+        "fin": 135.62
+       },
+       {
+        "t": "las",
+        "ini": 135.78,
+        "fin": 135.94
+       },
+       {
+        "t": "bufandas",
+        "ini": 136.02,
+        "fin": 136.7
+       },
+       {
+        "t": "y",
+        "ini": 136.78,
+        "fin": 136.88
+       },
+       {
+        "t": "los",
+        "ini": 136.96,
+        "fin": 137.14
+       },
+       {
+        "t": "gorros!",
+        "ini": 137.24,
+        "fin": 137.72
+       }
+      ],
+      "trad": "We've just found the scarves and the hats!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "¡La nieve nos espera! ¡Daos prisa, vámonos!",
+      "ini": 137.74,
+      "fin": 141.38,
+      "palabras": [
+       {
+        "t": "¡La",
+        "ini": 137.74,
+        "fin": 138.12
+       },
+       {
+        "t": "nieve",
+        "ini": 138.22,
+        "fin": 138.62
+       },
+       {
+        "t": "nos",
+        "ini": 138.72,
+        "fin": 138.92
+       },
+       {
+        "t": "espera!",
+        "ini": 139.0,
+        "fin": 139.6
+       },
+       {
+        "t": "¡Daos",
+        "ini": 139.88,
+        "fin": 140.12
+       },
+       {
+        "t": "prisa,",
+        "ini": 140.16,
+        "fin": 140.56
+       },
+       {
+        "t": "vámonos!",
+        "ini": 140.68,
+        "fin": 141.38
+       }
+      ],
+      "trad": "The snow is waiting for us! Hurry up, let's go!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "¿Ya habéis hecho las maletas?",
+      "ini": 141.38,
+      "fin": 145.3,
+      "palabras": [
+       {
+        "t": "¿Ya",
+        "ini": 141.38,
+        "fin": 142.34
+       },
+       {
+        "t": "habéis",
+        "ini": 142.38,
+        "fin": 143.06
+       },
+       {
+        "t": "hecho",
+        "ini": 143.16,
+        "fin": 143.56
+       },
+       {
+        "t": "las",
+        "ini": 144.08,
+        "fin": 144.3
+       },
+       {
+        "t": "maletas?",
+        "ini": 144.38,
+        "fin": 145.3
+       }
+      ],
+      "trad": "Have you packed the suitcases yet?"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "¡Todavía no! ¡Todavía no!",
+      "ini": 146.51,
+      "fin": 149.36,
+      "palabras": [
+       {
+        "t": "¡Todavía",
+        "ini": 146.51,
+        "fin": 146.96
+       },
+       {
+        "t": "no!",
+        "ini": 147.08,
+        "fin": 147.38
+       },
+       {
+        "t": "¡Todavía",
+        "ini": 147.38,
+        "fin": 148.9
+       },
+       {
+        "t": "no!",
+        "ini": 149.04,
+        "fin": 149.36
+       }
+      ],
+      "trad": "Not yet! Not yet!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "¡Acabamos de encontrar las bufandas y los gorros!",
+      "ini": 149.74,
+      "fin": 153.48,
+      "palabras": [
+       {
+        "t": "¡Acabamos",
+        "ini": 149.74,
+        "fin": 150.46
+       },
+       {
+        "t": "de",
+        "ini": 150.5,
+        "fin": 150.56
+       },
+       {
+        "t": "encontrar",
+        "ini": 150.6,
+        "fin": 151.4
+       },
+       {
+        "t": "las",
+        "ini": 151.5,
+        "fin": 151.7
+       },
+       {
+        "t": "bufandas",
+        "ini": 151.76,
+        "fin": 152.44
+       },
+       {
+        "t": "y",
+        "ini": 152.5,
+        "fin": 152.64
+       },
+       {
+        "t": "los",
+        "ini": 152.7,
+        "fin": 152.88
+       },
+       {
+        "t": "gorros!",
+        "ini": 152.96,
+        "fin": 153.48
+       }
+      ],
+      "trad": "We've just found the scarves and the hats!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "¡La nieve nos espera! ¡Daos prisa, vámonos!",
+      "ini": 153.68,
+      "fin": 157.14,
+      "palabras": [
+       {
+        "t": "¡La",
+        "ini": 153.68,
+        "fin": 153.86
+       },
+       {
+        "t": "nieve",
+        "ini": 153.94,
+        "fin": 154.36
+       },
+       {
+        "t": "nos",
+        "ini": 154.46,
+        "fin": 154.66
+       },
+       {
+        "t": "espera!",
+        "ini": 154.76,
+        "fin": 155.3
+       },
+       {
+        "t": "¡Daos",
+        "ini": 155.62,
+        "fin": 155.86
+       },
+       {
+        "t": "prisa,",
+        "ini": 155.94,
+        "fin": 156.28
+       },
+       {
+        "t": "vámonos!",
+        "ini": 156.42,
+        "fin": 157.14
+       }
+      ],
+      "trad": "The snow is waiting for us! Hurry up, let's go!"
+     },
+     {
+      "seccion": "Outro",
+      "texto": "¿Estamos todos en el coche? ¡Sí! ¡Nieve, allá vamos!",
+      "ini": 157.66,
+      "fin": 161.82,
+      "palabras": [
+       {
+        "t": "¿Estamos",
+        "ini": 157.66,
+        "fin": 158.1
+       },
+       {
+        "t": "todos",
+        "ini": 158.16,
+        "fin": 158.36
+       },
+       {
+        "t": "en",
+        "ini": 158.42,
+        "fin": 158.48
+       },
+       {
+        "t": "el",
+        "ini": 158.52,
+        "fin": 158.6
+       },
+       {
+        "t": "coche?",
+        "ini": 158.62,
+        "fin": 158.88
+       },
+       {
+        "t": "¡Sí!",
+        "ini": 158.88,
+        "fin": 159.58
+       },
+       {
+        "t": "¡Nieve,",
+        "ini": 159.78,
+        "fin": 160.32
+       },
+       {
+        "t": "allá",
+        "ini": 160.62,
+        "fin": 161.0
+       },
+       {
+        "t": "vamos!",
+        "ini": 161.06,
+        "fin": 161.82
+       }
+      ],
+      "trad": "Are we all in the car? Yes! Snow, here we come!"
+     }
+    ],
+    "duracion": 165.19
+   },
+   "preguntas": [
+    {
+     "en": "Where is the family going?",
+     "en_op": [
+      "To the snow",
+      "To the beach",
+      "To school"
+     ],
+     "es": "¿Adónde va la familia?",
+     "es_op": [
+      "A la nieve",
+      "A la playa",
+      "Al cole"
+     ]
+    },
+    {
+     "en": "Where was the dog?",
+     "en_op": [
+      "On the sled, in the car",
+      "In the garage",
+      "Under the bed"
+     ],
+     "es": "¿Dónde estaba el perro?",
+     "es_op": [
+      "En el trineo, en el coche",
+      "En el garaje",
+      "Debajo de la cama"
+     ]
+    },
+    {
+     "en": "Complete: «Have you packed your bags ___?»",
+     "en_op": [
+      "yet",
+      "ago",
+      "now"
+     ],
+     "es": "Completa: «¿___ habéis hecho las maletas?»",
+     "es_op": [
+      "Ya",
+      "Hace",
+      "Ahora mismo no"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "31-que-es-adivina",
+   "titulo_en": "What Is It? Guess!",
+   "titulo_es": "¿Qué es? ¡Adivina!",
+   "ensena_en": "relative clauses with who, that and where (an animal that lives in the trees, a person who brings letters, a place where it's always winter), and how Spanish uses «que» for both people and things, inside a riddle game on a train to Grandma's house",
+   "ensena_es": "las oraciones de relativo con que y donde (un animal que vive en los árboles, una persona que trae cartas, un sitio donde siempre es invierno): en inglés es who para personas, that para cosas y where para sitios, y en español «que» vale para las dos primeras, en un juego de adivinanzas en el tren a casa de la abuela",
+   "en": {
+    "lineas": [
+     {
+      "seccion": "Intro",
+      "texto": "All aboard! Next stop: Grandma's house! Who wants to play a game?",
+      "ini": 2.7,
+      "fin": 8.68,
+      "palabras": [
+       {
+        "t": "All",
+        "ini": 2.7,
+        "fin": 2.84
+       },
+       {
+        "t": "aboard!",
+        "ini": 2.9,
+        "fin": 3.4
+       },
+       {
+        "t": "Next",
+        "ini": 4.24,
+        "fin": 4.46
+       },
+       {
+        "t": "stop:",
+        "ini": 4.56,
+        "fin": 4.86
+       },
+       {
+        "t": "Grandma's",
+        "ini": 5.08,
+        "fin": 5.58
+       },
+       {
+        "t": "house!",
+        "ini": 5.64,
+        "fin": 6.14
+       },
+       {
+        "t": "Who",
+        "ini": 7.28,
+        "fin": 7.4
+       },
+       {
+        "t": "wants",
+        "ini": 7.46,
+        "fin": 7.68
+       },
+       {
+        "t": "to",
+        "ini": 7.7,
+        "fin": 7.78
+       },
+       {
+        "t": "play",
+        "ini": 7.84,
+        "fin": 8.1
+       },
+       {
+        "t": "a",
+        "ini": 8.14,
+        "fin": 8.22
+       },
+       {
+        "t": "game?",
+        "ini": 8.32,
+        "fin": 8.68
+       }
+      ],
+      "trad": "¡Todos a bordo! ¡Próxima parada: casa de la abuela! ¿Quién quiere jugar a un juego?"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "It's raining on the window, and we're riding to Grandma's,",
+      "ini": 9.48,
+      "fin": 13.68,
+      "palabras": [
+       {
+        "t": "It's",
+        "ini": 9.48,
+        "fin": 9.68
+       },
+       {
+        "t": "raining",
+        "ini": 9.74,
+        "fin": 10.16
+       },
+       {
+        "t": "on",
+        "ini": 10.24,
+        "fin": 10.42
+       },
+       {
+        "t": "the",
+        "ini": 10.48,
+        "fin": 10.64
+       },
+       {
+        "t": "window,",
+        "ini": 10.74,
+        "fin": 11.28
+       },
+       {
+        "t": "and",
+        "ini": 11.48,
+        "fin": 11.64
+       },
+       {
+        "t": "we're",
+        "ini": 11.74,
+        "fin": 11.94
+       },
+       {
+        "t": "riding",
+        "ini": 12.04,
+        "fin": 12.64
+       },
+       {
+        "t": "to",
+        "ini": 12.72,
+        "fin": 12.86
+       },
+       {
+        "t": "Grandma's,",
+        "ini": 12.98,
+        "fin": 13.68
+       }
+      ],
+      "trad": "Está lloviendo en la ventana, y vamos a casa de la abuela,"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "and Dad says: «Here's a riddle! Listen carefully!»",
+      "ini": 14.04,
+      "fin": 17.7,
+      "palabras": [
+       {
+        "t": "and",
+        "ini": 14.04,
+        "fin": 14.2
+       },
+       {
+        "t": "Dad",
+        "ini": 14.28,
+        "fin": 14.5
+       },
+       {
+        "t": "says:",
+        "ini": 14.58,
+        "fin": 14.8
+       },
+       {
+        "t": "«Here's",
+        "ini": 14.86,
+        "fin": 15.16
+       },
+       {
+        "t": "a",
+        "ini": 15.2,
+        "fin": 15.26
+       },
+       {
+        "t": "riddle!",
+        "ini": 15.36,
+        "fin": 15.76
+       },
+       {
+        "t": "Listen",
+        "ini": 15.88,
+        "fin": 16.42
+       },
+       {
+        "t": "carefully!»",
+        "ini": 16.58,
+        "fin": 17.7
+       }
+      ],
+      "trad": "y papá dice: «¡Aquí va una adivinanza! ¡Escuchad con atención!»"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "«It's an animal that lives up in the trees,»",
+      "ini": 17.8,
+      "fin": 21.7,
+      "palabras": [
+       {
+        "t": "«It's",
+        "ini": 17.8,
+        "fin": 18.58
+       },
+       {
+        "t": "an",
+        "ini": 18.66,
+        "fin": 18.78
+       },
+       {
+        "t": "animal",
+        "ini": 18.96,
+        "fin": 19.52
+       },
+       {
+        "t": "that",
+        "ini": 19.62,
+        "fin": 19.8
+       },
+       {
+        "t": "lives",
+        "ini": 19.88,
+        "fin": 20.18
+       },
+       {
+        "t": "up",
+        "ini": 20.26,
+        "fin": 20.44
+       },
+       {
+        "t": "in",
+        "ini": 20.52,
+        "fin": 20.68
+       },
+       {
+        "t": "the",
+        "ini": 20.76,
+        "fin": 21.0
+       },
+       {
+        "t": "trees,»",
+        "ini": 21.12,
+        "fin": 21.7
+       }
+      ],
+      "trad": "«Es un animal que vive en lo alto de los árboles,»"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "«an animal that sleeps almost all day,»",
+      "ini": 22.89,
+      "fin": 26.12,
+      "palabras": [
+       {
+        "t": "«an",
+        "ini": 22.89,
+        "fin": 23.34
+       },
+       {
+        "t": "animal",
+        "ini": 23.52,
+        "fin": 24.1
+       },
+       {
+        "t": "that",
+        "ini": 24.18,
+        "fin": 24.34
+       },
+       {
+        "t": "sleeps",
+        "ini": 24.42,
+        "fin": 24.72
+       },
+       {
+        "t": "almost",
+        "ini": 24.8,
+        "fin": 25.32
+       },
+       {
+        "t": "all",
+        "ini": 25.4,
+        "fin": 25.64
+       },
+       {
+        "t": "day,»",
+        "ini": 25.74,
+        "fin": 26.12
+       }
+      ],
+      "trad": "«un animal que duerme casi todo el día,»"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "«it moves so slowly that its fur turns green!»",
+      "ini": 27.72,
+      "fin": 31.86,
+      "palabras": [
+       {
+        "t": "«it",
+        "ini": 27.72,
+        "fin": 27.92
+       },
+       {
+        "t": "moves",
+        "ini": 28.04,
+        "fin": 28.38
+       },
+       {
+        "t": "so",
+        "ini": 28.46,
+        "fin": 28.66
+       },
+       {
+        "t": "slowly",
+        "ini": 28.84,
+        "fin": 29.66
+       },
+       {
+        "t": "that",
+        "ini": 29.78,
+        "fin": 30.0
+       },
+       {
+        "t": "its",
+        "ini": 30.06,
+        "fin": 30.24
+       },
+       {
+        "t": "fur",
+        "ini": 30.32,
+        "fin": 30.72
+       },
+       {
+        "t": "turns",
+        "ini": 30.86,
+        "fin": 31.36
+       },
+       {
+        "t": "green!»",
+        "ini": 31.42,
+        "fin": 31.86
+       }
+      ],
+      "trad": "«¡se mueve tan despacio que su pelaje se vuelve verde!»"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "«What is it?»",
+      "ini": 34.66,
+      "fin": 35.4,
+      "palabras": [
+       {
+        "t": "«What",
+        "ini": 34.66,
+        "fin": 34.84
+       },
+       {
+        "t": "is",
+        "ini": 34.94,
+        "fin": 35.12
+       },
+       {
+        "t": "it?»",
+        "ini": 35.2,
+        "fin": 35.4
+       }
+      ],
+      "trad": "«¿Qué es?»"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "Can you guess what it is?",
+      "ini": 37.72,
+      "fin": 39.82,
+      "palabras": [
+       {
+        "t": "Can",
+        "ini": 37.72,
+        "fin": 38.0
+       },
+       {
+        "t": "you",
+        "ini": 38.08,
+        "fin": 38.2
+       },
+       {
+        "t": "guess",
+        "ini": 38.32,
+        "fin": 38.76
+       },
+       {
+        "t": "what",
+        "ini": 38.9,
+        "fin": 39.16
+       },
+       {
+        "t": "it",
+        "ini": 39.24,
+        "fin": 39.34
+       },
+       {
+        "t": "is?",
+        "ini": 39.42,
+        "fin": 39.82
+       }
+      ],
+      "trad": "¿Puedes adivinar qué es?"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "It's an animal that… a person who…",
+      "ini": 41.22,
+      "fin": 45.28,
+      "palabras": [
+       {
+        "t": "It's",
+        "ini": 41.22,
+        "fin": 41.44
+       },
+       {
+        "t": "an",
+        "ini": 41.5,
+        "fin": 41.66
+       },
+       {
+        "t": "animal",
+        "ini": 41.82,
+        "fin": 43.04
+       },
+       {
+        "t": "that…",
+        "ini": 43.18,
+        "fin": 43.44
+       },
+       {
+        "t": "a",
+        "ini": 43.76,
+        "fin": 43.86
+       },
+       {
+        "t": "person",
+        "ini": 44.0,
+        "fin": 44.76
+       },
+       {
+        "t": "who…",
+        "ini": 44.86,
+        "fin": 45.28
+       }
+      ],
+      "trad": "Es un animal que… una persona que…"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "It's a place where… a thing that…",
+      "ini": 46.92,
+      "fin": 50.66,
+      "palabras": [
+       {
+        "t": "It's",
+        "ini": 46.92,
+        "fin": 47.14
+       },
+       {
+        "t": "a",
+        "ini": 47.18,
+        "fin": 47.28
+       },
+       {
+        "t": "place",
+        "ini": 47.4,
+        "fin": 47.92
+       },
+       {
+        "t": "where…",
+        "ini": 48.02,
+        "fin": 48.48
+       },
+       {
+        "t": "a",
+        "ini": 49.5,
+        "fin": 49.56
+       },
+       {
+        "t": "thing",
+        "ini": 49.7,
+        "fin": 50.24
+       },
+       {
+        "t": "that…",
+        "ini": 50.34,
+        "fin": 50.66
+       }
+      ],
+      "trad": "Es un lugar donde… una cosa que…"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "Guess it, guess it, jump on the train!",
+      "ini": 50.88,
+      "fin": 54.72,
+      "palabras": [
+       {
+        "t": "Guess",
+        "ini": 50.88,
+        "fin": 51.28
+       },
+       {
+        "t": "it,",
+        "ini": 51.36,
+        "fin": 51.52
+       },
+       {
+        "t": "guess",
+        "ini": 52.02,
+        "fin": 52.42
+       },
+       {
+        "t": "it,",
+        "ini": 52.52,
+        "fin": 52.68
+       },
+       {
+        "t": "jump",
+        "ini": 53.16,
+        "fin": 53.58
+       },
+       {
+        "t": "on",
+        "ini": 53.68,
+        "fin": 53.84
+       },
+       {
+        "t": "the",
+        "ini": 53.9,
+        "fin": 54.0
+       },
+       {
+        "t": "train!",
+        "ini": 54.1,
+        "fin": 54.72
+       }
+      ],
+      "trad": "¡Adivina, adivina, sube al tren!"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "«A sloth!» says my sister. «Now it's my turn!»",
+      "ini": 54.72,
+      "fin": 58.42,
+      "palabras": [
+       {
+        "t": "«A",
+        "ini": 54.72,
+        "fin": 55.26
+       },
+       {
+        "t": "sloth!»",
+        "ini": 55.4,
+        "fin": 55.72
+       },
+       {
+        "t": "says",
+        "ini": 56.0,
+        "fin": 56.24
+       },
+       {
+        "t": "my",
+        "ini": 56.3,
+        "fin": 56.44
+       },
+       {
+        "t": "sister.",
+        "ini": 56.56,
+        "fin": 57.02
+       },
+       {
+        "t": "«Now",
+        "ini": 57.14,
+        "fin": 57.42
+       },
+       {
+        "t": "it's",
+        "ini": 57.48,
+        "fin": 57.68
+       },
+       {
+        "t": "my",
+        "ini": 57.74,
+        "fin": 57.92
+       },
+       {
+        "t": "turn!»",
+        "ini": 58.0,
+        "fin": 58.42
+       }
+      ],
+      "trad": "«¡Un perezoso!» dice mi hermana. «¡Ahora me toca a mí!»"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "«It's a person who brings letters to your door,»",
+      "ini": 58.44,
+      "fin": 63.64,
+      "palabras": [
+       {
+        "t": "«It's",
+        "ini": 58.44,
+        "fin": 59.72
+       },
+       {
+        "t": "a",
+        "ini": 59.76,
+        "fin": 59.86
+       },
+       {
+        "t": "person",
+        "ini": 60.0,
+        "fin": 60.5
+       },
+       {
+        "t": "who",
+        "ini": 60.58,
+        "fin": 60.72
+       },
+       {
+        "t": "brings",
+        "ini": 60.84,
+        "fin": 61.1
+       },
+       {
+        "t": "letters",
+        "ini": 61.18,
+        "fin": 61.72
+       },
+       {
+        "t": "to",
+        "ini": 62.3,
+        "fin": 62.64
+       },
+       {
+        "t": "your",
+        "ini": 62.76,
+        "fin": 63.04
+       },
+       {
+        "t": "door,»",
+        "ini": 63.14,
+        "fin": 63.64
+       }
+      ],
+      "trad": "«Es una persona que trae cartas a tu puerta,»"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "«and who rings the bell with a big smile!»",
+      "ini": 64.3,
+      "fin": 67.34,
+      "palabras": [
+       {
+        "t": "«and",
+        "ini": 64.3,
+        "fin": 64.5
+       },
+       {
+        "t": "who",
+        "ini": 64.62,
+        "fin": 64.84
+       },
+       {
+        "t": "rings",
+        "ini": 65.04,
+        "fin": 65.28
+       },
+       {
+        "t": "the",
+        "ini": 65.34,
+        "fin": 65.44
+       },
+       {
+        "t": "bell",
+        "ini": 65.6,
+        "fin": 65.94
+       },
+       {
+        "t": "with",
+        "ini": 66.0,
+        "fin": 66.18
+       },
+       {
+        "t": "a",
+        "ini": 66.22,
+        "fin": 66.36
+       },
+       {
+        "t": "big",
+        "ini": 66.46,
+        "fin": 66.7
+       },
+       {
+        "t": "smile!»",
+        "ini": 66.8,
+        "fin": 67.34
+       }
+      ],
+      "trad": "«y que llama al timbre con una gran sonrisa!»"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "«Who is it?»",
+      "ini": 67.72,
+      "fin": 68.42,
+      "palabras": [
+       {
+        "t": "«Who",
+        "ini": 67.72,
+        "fin": 67.86
+       },
+       {
+        "t": "is",
+        "ini": 67.98,
+        "fin": 68.18
+       },
+       {
+        "t": "it?»",
+        "ini": 68.26,
+        "fin": 68.42
+       }
+      ],
+      "trad": "«¿Quién es?»"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "«The mail carrier!» we shout, and the whole car claps!",
+      "ini": 68.86,
+      "fin": 72.94,
+      "palabras": [
+       {
+        "t": "«The",
+        "ini": 68.86,
+        "fin": 69.0
+       },
+       {
+        "t": "mail",
+        "ini": 69.16,
+        "fin": 69.44
+       },
+       {
+        "t": "carrier!»",
+        "ini": 69.56,
+        "fin": 70.22
+       },
+       {
+        "t": "we",
+        "ini": 70.32,
+        "fin": 70.44
+       },
+       {
+        "t": "shout,",
+        "ini": 70.54,
+        "fin": 70.86
+       },
+       {
+        "t": "and",
+        "ini": 70.94,
+        "fin": 71.12
+       },
+       {
+        "t": "the",
+        "ini": 71.18,
+        "fin": 71.34
+       },
+       {
+        "t": "whole",
+        "ini": 71.44,
+        "fin": 71.86
+       },
+       {
+        "t": "car",
+        "ini": 72.0,
+        "fin": 72.3
+       },
+       {
+        "t": "claps!",
+        "ini": 72.4,
+        "fin": 72.94
+       }
+      ],
+      "trad": "«¡El cartero!» gritamos, ¡y todo el vagón aplaude!"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "Mom says: «It's a place where we keep the ice cream,»",
+      "ini": 80.58,
+      "fin": 84.52,
+      "palabras": [
+       {
+        "t": "Mom",
+        "ini": 80.58,
+        "fin": 80.78
+       },
+       {
+        "t": "says:",
+        "ini": 80.86,
+        "fin": 81.08
+       },
+       {
+        "t": "«It's",
+        "ini": 81.16,
+        "fin": 81.32
+       },
+       {
+        "t": "a",
+        "ini": 81.36,
+        "fin": 81.42
+       },
+       {
+        "t": "place",
+        "ini": 81.54,
+        "fin": 81.96
+       },
+       {
+        "t": "where",
+        "ini": 82.3,
+        "fin": 82.54
+       },
+       {
+        "t": "we",
+        "ini": 82.62,
+        "fin": 82.72
+       },
+       {
+        "t": "keep",
+        "ini": 82.86,
+        "fin": 83.28
+       },
+       {
+        "t": "the",
+        "ini": 83.74,
+        "fin": 83.86
+       },
+       {
+        "t": "ice",
+        "ini": 83.92,
+        "fin": 84.1
+       },
+       {
+        "t": "cream,»",
+        "ini": 84.18,
+        "fin": 84.52
+       }
+      ],
+      "trad": "Mamá dice: «Es un lugar donde guardamos el helado,»"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "«a place where it's always winter, even in July!»",
+      "ini": 84.88,
+      "fin": 88.84,
+      "palabras": [
+       {
+        "t": "«a",
+        "ini": 84.88,
+        "fin": 84.96
+       },
+       {
+        "t": "place",
+        "ini": 85.08,
+        "fin": 85.38
+       },
+       {
+        "t": "where",
+        "ini": 85.44,
+        "fin": 85.58
+       },
+       {
+        "t": "it's",
+        "ini": 85.6,
+        "fin": 85.74
+       },
+       {
+        "t": "always",
+        "ini": 85.78,
+        "fin": 86.1
+       },
+       {
+        "t": "winter,",
+        "ini": 86.18,
+        "fin": 86.72
+       },
+       {
+        "t": "even",
+        "ini": 87.52,
+        "fin": 87.88
+       },
+       {
+        "t": "in",
+        "ini": 87.96,
+        "fin": 88.22
+       },
+       {
+        "t": "July!»",
+        "ini": 88.28,
+        "fin": 88.84
+       }
+      ],
+      "trad": "«un lugar donde siempre es invierno, ¡incluso en julio!»"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "«What place is it?»",
+      "ini": 88.84,
+      "fin": 90.22,
+      "palabras": [
+       {
+        "t": "«What",
+        "ini": 88.84,
+        "fin": 89.28
+       },
+       {
+        "t": "place",
+        "ini": 89.4,
+        "fin": 89.72
+       },
+       {
+        "t": "is",
+        "ini": 89.78,
+        "fin": 89.96
+       },
+       {
+        "t": "it?»",
+        "ini": 90.0,
+        "fin": 90.22
+       }
+      ],
+      "trad": "«¿Qué lugar es?»"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "«The freezer!» Then my little brother whispers to me:",
+      "ini": 90.58,
+      "fin": 95.56,
+      "palabras": [
+       {
+        "t": "«The",
+        "ini": 90.58,
+        "fin": 90.7
+       },
+       {
+        "t": "freezer!»",
+        "ini": 90.84,
+        "fin": 91.68
+       },
+       {
+        "t": "Then",
+        "ini": 92.48,
+        "fin": 92.78
+       },
+       {
+        "t": "my",
+        "ini": 92.88,
+        "fin": 93.08
+       },
+       {
+        "t": "little",
+        "ini": 93.16,
+        "fin": 93.44
+       },
+       {
+        "t": "brother",
+        "ini": 93.56,
+        "fin": 94.18
+       },
+       {
+        "t": "whispers",
+        "ini": 94.32,
+        "fin": 94.96
+       },
+       {
+        "t": "to",
+        "ini": 95.04,
+        "fin": 95.18
+       },
+       {
+        "t": "me:",
+        "ini": 95.32,
+        "fin": 95.56
+       }
+      ],
+      "trad": "«¡El congelador!» Entonces mi hermanito me susurra:"
+     },
+     {
+      "seccion": "Bridge",
+      "texto": "A person who! A thing that! A place where!",
+      "ini": 96.34,
+      "fin": 100.8,
+      "palabras": [
+       {
+        "t": "A",
+        "ini": 96.34,
+        "fin": 96.4
+       },
+       {
+        "t": "person",
+        "ini": 96.58,
+        "fin": 97.58
+       },
+       {
+        "t": "who!",
+        "ini": 97.72,
+        "fin": 98.12
+       },
+       {
+        "t": "A",
+        "ini": 98.62,
+        "fin": 98.68
+       },
+       {
+        "t": "thing",
+        "ini": 98.84,
+        "fin": 99.24
+       },
+       {
+        "t": "that!",
+        "ini": 99.34,
+        "fin": 99.7
+       },
+       {
+        "t": "A",
+        "ini": 99.76,
+        "fin": 99.86
+       },
+       {
+        "t": "place",
+        "ini": 99.96,
+        "fin": 100.38
+       },
+       {
+        "t": "where!",
+        "ini": 100.46,
+        "fin": 100.8
+       }
+      ],
+      "trad": "¡Una persona que! ¡Una cosa que! ¡Un lugar donde!"
+     },
+     {
+      "seccion": "Bridge",
+      "texto": "Say it with me, everybody on the train!",
+      "ini": 101.14,
+      "fin": 105.0,
+      "palabras": [
+       {
+        "t": "Say",
+        "ini": 101.14,
+        "fin": 101.54
+       },
+       {
+        "t": "it",
+        "ini": 101.68,
+        "fin": 101.86
+       },
+       {
+        "t": "with",
+        "ini": 102.04,
+        "fin": 102.24
+       },
+       {
+        "t": "me,",
+        "ini": 102.32,
+        "fin": 102.54
+       },
+       {
+        "t": "everybody",
+        "ini": 102.98,
+        "fin": 103.86
+       },
+       {
+        "t": "on",
+        "ini": 103.96,
+        "fin": 104.12
+       },
+       {
+        "t": "the",
+        "ini": 104.18,
+        "fin": 104.3
+       },
+       {
+        "t": "train!",
+        "ini": 104.4,
+        "fin": 105.0
+       }
+      ],
+      "trad": "¡Decidlo conmigo, todos en el tren!"
+     },
+     {
+      "seccion": "Verse 4",
+      "texto": "«It's a person who snores louder than this train,»",
+      "ini": 115.25,
+      "fin": 118.56,
+      "palabras": [
+       {
+        "t": "«It's",
+        "ini": 115.25,
+        "fin": 115.7
+       },
+       {
+        "t": "a",
+        "ini": 115.74,
+        "fin": 115.8
+       },
+       {
+        "t": "person",
+        "ini": 115.9,
+        "fin": 116.42
+       },
+       {
+        "t": "who",
+        "ini": 116.56,
+        "fin": 116.68
+       },
+       {
+        "t": "snores",
+        "ini": 116.82,
+        "fin": 117.1
+       },
+       {
+        "t": "louder",
+        "ini": 117.2,
+        "fin": 117.54
+       },
+       {
+        "t": "than",
+        "ini": 117.62,
+        "fin": 117.82
+       },
+       {
+        "t": "this",
+        "ini": 117.9,
+        "fin": 118.08
+       },
+       {
+        "t": "train,»",
+        "ini": 118.16,
+        "fin": 118.56
+       }
+      ],
+      "trad": "«Es una persona que ronca más fuerte que este tren,»"
+     },
+     {
+      "seccion": "Verse 4",
+      "texto": "«and who is sleeping right next to me…»",
+      "ini": 119.86,
+      "fin": 123.08,
+      "palabras": [
+       {
+        "t": "«and",
+        "ini": 119.86,
+        "fin": 119.96
+       },
+       {
+        "t": "who",
+        "ini": 120.04,
+        "fin": 120.16
+       },
+       {
+        "t": "is",
+        "ini": 120.22,
+        "fin": 120.36
+       },
+       {
+        "t": "sleeping",
+        "ini": 120.42,
+        "fin": 121.08
+       },
+       {
+        "t": "right",
+        "ini": 121.76,
+        "fin": 122.12
+       },
+       {
+        "t": "next",
+        "ini": 122.22,
+        "fin": 122.54
+       },
+       {
+        "t": "to",
+        "ini": 122.62,
+        "fin": 122.7
+       },
+       {
+        "t": "me…»",
+        "ini": 122.78,
+        "fin": 123.08
+       }
+      ],
+      "trad": "«y que está durmiendo justo a mi lado…»"
+     },
+     {
+      "seccion": "Verse 4",
+      "texto": "«Who is it?»",
+      "ini": 123.7,
+      "fin": 124.42,
+      "palabras": [
+       {
+        "t": "«Who",
+        "ini": 123.7,
+        "fin": 123.92
+       },
+       {
+        "t": "is",
+        "ini": 124.08,
+        "fin": 124.22
+       },
+       {
+        "t": "it?»",
+        "ini": 124.28,
+        "fin": 124.42
+       }
+      ],
+      "trad": "«¿Quién es?»"
+     },
+     {
+      "seccion": "Verse 4",
+      "texto": "We all look at Dad… «Zzz… I wasn't sleeping!»",
+      "ini": 125.36,
+      "fin": 128.86,
+      "palabras": [
+       {
+        "t": "We",
+        "ini": 125.36,
+        "fin": 125.46
+       },
+       {
+        "t": "all",
+        "ini": 125.54,
+        "fin": 125.68
+       },
+       {
+        "t": "look",
+        "ini": 125.72,
+        "fin": 125.88
+       },
+       {
+        "t": "at",
+        "ini": 125.94,
+        "fin": 126.1
+       },
+       {
+        "t": "Dad…",
+        "ini": 126.18,
+        "fin": 126.62
+       },
+       {
+        "t": "«Zzz…",
+        "ini": 126.62,
+        "fin": 127.08
+       },
+       {
+        "t": "I",
+        "ini": 127.66,
+        "fin": 127.7
+       },
+       {
+        "t": "wasn't",
+        "ini": 127.76,
+        "fin": 128.0
+       },
+       {
+        "t": "sleeping!»",
+        "ini": 128.14,
+        "fin": 128.86
+       }
+      ],
+      "trad": "Todos miramos a papá… «Zzz… ¡No estaba durmiendo!»"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "Can you guess what it is?",
+      "ini": 133.7,
+      "fin": 137.0,
+      "palabras": [
+       {
+        "t": "Can",
+        "ini": 133.7,
+        "fin": 133.98
+       },
+       {
+        "t": "you",
+        "ini": 134.06,
+        "fin": 134.16
+       },
+       {
+        "t": "guess",
+        "ini": 134.32,
+        "fin": 134.82
+       },
+       {
+        "t": "what",
+        "ini": 135.46,
+        "fin": 136.02
+       },
+       {
+        "t": "it",
+        "ini": 136.14,
+        "fin": 136.46
+       },
+       {
+        "t": "is?",
+        "ini": 136.58,
+        "fin": 137.0
+       }
+      ],
+      "trad": "¿Puedes adivinar qué es?"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "It's an animal that… a person who…",
+      "ini": 138.34,
+      "fin": 142.12,
+      "palabras": [
+       {
+        "t": "It's",
+        "ini": 138.34,
+        "fin": 138.58
+       },
+       {
+        "t": "an",
+        "ini": 138.68,
+        "fin": 138.82
+       },
+       {
+        "t": "animal",
+        "ini": 139.0,
+        "fin": 139.66
+       },
+       {
+        "t": "that…",
+        "ini": 139.76,
+        "fin": 140.1
+       },
+       {
+        "t": "a",
+        "ini": 140.92,
+        "fin": 140.98
+       },
+       {
+        "t": "person",
+        "ini": 141.16,
+        "fin": 141.64
+       },
+       {
+        "t": "who…",
+        "ini": 141.72,
+        "fin": 142.12
+       }
+      ],
+      "trad": "Es un animal que… una persona que…"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "It's a place where… a thing that…",
+      "ini": 142.92,
+      "fin": 146.68,
+      "palabras": [
+       {
+        "t": "It's",
+        "ini": 142.92,
+        "fin": 143.14
+       },
+       {
+        "t": "a",
+        "ini": 143.18,
+        "fin": 143.28
+       },
+       {
+        "t": "place",
+        "ini": 143.4,
+        "fin": 143.9
+       },
+       {
+        "t": "where…",
+        "ini": 144.04,
+        "fin": 144.52
+       },
+       {
+        "t": "a",
+        "ini": 145.48,
+        "fin": 145.54
+       },
+       {
+        "t": "thing",
+        "ini": 145.7,
+        "fin": 146.22
+       },
+       {
+        "t": "that…",
+        "ini": 146.34,
+        "fin": 146.68
+       }
+      ],
+      "trad": "Es un lugar donde… una cosa que…"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "Guess it, guess it, jump on the train!",
+      "ini": 147.44,
+      "fin": 150.14,
+      "palabras": [
+       {
+        "t": "Guess",
+        "ini": 147.44,
+        "fin": 147.7
+       },
+       {
+        "t": "it,",
+        "ini": 147.76,
+        "fin": 147.86
+       },
+       {
+        "t": "guess",
+        "ini": 148.02,
+        "fin": 148.28
+       },
+       {
+        "t": "it,",
+        "ini": 148.36,
+        "fin": 148.5
+       },
+       {
+        "t": "jump",
+        "ini": 148.86,
+        "fin": 149.16
+       },
+       {
+        "t": "on",
+        "ini": 149.28,
+        "fin": 149.42
+       },
+       {
+        "t": "the",
+        "ini": 149.46,
+        "fin": 149.54
+       },
+       {
+        "t": "train!",
+        "ini": 149.62,
+        "fin": 150.14
+       }
+      ],
+      "trad": "¡Adivina, adivina, sube al tren!"
+     },
+     {
+      "seccion": "Outro",
+      "texto": "Next stop: Grandma's house! And Dad… wake up!",
+      "ini": 151.14,
+      "fin": 155.92,
+      "palabras": [
+       {
+        "t": "Next",
+        "ini": 151.14,
+        "fin": 151.38
+       },
+       {
+        "t": "stop:",
+        "ini": 151.42,
+        "fin": 151.78
+       },
+       {
+        "t": "Grandma's",
+        "ini": 153.28,
+        "fin": 153.7
+       },
+       {
+        "t": "house!",
+        "ini": 153.76,
+        "fin": 154.24
+       },
+       {
+        "t": "And",
+        "ini": 154.8,
+        "fin": 154.92
+       },
+       {
+        "t": "Dad…",
+        "ini": 154.98,
+        "fin": 155.28
+       },
+       {
+        "t": "wake",
+        "ini": 155.5,
+        "fin": 155.64
+       },
+       {
+        "t": "up!",
+        "ini": 155.76,
+        "fin": 155.92
+       }
+      ],
+      "trad": "¡Próxima parada: casa de la abuela! ¡Y papá… despierta!"
+     }
+    ],
+    "duracion": 160.03
+   },
+   "es": {
+    "lineas": [
+     {
+      "seccion": "Intro",
+      "texto": "¡Pasajeros, al tren! Próxima parada: ¡casa de la abuela! ¿Quién quiere jugar?",
+      "ini": 1.84,
+      "fin": 8.44,
+      "palabras": [
+       {
+        "t": "¡Pasajeros,",
+        "ini": 1.84,
+        "fin": 2.8
+       },
+       {
+        "t": "al",
+        "ini": 3.1,
+        "fin": 3.28
+       },
+       {
+        "t": "tren!",
+        "ini": 3.42,
+        "fin": 3.78
+       },
+       {
+        "t": "Próxima",
+        "ini": 4.16,
+        "fin": 4.68
+       },
+       {
+        "t": "parada:",
+        "ini": 4.74,
+        "fin": 5.24
+       },
+       {
+        "t": "¡casa",
+        "ini": 5.54,
+        "fin": 5.92
+       },
+       {
+        "t": "de",
+        "ini": 5.94,
+        "fin": 6.02
+       },
+       {
+        "t": "la",
+        "ini": 6.06,
+        "fin": 6.12
+       },
+       {
+        "t": "abuela!",
+        "ini": 6.14,
+        "fin": 6.56
+       },
+       {
+        "t": "¿Quién",
+        "ini": 6.56,
+        "fin": 7.36
+       },
+       {
+        "t": "quiere",
+        "ini": 7.48,
+        "fin": 7.78
+       },
+       {
+        "t": "jugar?",
+        "ini": 7.84,
+        "fin": 8.44
+       }
+      ],
+      "trad": "Passengers, all aboard the train! Next stop: Grandma's house! Who wants to play?"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "Llueve en la ventana y vamos en tren a ver a la abuela,",
+      "ini": 9.7,
+      "fin": 14.0,
+      "palabras": [
+       {
+        "t": "Llueve",
+        "ini": 9.7,
+        "fin": 9.96
+       },
+       {
+        "t": "en",
+        "ini": 10.0,
+        "fin": 10.1
+       },
+       {
+        "t": "la",
+        "ini": 10.18,
+        "fin": 10.38
+       },
+       {
+        "t": "ventana",
+        "ini": 10.44,
+        "fin": 11.12
+       },
+       {
+        "t": "y",
+        "ini": 11.16,
+        "fin": 11.24
+       },
+       {
+        "t": "vamos",
+        "ini": 11.3,
+        "fin": 11.82
+       },
+       {
+        "t": "en",
+        "ini": 11.86,
+        "fin": 11.98
+       },
+       {
+        "t": "tren",
+        "ini": 12.02,
+        "fin": 12.44
+       },
+       {
+        "t": "a",
+        "ini": 12.52,
+        "fin": 12.66
+       },
+       {
+        "t": "ver",
+        "ini": 12.74,
+        "fin": 13.02
+       },
+       {
+        "t": "a",
+        "ini": 13.08,
+        "fin": 13.22
+       },
+       {
+        "t": "la",
+        "ini": 13.3,
+        "fin": 13.4
+       },
+       {
+        "t": "abuela,",
+        "ini": 13.48,
+        "fin": 14.0
+       }
+      ],
+      "trad": "It's raining on the window and we're on the train to see Grandma,"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "y papá dice: «¡Una adivinanza! ¡Escuchad bien!»",
+      "ini": 14.22,
+      "fin": 17.92,
+      "palabras": [
+       {
+        "t": "y",
+        "ini": 14.22,
+        "fin": 14.3
+       },
+       {
+        "t": "papá",
+        "ini": 14.46,
+        "fin": 14.96
+       },
+       {
+        "t": "dice:",
+        "ini": 15.02,
+        "fin": 15.42
+       },
+       {
+        "t": "«¡Una",
+        "ini": 15.5,
+        "fin": 15.72
+       },
+       {
+        "t": "adivinanza!",
+        "ini": 15.8,
+        "fin": 16.78
+       },
+       {
+        "t": "¡Escuchad",
+        "ini": 16.8,
+        "fin": 17.5
+       },
+       {
+        "t": "bien!»",
+        "ini": 17.56,
+        "fin": 17.92
+       }
+      ],
+      "trad": "and Dad says: «A riddle! Listen closely!»"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "«Es un animal que vive en los árboles,»",
+      "ini": 18.9,
+      "fin": 23.12,
+      "palabras": [
+       {
+        "t": "«Es",
+        "ini": 18.9,
+        "fin": 19.14
+       },
+       {
+        "t": "un",
+        "ini": 19.22,
+        "fin": 19.34
+       },
+       {
+        "t": "animal",
+        "ini": 19.4,
+        "fin": 20.26
+       },
+       {
+        "t": "que",
+        "ini": 21.02,
+        "fin": 21.12
+       },
+       {
+        "t": "vive",
+        "ini": 21.18,
+        "fin": 21.66
+       },
+       {
+        "t": "en",
+        "ini": 21.7,
+        "fin": 21.82
+       },
+       {
+        "t": "los",
+        "ini": 21.88,
+        "fin": 22.14
+       },
+       {
+        "t": "árboles,»",
+        "ini": 22.24,
+        "fin": 23.12
+       }
+      ],
+      "trad": "«It's an animal that lives in the trees,»"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "«un animal que duerme casi todo el día,»",
+      "ini": 23.62,
+      "fin": 27.2,
+      "palabras": [
+       {
+        "t": "«un",
+        "ini": 23.62,
+        "fin": 23.88
+       },
+       {
+        "t": "animal",
+        "ini": 23.98,
+        "fin": 24.64
+       },
+       {
+        "t": "que",
+        "ini": 24.74,
+        "fin": 24.92
+       },
+       {
+        "t": "duerme",
+        "ini": 24.98,
+        "fin": 25.54
+       },
+       {
+        "t": "casi",
+        "ini": 25.72,
+        "fin": 26.1
+       },
+       {
+        "t": "todo",
+        "ini": 26.18,
+        "fin": 26.5
+       },
+       {
+        "t": "el",
+        "ini": 26.56,
+        "fin": 26.68
+       },
+       {
+        "t": "día,»",
+        "ini": 26.74,
+        "fin": 27.2
+       }
+      ],
+      "trad": "«an animal that sleeps almost all day,»"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "«¡se mueve tan despacio que su pelo se pone verde!»",
+      "ini": 27.74,
+      "fin": 31.84,
+      "palabras": [
+       {
+        "t": "«¡se",
+        "ini": 27.74,
+        "fin": 27.94
+       },
+       {
+        "t": "mueve",
+        "ini": 28.0,
+        "fin": 28.36
+       },
+       {
+        "t": "tan",
+        "ini": 28.42,
+        "fin": 28.66
+       },
+       {
+        "t": "despacio",
+        "ini": 28.72,
+        "fin": 29.46
+       },
+       {
+        "t": "que",
+        "ini": 29.56,
+        "fin": 29.72
+       },
+       {
+        "t": "su",
+        "ini": 29.84,
+        "fin": 30.06
+       },
+       {
+        "t": "pelo",
+        "ini": 30.14,
+        "fin": 30.56
+       },
+       {
+        "t": "se",
+        "ini": 30.66,
+        "fin": 30.8
+       },
+       {
+        "t": "pone",
+        "ini": 30.86,
+        "fin": 31.24
+       },
+       {
+        "t": "verde!»",
+        "ini": 31.3,
+        "fin": 31.84
+       }
+      ],
+      "trad": "«It moves so slowly that its fur turns green!»"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "«¿Qué es?»",
+      "ini": 33.56,
+      "fin": 35.1,
+      "palabras": [
+       {
+        "t": "«¿Qué",
+        "ini": 33.56,
+        "fin": 33.72
+       },
+       {
+        "t": "es?»",
+        "ini": 33.84,
+        "fin": 35.1
+       }
+      ],
+      "trad": "«What is it?»"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¿Adivinas lo que es?",
+      "ini": 37.62,
+      "fin": 39.78,
+      "palabras": [
+       {
+        "t": "¿Adivinas",
+        "ini": 37.62,
+        "fin": 38.78
+       },
+       {
+        "t": "lo",
+        "ini": 38.86,
+        "fin": 39.02
+       },
+       {
+        "t": "que",
+        "ini": 39.14,
+        "fin": 39.24
+       },
+       {
+        "t": "es?",
+        "ini": 39.28,
+        "fin": 39.78
+       }
+      ],
+      "trad": "Can you guess what it is?"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "Es un animal que… una persona que…",
+      "ini": 42.2,
+      "fin": 45.96,
+      "palabras": [
+       {
+        "t": "Es",
+        "ini": 42.2,
+        "fin": 42.44
+       },
+       {
+        "t": "un",
+        "ini": 42.54,
+        "fin": 42.74
+       },
+       {
+        "t": "animal",
+        "ini": 42.8,
+        "fin": 43.48
+       },
+       {
+        "t": "que…",
+        "ini": 43.58,
+        "fin": 43.86
+       },
+       {
+        "t": "una",
+        "ini": 44.5,
+        "fin": 44.72
+       },
+       {
+        "t": "persona",
+        "ini": 44.86,
+        "fin": 45.44
+       },
+       {
+        "t": "que…",
+        "ini": 45.56,
+        "fin": 45.96
+       }
+      ],
+      "trad": "It's an animal that… a person who…"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "Es un sitio donde… una cosa que…",
+      "ini": 46.78,
+      "fin": 50.44,
+      "palabras": [
+       {
+        "t": "Es",
+        "ini": 46.78,
+        "fin": 47.0
+       },
+       {
+        "t": "un",
+        "ini": 47.08,
+        "fin": 47.22
+       },
+       {
+        "t": "sitio",
+        "ini": 47.28,
+        "fin": 47.8
+       },
+       {
+        "t": "donde…",
+        "ini": 47.86,
+        "fin": 48.42
+       },
+       {
+        "t": "una",
+        "ini": 49.28,
+        "fin": 49.58
+       },
+       {
+        "t": "cosa",
+        "ini": 49.7,
+        "fin": 50.08
+       },
+       {
+        "t": "que…",
+        "ini": 50.16,
+        "fin": 50.44
+       }
+      ],
+      "trad": "It's a place where… a thing that…"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¡Adivina, adivina, sube al tren!",
+      "ini": 51.32,
+      "fin": 54.44,
+      "palabras": [
+       {
+        "t": "¡Adivina,",
+        "ini": 51.32,
+        "fin": 52.28
+       },
+       {
+        "t": "adivina,",
+        "ini": 52.48,
+        "fin": 53.42
+       },
+       {
+        "t": "sube",
+        "ini": 53.7,
+        "fin": 53.92
+       },
+       {
+        "t": "al",
+        "ini": 53.96,
+        "fin": 54.06
+       },
+       {
+        "t": "tren!",
+        "ini": 54.12,
+        "fin": 54.44
+       }
+      ],
+      "trad": "Guess, guess, get on the train!"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "«¡Un perezoso!», dice mi hermana. «¡Ahora me toca!»",
+      "ini": 54.44,
+      "fin": 59.28,
+      "palabras": [
+       {
+        "t": "«¡Un",
+        "ini": 54.44,
+        "fin": 55.78
+       },
+       {
+        "t": "perezoso!»,",
+        "ini": 55.88,
+        "fin": 56.92
+       },
+       {
+        "t": "dice",
+        "ini": 57.0,
+        "fin": 57.38
+       },
+       {
+        "t": "mi",
+        "ini": 57.44,
+        "fin": 57.54
+       },
+       {
+        "t": "hermana.",
+        "ini": 57.56,
+        "fin": 57.96
+       },
+       {
+        "t": "«¡Ahora",
+        "ini": 58.0,
+        "fin": 58.32
+       },
+       {
+        "t": "me",
+        "ini": 58.42,
+        "fin": 58.58
+       },
+       {
+        "t": "toca!»",
+        "ini": 58.7,
+        "fin": 59.28
+       }
+      ],
+      "trad": "«A sloth!» says my sister. «Now it's my turn!»"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "«Es una persona que trae cartas a tu puerta,»",
+      "ini": 60.02,
+      "fin": 63.7,
+      "palabras": [
+       {
+        "t": "«Es",
+        "ini": 60.02,
+        "fin": 60.26
+       },
+       {
+        "t": "una",
+        "ini": 60.36,
+        "fin": 60.58
+       },
+       {
+        "t": "persona",
+        "ini": 60.7,
+        "fin": 61.44
+       },
+       {
+        "t": "que",
+        "ini": 61.56,
+        "fin": 61.72
+       },
+       {
+        "t": "trae",
+        "ini": 61.82,
+        "fin": 62.06
+       },
+       {
+        "t": "cartas",
+        "ini": 62.16,
+        "fin": 62.7
+       },
+       {
+        "t": "a",
+        "ini": 62.74,
+        "fin": 62.88
+       },
+       {
+        "t": "tu",
+        "ini": 62.98,
+        "fin": 63.14
+       },
+       {
+        "t": "puerta,»",
+        "ini": 63.26,
+        "fin": 63.7
+       }
+      ],
+      "trad": "«It's a person who brings letters to your door,»"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "«¡y que toca el timbre con una gran sonrisa!»",
+      "ini": 64.6,
+      "fin": 68.28,
+      "palabras": [
+       {
+        "t": "«¡y",
+        "ini": 64.6,
+        "fin": 64.74
+       },
+       {
+        "t": "que",
+        "ini": 64.86,
+        "fin": 64.96
+       },
+       {
+        "t": "toca",
+        "ini": 65.02,
+        "fin": 65.34
+       },
+       {
+        "t": "el",
+        "ini": 65.38,
+        "fin": 65.5
+       },
+       {
+        "t": "timbre",
+        "ini": 65.56,
+        "fin": 66.28
+       },
+       {
+        "t": "con",
+        "ini": 66.72,
+        "fin": 66.92
+       },
+       {
+        "t": "una",
+        "ini": 67.0,
+        "fin": 67.22
+       },
+       {
+        "t": "gran",
+        "ini": 67.28,
+        "fin": 67.48
+       },
+       {
+        "t": "sonrisa!»",
+        "ini": 67.58,
+        "fin": 68.28
+       }
+      ],
+      "trad": "«and who rings the doorbell with a big smile!»"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "«¿Quién es?»",
+      "ini": 68.4,
+      "fin": 69.2,
+      "palabras": [
+       {
+        "t": "«¿Quién",
+        "ini": 68.4,
+        "fin": 68.66
+       },
+       {
+        "t": "es?»",
+        "ini": 68.72,
+        "fin": 69.2
+       }
+      ],
+      "trad": "«Who is it?»"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "«¡El cartero!», gritamos, ¡y todo el vagón aplaude!",
+      "ini": 69.32,
+      "fin": 73.12,
+      "palabras": [
+       {
+        "t": "«¡El",
+        "ini": 69.32,
+        "fin": 69.5
+       },
+       {
+        "t": "cartero!»,",
+        "ini": 69.58,
+        "fin": 70.28
+       },
+       {
+        "t": "gritamos,",
+        "ini": 70.4,
+        "fin": 71.16
+       },
+       {
+        "t": "¡y",
+        "ini": 71.26,
+        "fin": 71.38
+       },
+       {
+        "t": "todo",
+        "ini": 71.44,
+        "fin": 71.66
+       },
+       {
+        "t": "el",
+        "ini": 71.72,
+        "fin": 71.8
+       },
+       {
+        "t": "vagón",
+        "ini": 71.86,
+        "fin": 72.18
+       },
+       {
+        "t": "aplaude!",
+        "ini": 72.24,
+        "fin": 73.12
+       }
+      ],
+      "trad": "«The mailman!» we shout, and the whole train car applauds!"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "Mamá dice: «Es un sitio donde guardamos el helado,»",
+      "ini": 82.6,
+      "fin": 86.56,
+      "palabras": [
+       {
+        "t": "Mamá",
+        "ini": 82.6,
+        "fin": 83.22
+       },
+       {
+        "t": "dice:",
+        "ini": 83.28,
+        "fin": 83.56
+       },
+       {
+        "t": "«Es",
+        "ini": 83.58,
+        "fin": 83.58
+       },
+       {
+        "t": "un",
+        "ini": 83.64,
+        "fin": 83.76
+       },
+       {
+        "t": "sitio",
+        "ini": 83.86,
+        "fin": 84.38
+       },
+       {
+        "t": "donde",
+        "ini": 84.44,
+        "fin": 84.86
+       },
+       {
+        "t": "guardamos",
+        "ini": 84.96,
+        "fin": 85.58
+       },
+       {
+        "t": "el",
+        "ini": 85.64,
+        "fin": 85.88
+       },
+       {
+        "t": "helado,»",
+        "ini": 85.9,
+        "fin": 86.56
+       }
+      ],
+      "trad": "Mom says: «It's a place where we keep the ice cream,»"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "«¡un sitio donde siempre es invierno, hasta en julio!»",
+      "ini": 87.46,
+      "fin": 91.2,
+      "palabras": [
+       {
+        "t": "«¡un",
+        "ini": 87.46,
+        "fin": 87.72
+       },
+       {
+        "t": "sitio",
+        "ini": 87.86,
+        "fin": 88.38
+       },
+       {
+        "t": "donde",
+        "ini": 88.44,
+        "fin": 88.86
+       },
+       {
+        "t": "siempre",
+        "ini": 88.98,
+        "fin": 89.38
+       },
+       {
+        "t": "es",
+        "ini": 89.42,
+        "fin": 89.54
+       },
+       {
+        "t": "invierno,",
+        "ini": 89.6,
+        "fin": 90.12
+       },
+       {
+        "t": "hasta",
+        "ini": 90.2,
+        "fin": 90.5
+       },
+       {
+        "t": "en",
+        "ini": 90.54,
+        "fin": 90.64
+       },
+       {
+        "t": "julio!»",
+        "ini": 90.72,
+        "fin": 91.2
+       }
+      ],
+      "trad": "«a place where it's always winter, even in July!»"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "«¿Qué sitio es?»",
+      "ini": 91.28,
+      "fin": 92.36,
+      "palabras": [
+       {
+        "t": "«¿Qué",
+        "ini": 91.28,
+        "fin": 91.42
+       },
+       {
+        "t": "sitio",
+        "ini": 91.56,
+        "fin": 92.0
+       },
+       {
+        "t": "es?»",
+        "ini": 92.08,
+        "fin": 92.36
+       }
+      ],
+      "trad": "«What place is it?»"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "«¡El congelador!» Y mi hermanito me susurra:",
+      "ini": 92.46,
+      "fin": 95.8,
+      "palabras": [
+       {
+        "t": "«¡El",
+        "ini": 92.46,
+        "fin": 92.62
+       },
+       {
+        "t": "congelador!»",
+        "ini": 92.72,
+        "fin": 93.84
+       },
+       {
+        "t": "Y",
+        "ini": 93.88,
+        "fin": 93.94
+       },
+       {
+        "t": "mi",
+        "ini": 93.98,
+        "fin": 94.04
+       },
+       {
+        "t": "hermanito",
+        "ini": 94.06,
+        "fin": 94.66
+       },
+       {
+        "t": "me",
+        "ini": 94.72,
+        "fin": 94.86
+       },
+       {
+        "t": "susurra:",
+        "ini": 94.98,
+        "fin": 95.8
+       }
+      ],
+      "trad": "«The freezer!» And my little brother whispers to me:"
+     },
+     {
+      "seccion": "Bridge",
+      "texto": "¡Una persona que! ¡Una cosa que! ¡Un sitio donde!",
+      "ini": 96.18,
+      "fin": 100.22,
+      "palabras": [
+       {
+        "t": "¡Una",
+        "ini": 96.18,
+        "fin": 96.36
+       },
+       {
+        "t": "persona",
+        "ini": 96.44,
+        "fin": 96.94
+       },
+       {
+        "t": "que!",
+        "ini": 97.02,
+        "fin": 97.2
+       },
+       {
+        "t": "¡Una",
+        "ini": 97.46,
+        "fin": 97.66
+       },
+       {
+        "t": "cosa",
+        "ini": 97.74,
+        "fin": 98.08
+       },
+       {
+        "t": "que!",
+        "ini": 98.18,
+        "fin": 98.36
+       },
+       {
+        "t": "¡Un",
+        "ini": 98.72,
+        "fin": 98.92
+       },
+       {
+        "t": "sitio",
+        "ini": 99.02,
+        "fin": 99.42
+       },
+       {
+        "t": "donde!",
+        "ini": 99.48,
+        "fin": 100.22
+       }
+      ],
+      "trad": "A person who! A thing that! A place where!"
+     },
+     {
+      "seccion": "Bridge",
+      "texto": "¡Decidlo conmigo, todo el tren!",
+      "ini": 101.55,
+      "fin": 104.72,
+      "palabras": [
+       {
+        "t": "¡Decidlo",
+        "ini": 101.55,
+        "fin": 102.0
+       },
+       {
+        "t": "conmigo,",
+        "ini": 102.14,
+        "fin": 102.86
+       },
+       {
+        "t": "todo",
+        "ini": 103.44,
+        "fin": 104.08
+       },
+       {
+        "t": "el",
+        "ini": 104.14,
+        "fin": 104.3
+       },
+       {
+        "t": "tren!",
+        "ini": 104.42,
+        "fin": 104.72
+       }
+      ],
+      "trad": "Say it with me, the whole train!"
+     },
+     {
+      "seccion": "Verse 4",
+      "texto": "«Es una persona que ronca más fuerte que este tren,»",
+      "ini": 114.83,
+      "fin": 118.42,
+      "palabras": [
+       {
+        "t": "«Es",
+        "ini": 114.83,
+        "fin": 115.28
+       },
+       {
+        "t": "una",
+        "ini": 115.38,
+        "fin": 115.52
+       },
+       {
+        "t": "persona",
+        "ini": 115.62,
+        "fin": 116.28
+       },
+       {
+        "t": "que",
+        "ini": 116.44,
+        "fin": 116.54
+       },
+       {
+        "t": "ronca",
+        "ini": 116.62,
+        "fin": 116.96
+       },
+       {
+        "t": "más",
+        "ini": 117.0,
+        "fin": 117.14
+       },
+       {
+        "t": "fuerte",
+        "ini": 117.18,
+        "fin": 117.5
+       },
+       {
+        "t": "que",
+        "ini": 117.58,
+        "fin": 117.64
+       },
+       {
+        "t": "este",
+        "ini": 117.68,
+        "fin": 118.0
+       },
+       {
+        "t": "tren,»",
+        "ini": 118.12,
+        "fin": 118.42
+       }
+      ],
+      "trad": "«It's a person who snores louder than this train,»"
+     },
+     {
+      "seccion": "Verse 4",
+      "texto": "«y que está durmiendo aquí, a mi lado…»",
+      "ini": 119.62,
+      "fin": 123.14,
+      "palabras": [
+       {
+        "t": "«y",
+        "ini": 119.62,
+        "fin": 119.72
+       },
+       {
+        "t": "que",
+        "ini": 119.84,
+        "fin": 119.9
+       },
+       {
+        "t": "está",
+        "ini": 119.92,
+        "fin": 120.14
+       },
+       {
+        "t": "durmiendo",
+        "ini": 120.2,
+        "fin": 120.8
+       },
+       {
+        "t": "aquí,",
+        "ini": 120.84,
+        "fin": 121.24
+       },
+       {
+        "t": "a",
+        "ini": 122.24,
+        "fin": 122.36
+       },
+       {
+        "t": "mi",
+        "ini": 122.46,
+        "fin": 122.64
+       },
+       {
+        "t": "lado…»",
+        "ini": 122.74,
+        "fin": 123.14
+       }
+      ],
+      "trad": "«and who's sleeping here, next to me…»"
+     },
+     {
+      "seccion": "Verse 4",
+      "texto": "«¿Quién es?»",
+      "ini": 123.26,
+      "fin": 124.1,
+      "palabras": [
+       {
+        "t": "«¿Quién",
+        "ini": 123.26,
+        "fin": 123.5
+       },
+       {
+        "t": "es?»",
+        "ini": 123.58,
+        "fin": 124.1
+       }
+      ],
+      "trad": "«Who is it?»"
+     },
+     {
+      "seccion": "Verse 4",
+      "texto": "Todos miramos a papá… «Zzz… ¡No estaba dormido!»",
+      "ini": 125.74,
+      "fin": 132.32,
+      "palabras": [
+       {
+        "t": "Todos",
+        "ini": 125.74,
+        "fin": 126.08
+       },
+       {
+        "t": "miramos",
+        "ini": 126.18,
+        "fin": 126.72
+       },
+       {
+        "t": "a",
+        "ini": 126.78,
+        "fin": 126.86
+       },
+       {
+        "t": "papá…",
+        "ini": 127.0,
+        "fin": 127.68
+       },
+       {
+        "t": "«Zzz…",
+        "ini": 127.68,
+        "fin": 130.1
+       },
+       {
+        "t": "¡No",
+        "ini": 130.1,
+        "fin": 131.1
+       },
+       {
+        "t": "estaba",
+        "ini": 131.14,
+        "fin": 131.56
+       },
+       {
+        "t": "dormido!»",
+        "ini": 131.62,
+        "fin": 132.32
+       }
+      ],
+      "trad": "We all look at Dad… «Zzz… I wasn't sleeping!»"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "¿Adivinas lo que es?",
+      "ini": 132.76,
+      "fin": 134.56,
+      "palabras": [
+       {
+        "t": "¿Adivinas",
+        "ini": 132.76,
+        "fin": 133.52
+       },
+       {
+        "t": "lo",
+        "ini": 133.6,
+        "fin": 133.74
+       },
+       {
+        "t": "que",
+        "ini": 133.86,
+        "fin": 133.98
+       },
+       {
+        "t": "es?",
+        "ini": 134.0,
+        "fin": 134.56
+       }
+      ],
+      "trad": "Can you guess what it is?"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "Es un animal que… una persona que…",
+      "ini": 135.48,
+      "fin": 138.9,
+      "palabras": [
+       {
+        "t": "Es",
+        "ini": 135.48,
+        "fin": 135.7
+       },
+       {
+        "t": "un",
+        "ini": 135.8,
+        "fin": 135.9
+       },
+       {
+        "t": "animal",
+        "ini": 136.0,
+        "fin": 136.62
+       },
+       {
+        "t": "que…",
+        "ini": 136.74,
+        "fin": 136.98
+       },
+       {
+        "t": "una",
+        "ini": 137.94,
+        "fin": 138.08
+       },
+       {
+        "t": "persona",
+        "ini": 138.14,
+        "fin": 138.58
+       },
+       {
+        "t": "que…",
+        "ini": 138.72,
+        "fin": 138.9
+       }
+      ],
+      "trad": "It's an animal that… a person who…"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "Es un sitio donde… una cosa que…",
+      "ini": 139.2,
+      "fin": 141.28,
+      "palabras": [
+       {
+        "t": "Es",
+        "ini": 139.2,
+        "fin": 139.3
+       },
+       {
+        "t": "un",
+        "ini": 139.34,
+        "fin": 139.42
+       },
+       {
+        "t": "sitio",
+        "ini": 139.46,
+        "fin": 139.68
+       },
+       {
+        "t": "donde…",
+        "ini": 139.72,
+        "fin": 140.0
+       },
+       {
+        "t": "una",
+        "ini": 140.2,
+        "fin": 140.36
+       },
+       {
+        "t": "cosa",
+        "ini": 140.44,
+        "fin": 140.86
+       },
+       {
+        "t": "que…",
+        "ini": 141.0,
+        "fin": 141.28
+       }
+      ],
+      "trad": "It's a place where… a thing that…"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "¡Adivina, adivina, sube al tren!",
+      "ini": 147.0,
+      "fin": 150.44,
+      "palabras": [
+       {
+        "t": "¡Adivina,",
+        "ini": 147.0,
+        "fin": 147.72
+       },
+       {
+        "t": "adivina,",
+        "ini": 147.86,
+        "fin": 148.58
+       },
+       {
+        "t": "sube",
+        "ini": 149.16,
+        "fin": 149.8
+       },
+       {
+        "t": "al",
+        "ini": 149.86,
+        "fin": 150.06
+       },
+       {
+        "t": "tren!",
+        "ini": 150.14,
+        "fin": 150.44
+       }
+      ],
+      "trad": "Guess, guess, get on the train!"
+     },
+     {
+      "seccion": "Outro",
+      "texto": "Próxima parada: ¡casa de la abuela! Y papá… ¡despierta!",
+      "ini": 150.9,
+      "fin": 157.28,
+      "palabras": [
+       {
+        "t": "Próxima",
+        "ini": 150.9,
+        "fin": 151.3
+       },
+       {
+        "t": "parada:",
+        "ini": 151.36,
+        "fin": 151.78
+       },
+       {
+        "t": "¡casa",
+        "ini": 152.16,
+        "fin": 152.62
+       },
+       {
+        "t": "de",
+        "ini": 152.66,
+        "fin": 152.76
+       },
+       {
+        "t": "la",
+        "ini": 152.8,
+        "fin": 152.9
+       },
+       {
+        "t": "abuela!",
+        "ini": 152.92,
+        "fin": 153.42
+       },
+       {
+        "t": "Y",
+        "ini": 155.08,
+        "fin": 155.18
+       },
+       {
+        "t": "papá…",
+        "ini": 155.32,
+        "fin": 155.82
+       },
+       {
+        "t": "¡despierta!",
+        "ini": 156.24,
+        "fin": 157.28
+       }
+      ],
+      "trad": "Next stop: Grandma's house! And Dad… wake up!"
+     }
+    ],
+    "duracion": 160.03
+   },
+   "preguntas": [
+    {
+     "en": "What was Dad's riddle about?",
+     "en_op": [
+      "A sloth",
+      "A freezer",
+      "The mail carrier"
+     ],
+     "es": "¿De qué era la adivinanza de papá?",
+     "es_op": [
+      "De un perezoso",
+      "De un congelador",
+      "Del cartero"
+     ]
+    },
+    {
+     "en": "What is «a place where it's always winter»?",
+     "en_op": [
+      "The freezer",
+      "The train",
+      "Grandma's house"
+     ],
+     "es": "¿Qué es «un sitio donde siempre es invierno»?",
+     "es_op": [
+      "El congelador",
+      "El tren",
+      "La casa de la abuela"
+     ]
+    },
+    {
+     "en": "Complete: «It's a person ___ brings letters.»",
+     "en_op": [
+      "who",
+      "where",
+      "when"
+     ],
+     "es": "Completa: «Es una persona ___ trae cartas.»",
+     "es_op": [
+      "que",
+      "donde",
+      "cuando"
+     ]
+    }
+   ]
   }
  ]
 }
