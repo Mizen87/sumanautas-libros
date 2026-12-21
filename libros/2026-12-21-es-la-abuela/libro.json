@@ -1,0 +1,98 @@
+{
+ "id": "2026-12-21-es-la-abuela",
+ "fecha": "2026-12-21",
+ "tramo": "peques",
+ "edad": 5,
+ "dibujos": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "titulo": [
+  "¿Es la abuela?",
+  "Is That Grandma?"
+ ],
+ "paginas": [
+  {
+   "es": "Lucas va al mercado de Puerto Suma con la abuela. La abuela lleva un sombrero amarillo enorme. —Si te pierdes, busca mi sombrero —dice.",
+   "en": "Lucas goes to the Puerto Suma market with Grandma. Grandma wears an enormous yellow hat. “If you get lost, look for my hat,” she says."
+  },
+  {
+   "es": "En el puesto de pescado, un pulpo saluda desde su cubo. —¡Hola, pulpo! —se ríe Lucas. Y detrás de él… ¡FIUUU! Lucas se da la vuelta. ¡La abuela no está!",
+   "en": "At the fish stall, an octopus waves from its tub. “Hello, octopus!” laughs Lucas. And behind him… WHOOSH! Lucas turns round. Grandma isn't there!"
+  },
+  {
+   "es": "A Lucas le tiembla la barbilla. Busca un sombrero amarillo. ¡Allí! ¿Es la abuela? ¡NOOO! ¡Son plátanos! ¿Tú la ves, sumanauta?",
+   "en": "Lucas's chin starts to wobble. He looks for a yellow hat. Over there! Is that Grandma? NOOO! It's bananas! Can you see her, Sumanaut?"
+  },
+  {
+   "es": "¿Es la abuela? ¡NOOO! Es un perro con chubasquero amarillo. ¡GUAU! ¿Y allí? ¡Es la abuela! Lucas corre, abre los brazos… ¡NOOO! ¡Es un girasol gigante!",
+   "en": "Is that Grandma? NOOO! It's a dog in a yellow raincoat. WOOF! And over there? It's Grandma! Lucas runs, opens his arms… NOOO! It's a giant sunflower!"
+  },
+  {
+   "es": "¿Se habrá ido a casa? Lucas corre a la salida. ¡PIII! Pasa un coche. Lucas se para en el bordillo. Respira. La abuela lo buscará donde lo perdió. Vuelve al pulpo.",
+   "en": "Has she gone home? Lucas runs to the exit. BEEP! A car goes by. Lucas stops at the kerb. He breathes. Grandma will look for him where she lost him. He goes back to the octopus."
+  },
+  {
+   "es": "Rosa, la pescadera, está junto al pulpo. Lucas le tira del delantal. —Me he perdido. Mi abuela lleva un sombrero amarillo. —¿Como un plátano? Lucas sonríe un poquito.",
+   "en": "Rosa, the fishmonger, is next to the octopus. Lucas tugs at her apron. “I'm lost. My grandma's wearing a yellow hat.” “Like a banana?” Lucas smiles a tiny bit."
+  },
+  {
+   "es": "Rosa le da el megáfono de vender sardinas. Lucas respira hondo… —¡ABUELA! ¡AQUÍ HAY UN LUCAS! Todo el mercado se calla. Y entonces… ¡pasos corriendo!",
+   "en": "Rosa hands him the megaphone she uses to sell sardines. Lucas takes a deep breath… “GRANDMA! THERE'S A LUCAS HERE!” The whole market goes quiet. And then… running footsteps!"
+  },
+  {
+   "es": "Llega una señora despeinada. ¿Es la abuela? ¡SÍÍÍ! —¡Te encontré por tu vozarrón! —dice, y lo abraza. Sopla el viento: ¡FIUUU! El sombrero cae… ¡en la cabeza del pulpo!",
+   "en": "A lady arrives, hair all messy. Is that Grandma? YEEES! “I found you by your big loud voice!” she says, hugging him. The wind blows: WHOOSH! The hat falls… right onto the octopus's head!"
+  }
+ ],
+ "preguntas": [
+  {
+   "es": [
+    "¿Qué tenía que buscar Lucas si se perdía?",
+    "El sombrero amarillo de la abuela",
+    "Un pulpo",
+    "La puerta de la calle"
+   ],
+   "en": [
+    "What was Lucas supposed to look for if he got lost?",
+    "Grandma's yellow hat",
+    "An octopus",
+    "The door to the street"
+   ]
+  },
+  {
+   "es": [
+    "¿Qué hizo Lucas al llegar a la salida del mercado?",
+    "Se paró en el bordillo y volvió al puesto del pulpo",
+    "Cruzó la calle corriendo",
+    "Se escondió debajo de un puesto"
+   ],
+   "en": [
+    "What did Lucas do when he reached the market exit?",
+    "He stopped at the kerb and went back to the octopus stall",
+    "He ran across the street",
+    "He hid under a stall"
+   ]
+  },
+  {
+   "es": [
+    "¿Por qué Lucas no encontraba el sombrero amarillo de la abuela?",
+    "Porque el viento se lo había llevado",
+    "Porque la abuela lo había guardado",
+    "Porque se lo había comido el perro"
+   ],
+   "en": [
+    "Why couldn't Lucas find Grandma's yellow hat?",
+    "Because the wind had blown it away",
+    "Because Grandma had put it away",
+    "Because the dog had eaten it"
+   ]
+  }
+ ]
+}
