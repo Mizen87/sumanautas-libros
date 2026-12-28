@@ -1,0 +1,98 @@
+{
+ "id": "2026-12-28-quien-tiene-mi-diente",
+ "fecha": "2026-12-28",
+ "tramo": "peques",
+ "edad": 5,
+ "dibujos": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "titulo": [
+  "¿Quién tiene mi diente?",
+  "Who Has My Tooth?"
+ ],
+ "paginas": [
+  {
+   "es": "En la granja de la abuela, a Vera le baila un diente. ¡Ñic, ñic! —Cuando se caiga —dice la abuela—, vendrá el Ratoncito Pérez.",
+   "en": "At Grandma's farm, Vera has a wobbly tooth. Wiggle, wiggle! “When it falls out,” says Grandma, “the Tooth Fairy will come.”"
+  },
+  {
+   "es": "Vera muerde una manzana. ¡CRAC! Bartolo, el burro, se la quita. ¡ÑAM! —¡Tragón! —ríe Vera. ¡Uy! ¡Vera tiene un agujero en la sonrisa!",
+   "en": "Vera bites an apple. CRACK! Bartolo the donkey grabs it. MUNCH! “You greedy thing!” laughs Vera. Uh-oh! Vera has a hole in her smile!"
+  },
+  {
+   "es": "¡El diente no está! ¡Sin él no viene el Ratoncito! —¿QUIÉN TIENE MI DIENTE? La gallina abre el pico. ¡No! ¡Las gallinas no tienen dientes!",
+   "en": "The tooth is gone! No tooth, no Tooth Fairy! “WHO HAS MY TOOTH?” The hen opens her beak. Nope! Hens don't have teeth!"
+  },
+  {
+   "es": "—¿QUIÉN TIENE MI DIENTE? La vaca abre la boca. ¡MUUU! ¡Arriba, delante, no tiene ninguno! —¿También se te han caído? —pregunta Vera.",
+   "en": "“WHO HAS MY TOOTH?” The cow opens her mouth. MOOO! No top teeth in front! “Did yours fall out too?” asks Vera."
+  },
+  {
+   "es": "—¿QUIÉN, QUIÉN TIENE MI DIENTE? Rulo, el perro, escarba. ¡RAS, RAS! ¡Algo blanco! ¿Es el diente? ¡NOOO! ¡Un botón! Bartolo mira y calla.",
+   "en": "“WHO, WHO HAS MY TOOTH?” Rulo the dog digs. SCRATCH, SCRATCH! Something white! Is it the tooth? NOOO! A button! Bartolo watches and says nothing."
+  },
+  {
+   "es": "Ya sale la luna. Vera llora bajito. Bartolo se acerca a consolarla: ¡I-AAA! Vera mira. Dientes grandes, grandes… ¡y uno chiquitito!",
+   "en": "The moon comes up. Vera cries softly. Bartolo comes to cheer her up: HEE-HAW! Vera looks. Big teeth, big teeth… and one teeny-tiny one!"
+  },
+  {
+   "es": "—¡LO TIENES TÚ! Vera tiene una idea: ¡cosquillas con la flor de su sombrero! I… I… ¡ATCHÍS! El diente vuela… ¡y cae en su bota!",
+   "en": "“YOU HAVE IT!” Vera has an idea: tickles with the flower from her hat! Ah… ah… ACHOO! The tooth flies… and lands in her boot!"
+  },
+  {
+   "es": "Por la mañana, bajo la almohada hay una moneda. ¿Y en el establo, sumanauta? ¡Un cepillo de dientes GIGANTE para Bartolo! Firmado: Pérez.",
+   "en": "In the morning, there's a coin under her pillow. And in the stable, Sumanaut? A GIANT toothbrush for Bartolo! Signed: the Tooth Fairy."
+  }
+ ],
+ "preguntas": [
+  {
+   "es": [
+    "¿Quién tenía el diente de Vera?",
+    "Bartolo, el burro",
+    "La gallina",
+    "Rulo, el perro"
+   ],
+   "en": [
+    "Who had Vera's tooth?",
+    "Bartolo the donkey",
+    "The hen",
+    "Rulo the dog"
+   ]
+  },
+  {
+   "es": [
+    "¿Cómo consiguió Vera que saliera el diente?",
+    "Haciéndole cosquillas al burro con una flor",
+    "Tirando muy fuerte",
+    "Dándole otra manzana"
+   ],
+   "en": [
+    "How did Vera get the tooth out?",
+    "By tickling the donkey with a flower",
+    "By pulling very hard",
+    "By giving him another apple"
+   ]
+  },
+  {
+   "es": [
+    "¿Qué encontró Bartolo por la mañana?",
+    "Un cepillo de dientes gigante",
+    "Una moneda",
+    "Un botón blanco"
+   ],
+   "en": [
+    "What did Bartolo find in the morning?",
+    "A giant toothbrush",
+    "A coin",
+    "A white button"
+   ]
+  }
+ ]
+}
