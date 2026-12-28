@@ -113721,6 +113721,6215 @@
      ]
     }
    ]
+  },
+  {
+   "id": "32-cuanto-cuesta",
+   "titulo_en": "How Much Is This One?",
+   "titulo_es": "¿Cuánto cuesta este?",
+   "ensena_en": "this, that, these and those with prices and big numbers (How much is this lamp? How much are these boots? Those boots are two hundred and fifty!), and how Spanish has three distances: este, ese and aquel, inside a story about a girl looking for a present at a flea market",
+   "ensena_es": "este, ese y aquel (esta lámpara, esas botas, aquel elefante) con los precios y los números grandes (¿cuánto cuesta?, ¿cuánto cuestan?, cien, doscientos cincuenta, tres mil); en inglés solo hay dos distancias, this y that, en la historia de una niña que busca un regalo en un mercadillo",
+   "en": {
+    "lineas": [
+     {
+      "seccion": "Intro",
+      "texto": "Good morning, everybody! Everything here is old, and everything is beautiful!",
+      "ini": 1.24,
+      "fin": 6.68,
+      "palabras": [
+       {
+        "t": "Good",
+        "ini": 1.24,
+        "fin": 1.36
+       },
+       {
+        "t": "morning,",
+        "ini": 1.42,
+        "fin": 1.68
+       },
+       {
+        "t": "everybody!",
+        "ini": 1.74,
+        "fin": 2.26
+       },
+       {
+        "t": "Everything",
+        "ini": 2.92,
+        "fin": 3.36
+       },
+       {
+        "t": "here",
+        "ini": 3.42,
+        "fin": 3.6
+       },
+       {
+        "t": "is",
+        "ini": 3.64,
+        "fin": 3.76
+       },
+       {
+        "t": "old,",
+        "ini": 3.82,
+        "fin": 4.16
+       },
+       {
+        "t": "and",
+        "ini": 4.62,
+        "fin": 4.76
+       },
+       {
+        "t": "everything",
+        "ini": 4.9,
+        "fin": 5.52
+       },
+       {
+        "t": "is",
+        "ini": 5.66,
+        "fin": 5.82
+       },
+       {
+        "t": "beautiful!",
+        "ini": 5.9,
+        "fin": 6.68
+       }
+      ],
+      "trad": "¡Buenos días, todo el mundo! ¡Todo aquí es viejo, y todo es bonito!"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "It's Sunday at the market, the sun's shining strong,",
+      "ini": 8.78,
+      "fin": 12.34,
+      "palabras": [
+       {
+        "t": "It's",
+        "ini": 8.78,
+        "fin": 8.96
+       },
+       {
+        "t": "Sunday",
+        "ini": 9.02,
+        "fin": 9.32
+       },
+       {
+        "t": "at",
+        "ini": 9.36,
+        "fin": 9.52
+       },
+       {
+        "t": "the",
+        "ini": 9.58,
+        "fin": 9.66
+       },
+       {
+        "t": "market,",
+        "ini": 9.74,
+        "fin": 10.18
+       },
+       {
+        "t": "the",
+        "ini": 10.64,
+        "fin": 10.76
+       },
+       {
+        "t": "sun's",
+        "ini": 10.92,
+        "fin": 11.26
+       },
+       {
+        "t": "shining",
+        "ini": 11.3,
+        "fin": 11.74
+       },
+       {
+        "t": "strong,",
+        "ini": 11.86,
+        "fin": 12.34
+       }
+      ],
+      "trad": "Es domingo en el mercado, el sol brilla fuerte,"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "I'm looking for a present for my Grandpa Ramón.",
+      "ini": 12.98,
+      "fin": 16.64,
+      "palabras": [
+       {
+        "t": "I'm",
+        "ini": 12.98,
+        "fin": 13.08
+       },
+       {
+        "t": "looking",
+        "ini": 13.12,
+        "fin": 13.42
+       },
+       {
+        "t": "for",
+        "ini": 13.54,
+        "fin": 13.78
+       },
+       {
+        "t": "a",
+        "ini": 13.86,
+        "fin": 13.92
+       },
+       {
+        "t": "present",
+        "ini": 14.02,
+        "fin": 14.52
+       },
+       {
+        "t": "for",
+        "ini": 14.76,
+        "fin": 14.96
+       },
+       {
+        "t": "my",
+        "ini": 15.02,
+        "fin": 15.2
+       },
+       {
+        "t": "Grandpa",
+        "ini": 15.28,
+        "fin": 16.06
+       },
+       {
+        "t": "Ramón.",
+        "ini": 16.12,
+        "fin": 16.64
+       }
+      ],
+      "trad": "Busco un regalo para mi abuelo Ramón."
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "I've got ten euros, I've counted them again:",
+      "ini": 17.58,
+      "fin": 20.96,
+      "palabras": [
+       {
+        "t": "I've",
+        "ini": 17.58,
+        "fin": 17.84
+       },
+       {
+        "t": "got",
+        "ini": 17.9,
+        "fin": 18.14
+       },
+       {
+        "t": "ten",
+        "ini": 18.24,
+        "fin": 18.48
+       },
+       {
+        "t": "euros,",
+        "ini": 18.6,
+        "fin": 19.32
+       },
+       {
+        "t": "I've",
+        "ini": 19.44,
+        "fin": 19.6
+       },
+       {
+        "t": "counted",
+        "ini": 19.68,
+        "fin": 20.04
+       },
+       {
+        "t": "them",
+        "ini": 20.1,
+        "fin": 20.46
+       },
+       {
+        "t": "again:",
+        "ini": 20.52,
+        "fin": 20.96
+       }
+      ],
+      "trad": "Tengo diez euros, los he contado otra vez:"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "one, two, three… all the way to ten!",
+      "ini": 21.9,
+      "fin": 25.36,
+      "palabras": [
+       {
+        "t": "one,",
+        "ini": 21.9,
+        "fin": 22.18
+       },
+       {
+        "t": "two,",
+        "ini": 22.36,
+        "fin": 22.64
+       },
+       {
+        "t": "three…",
+        "ini": 22.88,
+        "fin": 23.26
+       },
+       {
+        "t": "all",
+        "ini": 24.08,
+        "fin": 24.26
+       },
+       {
+        "t": "the",
+        "ini": 24.3,
+        "fin": 24.38
+       },
+       {
+        "t": "way",
+        "ini": 24.44,
+        "fin": 24.6
+       },
+       {
+        "t": "to",
+        "ini": 24.72,
+        "fin": 24.82
+       },
+       {
+        "t": "ten!",
+        "ini": 24.98,
+        "fin": 25.36
+       }
+      ],
+      "trad": "uno, dos, tres… ¡hasta diez!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "How much is this one?",
+      "ini": 26.48,
+      "fin": 27.92,
+      "palabras": [
+       {
+        "t": "How",
+        "ini": 26.48,
+        "fin": 26.68
+       },
+       {
+        "t": "much",
+        "ini": 26.76,
+        "fin": 26.98
+       },
+       {
+        "t": "is",
+        "ini": 27.04,
+        "fin": 27.14
+       },
+       {
+        "t": "this",
+        "ini": 27.2,
+        "fin": 27.48
+       },
+       {
+        "t": "one?",
+        "ini": 27.6,
+        "fin": 27.92
+       }
+      ],
+      "trad": "¿Cuánto cuesta este?"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "How much is that one?",
+      "ini": 28.66,
+      "fin": 30.1,
+      "palabras": [
+       {
+        "t": "How",
+        "ini": 28.66,
+        "fin": 28.88
+       },
+       {
+        "t": "much",
+        "ini": 28.94,
+        "fin": 29.16
+       },
+       {
+        "t": "is",
+        "ini": 29.22,
+        "fin": 29.3
+       },
+       {
+        "t": "that",
+        "ini": 29.38,
+        "fin": 29.64
+       },
+       {
+        "t": "one?",
+        "ini": 29.78,
+        "fin": 30.1
+       }
+      ],
+      "trad": "¿Cuánto cuesta ese?"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "And that one over there?",
+      "ini": 32.5,
+      "fin": 34.1,
+      "palabras": [
+       {
+        "t": "And",
+        "ini": 32.5,
+        "fin": 32.68
+       },
+       {
+        "t": "that",
+        "ini": 32.74,
+        "fin": 32.94
+       },
+       {
+        "t": "one",
+        "ini": 33.04,
+        "fin": 33.18
+       },
+       {
+        "t": "over",
+        "ini": 33.28,
+        "fin": 33.68
+       },
+       {
+        "t": "there?",
+        "ini": 33.74,
+        "fin": 34.1
+       }
+      ],
+      "trad": "¿Y aquel de allí?"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "I've got ten euros and a great big smile!",
+      "ini": 35.26,
+      "fin": 38.86,
+      "palabras": [
+       {
+        "t": "I've",
+        "ini": 35.26,
+        "fin": 35.42
+       },
+       {
+        "t": "got",
+        "ini": 35.48,
+        "fin": 35.66
+       },
+       {
+        "t": "ten",
+        "ini": 35.72,
+        "fin": 35.96
+       },
+       {
+        "t": "euros",
+        "ini": 36.04,
+        "fin": 36.56
+       },
+       {
+        "t": "and",
+        "ini": 36.62,
+        "fin": 36.84
+       },
+       {
+        "t": "a",
+        "ini": 36.88,
+        "fin": 36.96
+       },
+       {
+        "t": "great",
+        "ini": 37.08,
+        "fin": 37.52
+       },
+       {
+        "t": "big",
+        "ini": 37.66,
+        "fin": 38.0
+       },
+       {
+        "t": "smile!",
+        "ini": 38.12,
+        "fin": 38.86
+       }
+      ],
+      "trad": "¡Tengo diez euros y una gran sonrisa!"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "How much is this lamp?",
+      "ini": 55.64,
+      "fin": 57.06,
+      "palabras": [
+       {
+        "t": "How",
+        "ini": 55.64,
+        "fin": 55.78
+       },
+       {
+        "t": "much",
+        "ini": 55.82,
+        "fin": 56.06
+       },
+       {
+        "t": "is",
+        "ini": 56.16,
+        "fin": 56.3
+       },
+       {
+        "t": "this",
+        "ini": 56.36,
+        "fin": 56.56
+       },
+       {
+        "t": "lamp?",
+        "ini": 56.64,
+        "fin": 57.06
+       }
+      ],
+      "trad": "¿Cuánto cuesta esta lámpara?"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "That lamp is a hundred euros!",
+      "ini": 57.56,
+      "fin": 59.58,
+      "palabras": [
+       {
+        "t": "That",
+        "ini": 57.56,
+        "fin": 57.74
+       },
+       {
+        "t": "lamp",
+        "ini": 57.84,
+        "fin": 58.12
+       },
+       {
+        "t": "is",
+        "ini": 58.16,
+        "fin": 58.24
+       },
+       {
+        "t": "a",
+        "ini": 58.28,
+        "fin": 58.34
+       },
+       {
+        "t": "hundred",
+        "ini": 58.4,
+        "fin": 58.78
+       },
+       {
+        "t": "euros!",
+        "ini": 58.86,
+        "fin": 59.58
+       }
+      ],
+      "trad": "¡Esa lámpara cuesta cien euros!"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "How much are these boots?",
+      "ini": 60.02,
+      "fin": 61.3,
+      "palabras": [
+       {
+        "t": "How",
+        "ini": 60.02,
+        "fin": 60.14
+       },
+       {
+        "t": "much",
+        "ini": 60.2,
+        "fin": 60.42
+       },
+       {
+        "t": "are",
+        "ini": 60.5,
+        "fin": 60.68
+       },
+       {
+        "t": "these",
+        "ini": 60.74,
+        "fin": 60.92
+       },
+       {
+        "t": "boots?",
+        "ini": 61.0,
+        "fin": 61.3
+       }
+      ],
+      "trad": "¿Cuánto cuestan estas botas?"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "Those boots are two hundred and fifty!",
+      "ini": 61.38,
+      "fin": 63.64,
+      "palabras": [
+       {
+        "t": "Those",
+        "ini": 61.38,
+        "fin": 61.58
+       },
+       {
+        "t": "boots",
+        "ini": 61.66,
+        "fin": 61.92
+       },
+       {
+        "t": "are",
+        "ini": 61.98,
+        "fin": 62.14
+       },
+       {
+        "t": "two",
+        "ini": 62.18,
+        "fin": 62.4
+       },
+       {
+        "t": "hundred",
+        "ini": 62.48,
+        "fin": 62.9
+       },
+       {
+        "t": "and",
+        "ini": 62.94,
+        "fin": 63.06
+       },
+       {
+        "t": "fifty!",
+        "ini": 63.18,
+        "fin": 63.64
+       }
+      ],
+      "trad": "¡Esas botas cuestan doscientos cincuenta!"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "And that elephant over there?",
+      "ini": 64.0,
+      "fin": 65.66,
+      "palabras": [
+       {
+        "t": "And",
+        "ini": 64.0,
+        "fin": 64.08
+       },
+       {
+        "t": "that",
+        "ini": 64.16,
+        "fin": 64.34
+       },
+       {
+        "t": "elephant",
+        "ini": 64.4,
+        "fin": 64.86
+       },
+       {
+        "t": "over",
+        "ini": 65.02,
+        "fin": 65.3
+       },
+       {
+        "t": "there?",
+        "ini": 65.36,
+        "fin": 65.66
+       }
+      ],
+      "trad": "¿Y aquel elefante de allí?"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "Three thousand! And it won't fit on the bus!",
+      "ini": 65.98,
+      "fin": 69.0,
+      "palabras": [
+       {
+        "t": "Three",
+        "ini": 65.98,
+        "fin": 66.38
+       },
+       {
+        "t": "thousand!",
+        "ini": 66.52,
+        "fin": 67.1
+       },
+       {
+        "t": "And",
+        "ini": 67.16,
+        "fin": 67.38
+       },
+       {
+        "t": "it",
+        "ini": 67.46,
+        "fin": 67.56
+       },
+       {
+        "t": "won't",
+        "ini": 67.66,
+        "fin": 67.86
+       },
+       {
+        "t": "fit",
+        "ini": 67.92,
+        "fin": 68.1
+       },
+       {
+        "t": "on",
+        "ini": 68.18,
+        "fin": 68.44
+       },
+       {
+        "t": "the",
+        "ini": 68.48,
+        "fin": 68.56
+       },
+       {
+        "t": "bus!",
+        "ini": 68.62,
+        "fin": 69.0
+       }
+      ],
+      "trad": "¡Tres mil! ¡Y no cabe en el autobús!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "How much is this one?",
+      "ini": 71.22,
+      "fin": 72.64,
+      "palabras": [
+       {
+        "t": "How",
+        "ini": 71.22,
+        "fin": 71.42
+       },
+       {
+        "t": "much",
+        "ini": 71.5,
+        "fin": 71.7
+       },
+       {
+        "t": "is",
+        "ini": 71.76,
+        "fin": 71.86
+       },
+       {
+        "t": "this",
+        "ini": 71.92,
+        "fin": 72.2
+       },
+       {
+        "t": "one?",
+        "ini": 72.32,
+        "fin": 72.64
+       }
+      ],
+      "trad": "¿Cuánto cuesta este?"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "How much is that one?",
+      "ini": 73.38,
+      "fin": 74.78,
+      "palabras": [
+       {
+        "t": "How",
+        "ini": 73.38,
+        "fin": 73.6
+       },
+       {
+        "t": "much",
+        "ini": 73.68,
+        "fin": 73.88
+       },
+       {
+        "t": "is",
+        "ini": 73.94,
+        "fin": 74.04
+       },
+       {
+        "t": "that",
+        "ini": 74.1,
+        "fin": 74.42
+       },
+       {
+        "t": "one?",
+        "ini": 74.5,
+        "fin": 74.78
+       }
+      ],
+      "trad": "¿Cuánto cuesta ese?"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "And that one over there?",
+      "ini": 76.1,
+      "fin": 77.74,
+      "palabras": [
+       {
+        "t": "And",
+        "ini": 76.1,
+        "fin": 76.32
+       },
+       {
+        "t": "that",
+        "ini": 76.38,
+        "fin": 76.6
+       },
+       {
+        "t": "one",
+        "ini": 76.68,
+        "fin": 76.82
+       },
+       {
+        "t": "over",
+        "ini": 76.92,
+        "fin": 77.3
+       },
+       {
+        "t": "there?",
+        "ini": 77.38,
+        "fin": 77.74
+       }
+      ],
+      "trad": "¿Y aquel de allí?"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "I've got ten euros and a great big smile!",
+      "ini": 78.9,
+      "fin": 82.5,
+      "palabras": [
+       {
+        "t": "I've",
+        "ini": 78.9,
+        "fin": 79.06
+       },
+       {
+        "t": "got",
+        "ini": 79.12,
+        "fin": 79.3
+       },
+       {
+        "t": "ten",
+        "ini": 79.36,
+        "fin": 79.6
+       },
+       {
+        "t": "euros",
+        "ini": 79.68,
+        "fin": 80.2
+       },
+       {
+        "t": "and",
+        "ini": 80.26,
+        "fin": 80.48
+       },
+       {
+        "t": "a",
+        "ini": 80.52,
+        "fin": 80.66
+       },
+       {
+        "t": "great",
+        "ini": 80.72,
+        "fin": 81.1
+       },
+       {
+        "t": "big",
+        "ini": 81.28,
+        "fin": 81.64
+       },
+       {
+        "t": "smile!",
+        "ini": 81.76,
+        "fin": 82.5
+       }
+      ],
+      "trad": "¡Tengo diez euros y una gran sonrisa!"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "Then, behind that clock, an old radio I see,",
+      "ini": 88.38,
+      "fin": 91.86,
+      "palabras": [
+       {
+        "t": "Then,",
+        "ini": 88.38,
+        "fin": 88.58
+       },
+       {
+        "t": "behind",
+        "ini": 88.68,
+        "fin": 89.18
+       },
+       {
+        "t": "that",
+        "ini": 89.22,
+        "fin": 89.38
+       },
+       {
+        "t": "clock,",
+        "ini": 89.44,
+        "fin": 89.84
+       },
+       {
+        "t": "an",
+        "ini": 90.2,
+        "fin": 90.28
+       },
+       {
+        "t": "old",
+        "ini": 90.34,
+        "fin": 90.52
+       },
+       {
+        "t": "radio",
+        "ini": 90.6,
+        "fin": 91.22
+       },
+       {
+        "t": "I",
+        "ini": 91.36,
+        "fin": 91.44
+       },
+       {
+        "t": "see,",
+        "ini": 91.56,
+        "fin": 91.86
+       }
+      ],
+      "trad": "Entonces, detrás de ese reloj, veo una radio vieja,"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "with two stickers on it: a star and a bee.",
+      "ini": 92.46,
+      "fin": 96.26,
+      "palabras": [
+       {
+        "t": "with",
+        "ini": 92.46,
+        "fin": 92.66
+       },
+       {
+        "t": "two",
+        "ini": 92.74,
+        "fin": 92.94
+       },
+       {
+        "t": "stickers",
+        "ini": 93.12,
+        "fin": 93.7
+       },
+       {
+        "t": "on",
+        "ini": 93.82,
+        "fin": 94.0
+       },
+       {
+        "t": "it:",
+        "ini": 94.06,
+        "fin": 94.16
+       },
+       {
+        "t": "a",
+        "ini": 94.66,
+        "fin": 94.74
+       },
+       {
+        "t": "star",
+        "ini": 94.88,
+        "fin": 95.34
+       },
+       {
+        "t": "and",
+        "ini": 95.42,
+        "fin": 95.74
+       },
+       {
+        "t": "a",
+        "ini": 95.78,
+        "fin": 95.86
+       },
+       {
+        "t": "bee.",
+        "ini": 95.92,
+        "fin": 96.26
+       }
+      ],
+      "trad": "con dos pegatinas: una estrella y una abeja."
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "Grandpa had one like this when he was a boy,",
+      "ini": 97.06,
+      "fin": 100.62,
+      "palabras": [
+       {
+        "t": "Grandpa",
+        "ini": 97.06,
+        "fin": 97.58
+       },
+       {
+        "t": "had",
+        "ini": 97.68,
+        "fin": 97.98
+       },
+       {
+        "t": "one",
+        "ini": 98.1,
+        "fin": 98.28
+       },
+       {
+        "t": "like",
+        "ini": 98.34,
+        "fin": 98.58
+       },
+       {
+        "t": "this",
+        "ini": 98.64,
+        "fin": 98.94
+       },
+       {
+        "t": "when",
+        "ini": 99.02,
+        "fin": 99.22
+       },
+       {
+        "t": "he",
+        "ini": 99.32,
+        "fin": 99.62
+       },
+       {
+        "t": "was",
+        "ini": 99.72,
+        "fin": 100.1
+       },
+       {
+        "t": "a",
+        "ini": 100.14,
+        "fin": 100.2
+       },
+       {
+        "t": "boy,",
+        "ini": 100.26,
+        "fin": 100.62
+       }
+      ],
+      "trad": "El abuelo tenía una como esta cuando era niño,"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "and he always talks about it with so much joy.",
+      "ini": 101.08,
+      "fin": 104.18,
+      "palabras": [
+       {
+        "t": "and",
+        "ini": 101.08,
+        "fin": 101.18
+       },
+       {
+        "t": "he",
+        "ini": 101.24,
+        "fin": 101.44
+       },
+       {
+        "t": "always",
+        "ini": 101.56,
+        "fin": 101.96
+       },
+       {
+        "t": "talks",
+        "ini": 102.02,
+        "fin": 102.28
+       },
+       {
+        "t": "about",
+        "ini": 102.36,
+        "fin": 102.72
+       },
+       {
+        "t": "it",
+        "ini": 102.78,
+        "fin": 102.9
+       },
+       {
+        "t": "with",
+        "ini": 102.94,
+        "fin": 103.06
+       },
+       {
+        "t": "so",
+        "ini": 103.12,
+        "fin": 103.28
+       },
+       {
+        "t": "much",
+        "ini": 103.38,
+        "fin": 103.6
+       },
+       {
+        "t": "joy.",
+        "ini": 103.68,
+        "fin": 104.18
+       }
+      ],
+      "trad": "y siempre habla de ella con tanta alegría."
+     },
+     {
+      "seccion": "Bridge",
+      "texto": "A hundred! Fifty! Twenty! Twelve!",
+      "ini": 105.14,
+      "fin": 108.94,
+      "palabras": [
+       {
+        "t": "A",
+        "ini": 105.14,
+        "fin": 105.22
+       },
+       {
+        "t": "hundred!",
+        "ini": 105.28,
+        "fin": 105.82
+       },
+       {
+        "t": "Fifty!",
+        "ini": 106.36,
+        "fin": 106.86
+       },
+       {
+        "t": "Twenty!",
+        "ini": 107.42,
+        "fin": 107.94
+       },
+       {
+        "t": "Twelve!",
+        "ini": 108.52,
+        "fin": 108.94
+       }
+      ],
+      "trad": "¡Cien! ¡Cincuenta! ¡Veinte! ¡Doce!"
+     },
+     {
+      "seccion": "Bridge",
+      "texto": "I've only got ten… and this cookie!",
+      "ini": 109.54,
+      "fin": 112.74,
+      "palabras": [
+       {
+        "t": "I've",
+        "ini": 109.54,
+        "fin": 109.64
+       },
+       {
+        "t": "only",
+        "ini": 109.7,
+        "fin": 109.86
+       },
+       {
+        "t": "got",
+        "ini": 109.92,
+        "fin": 110.12
+       },
+       {
+        "t": "ten…",
+        "ini": 110.18,
+        "fin": 110.52
+       },
+       {
+        "t": "and",
+        "ini": 111.74,
+        "fin": 112.06
+       },
+       {
+        "t": "this",
+        "ini": 112.12,
+        "fin": 112.28
+       },
+       {
+        "t": "cookie!",
+        "ini": 112.36,
+        "fin": 112.74
+       }
+      ],
+      "trad": "¡Solo tengo diez… y esta galleta!"
+     },
+     {
+      "seccion": "Bridge",
+      "texto": "Ten euros and that cookie! It's a deal!",
+      "ini": 113.98,
+      "fin": 117.8,
+      "palabras": [
+       {
+        "t": "Ten",
+        "ini": 113.98,
+        "fin": 114.48
+       },
+       {
+        "t": "euros",
+        "ini": 114.6,
+        "fin": 115.1
+       },
+       {
+        "t": "and",
+        "ini": 115.16,
+        "fin": 115.34
+       },
+       {
+        "t": "that",
+        "ini": 115.4,
+        "fin": 115.56
+       },
+       {
+        "t": "cookie!",
+        "ini": 115.64,
+        "fin": 116.12
+       },
+       {
+        "t": "It's",
+        "ini": 116.26,
+        "fin": 116.46
+       },
+       {
+        "t": "a",
+        "ini": 116.56,
+        "fin": 116.6
+       },
+       {
+        "t": "deal!",
+        "ini": 116.74,
+        "fin": 117.8
+       }
+      ],
+      "trad": "¡Diez euros y esa galleta! ¡Trato hecho!"
+     },
+     {
+      "seccion": "Verse 4",
+      "texto": "Grandpa opens the present and turns it around,",
+      "ini": 125.44,
+      "fin": 129.06,
+      "palabras": [
+       {
+        "t": "Grandpa",
+        "ini": 125.44,
+        "fin": 125.86
+       },
+       {
+        "t": "opens",
+        "ini": 125.96,
+        "fin": 126.48
+       },
+       {
+        "t": "the",
+        "ini": 126.6,
+        "fin": 126.64
+       },
+       {
+        "t": "present",
+        "ini": 126.72,
+        "fin": 127.34
+       },
+       {
+        "t": "and",
+        "ini": 127.4,
+        "fin": 127.56
+       },
+       {
+        "t": "turns",
+        "ini": 127.64,
+        "fin": 128.08
+       },
+       {
+        "t": "it",
+        "ini": 128.18,
+        "fin": 128.36
+       },
+       {
+        "t": "around,",
+        "ini": 128.44,
+        "fin": 129.06
+       }
+      ],
+      "trad": "El abuelo abre el regalo y le da la vuelta,"
+     },
+     {
+      "seccion": "Verse 4",
+      "texto": "he reads out loud the tiny letters he's found:",
+      "ini": 130.12,
+      "fin": 133.48,
+      "palabras": [
+       {
+        "t": "he",
+        "ini": 130.12,
+        "fin": 130.22
+       },
+       {
+        "t": "reads",
+        "ini": 130.28,
+        "fin": 130.56
+       },
+       {
+        "t": "out",
+        "ini": 130.64,
+        "fin": 130.82
+       },
+       {
+        "t": "loud",
+        "ini": 130.96,
+        "fin": 131.16
+       },
+       {
+        "t": "the",
+        "ini": 131.2,
+        "fin": 131.28
+       },
+       {
+        "t": "tiny",
+        "ini": 131.38,
+        "fin": 131.94
+       },
+       {
+        "t": "letters",
+        "ini": 132.06,
+        "fin": 132.68
+       },
+       {
+        "t": "he's",
+        "ini": 132.74,
+        "fin": 132.96
+       },
+       {
+        "t": "found:",
+        "ini": 133.04,
+        "fin": 133.48
+       }
+      ],
+      "trad": "lee en voz alta las letras pequeñitas que ha encontrado:"
+     },
+     {
+      "seccion": "Verse 4",
+      "texto": "«Ramón, seven years old»… That radio was mine!",
+      "ini": 133.5,
+      "fin": 137.86,
+      "palabras": [
+       {
+        "t": "«Ramón,",
+        "ini": 133.5,
+        "fin": 134.6
+       },
+       {
+        "t": "seven",
+        "ini": 134.76,
+        "fin": 135.0
+       },
+       {
+        "t": "years",
+        "ini": 135.06,
+        "fin": 135.3
+       },
+       {
+        "t": "old»…",
+        "ini": 135.4,
+        "fin": 135.7
+       },
+       {
+        "t": "That",
+        "ini": 136.14,
+        "fin": 136.32
+       },
+       {
+        "t": "radio",
+        "ini": 136.42,
+        "fin": 137.02
+       },
+       {
+        "t": "was",
+        "ini": 137.1,
+        "fin": 137.3
+       },
+       {
+        "t": "mine!",
+        "ini": 137.38,
+        "fin": 137.86
+       }
+      ],
+      "trad": "«Ramón, siete años»… ¡Aquella radio era mía!"
+     },
+     {
+      "seccion": "Verse 4",
+      "texto": "And now we dance to this radio all the time!",
+      "ini": 138.3,
+      "fin": 141.14,
+      "palabras": [
+       {
+        "t": "And",
+        "ini": 138.3,
+        "fin": 138.48
+       },
+       {
+        "t": "now",
+        "ini": 138.6,
+        "fin": 138.8
+       },
+       {
+        "t": "we",
+        "ini": 138.86,
+        "fin": 138.94
+       },
+       {
+        "t": "dance",
+        "ini": 139.0,
+        "fin": 139.24
+       },
+       {
+        "t": "to",
+        "ini": 139.28,
+        "fin": 139.36
+       },
+       {
+        "t": "this",
+        "ini": 139.42,
+        "fin": 139.6
+       },
+       {
+        "t": "radio",
+        "ini": 139.68,
+        "fin": 140.12
+       },
+       {
+        "t": "all",
+        "ini": 140.28,
+        "fin": 140.42
+       },
+       {
+        "t": "the",
+        "ini": 140.48,
+        "fin": 140.56
+       },
+       {
+        "t": "time!",
+        "ini": 140.64,
+        "fin": 141.14
+       }
+      ],
+      "trad": "¡Y ahora bailamos con esta radio todo el tiempo!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "How much is this one?",
+      "ini": 142.24,
+      "fin": 143.6,
+      "palabras": [
+       {
+        "t": "How",
+        "ini": 142.24,
+        "fin": 142.36
+       },
+       {
+        "t": "much",
+        "ini": 142.42,
+        "fin": 142.64
+       },
+       {
+        "t": "is",
+        "ini": 142.72,
+        "fin": 142.86
+       },
+       {
+        "t": "this",
+        "ini": 142.94,
+        "fin": 143.16
+       },
+       {
+        "t": "one?",
+        "ini": 143.28,
+        "fin": 143.6
+       }
+      ],
+      "trad": "¿Cuánto cuesta este?"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "How much is that one?",
+      "ini": 144.42,
+      "fin": 145.76,
+      "palabras": [
+       {
+        "t": "How",
+        "ini": 144.42,
+        "fin": 144.54
+       },
+       {
+        "t": "much",
+        "ini": 144.6,
+        "fin": 144.82
+       },
+       {
+        "t": "is",
+        "ini": 144.92,
+        "fin": 145.04
+       },
+       {
+        "t": "that",
+        "ini": 145.14,
+        "fin": 145.34
+       },
+       {
+        "t": "one?",
+        "ini": 145.46,
+        "fin": 145.76
+       }
+      ],
+      "trad": "¿Cuánto cuesta ese?"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "And that one over there?",
+      "ini": 145.96,
+      "fin": 147.68,
+      "palabras": [
+       {
+        "t": "And",
+        "ini": 145.96,
+        "fin": 146.14
+       },
+       {
+        "t": "that",
+        "ini": 146.2,
+        "fin": 146.42
+       },
+       {
+        "t": "one",
+        "ini": 146.54,
+        "fin": 146.74
+       },
+       {
+        "t": "over",
+        "ini": 146.86,
+        "fin": 147.14
+       },
+       {
+        "t": "there?",
+        "ini": 147.2,
+        "fin": 147.68
+       }
+      ],
+      "trad": "¿Y aquel de allí?"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "I've got ten euros and a great big smile!",
+      "ini": 148.72,
+      "fin": 152.32,
+      "palabras": [
+       {
+        "t": "I've",
+        "ini": 148.72,
+        "fin": 148.88
+       },
+       {
+        "t": "got",
+        "ini": 148.94,
+        "fin": 149.12
+       },
+       {
+        "t": "ten",
+        "ini": 149.22,
+        "fin": 149.42
+       },
+       {
+        "t": "euros",
+        "ini": 149.52,
+        "fin": 150.02
+       },
+       {
+        "t": "and",
+        "ini": 150.1,
+        "fin": 150.28
+       },
+       {
+        "t": "a",
+        "ini": 150.34,
+        "fin": 150.48
+       },
+       {
+        "t": "great",
+        "ini": 150.54,
+        "fin": 151.04
+       },
+       {
+        "t": "big",
+        "ini": 151.12,
+        "fin": 151.38
+       },
+       {
+        "t": "smile!",
+        "ini": 151.5,
+        "fin": 152.32
+       }
+      ],
+      "trad": "¡Tengo diez euros y una gran sonrisa!"
+     },
+     {
+      "seccion": "Outro",
+      "texto": "And how much is this hug? This one is free!",
+      "ini": 160.5,
+      "fin": 164.5,
+      "palabras": [
+       {
+        "t": "And",
+        "ini": 160.5,
+        "fin": 160.64
+       },
+       {
+        "t": "how",
+        "ini": 160.72,
+        "fin": 160.86
+       },
+       {
+        "t": "much",
+        "ini": 160.92,
+        "fin": 161.1
+       },
+       {
+        "t": "is",
+        "ini": 161.16,
+        "fin": 161.26
+       },
+       {
+        "t": "this",
+        "ini": 161.3,
+        "fin": 161.5
+       },
+       {
+        "t": "hug?",
+        "ini": 161.56,
+        "fin": 161.86
+       },
+       {
+        "t": "This",
+        "ini": 162.62,
+        "fin": 162.88
+       },
+       {
+        "t": "one",
+        "ini": 162.96,
+        "fin": 163.2
+       },
+       {
+        "t": "is",
+        "ini": 163.48,
+        "fin": 163.68
+       },
+       {
+        "t": "free!",
+        "ini": 163.86,
+        "fin": 164.5
+       }
+      ],
+      "trad": "¿Y cuánto cuesta este abrazo? ¡Este es gratis!"
+     }
+    ],
+    "duracion": 167.95
+   },
+   "es": {
+    "lineas": [
+     {
+      "seccion": "Intro",
+      "texto": "¡Buenos días a todos! ¡Aquí todo es viejo y todo es precioso!",
+      "ini": 0.78,
+      "fin": 4.32,
+      "palabras": [
+       {
+        "t": "¡Buenos",
+        "ini": 0.78,
+        "fin": 1.18
+       },
+       {
+        "t": "días",
+        "ini": 1.24,
+        "fin": 1.52
+       },
+       {
+        "t": "a",
+        "ini": 1.56,
+        "fin": 1.6
+       },
+       {
+        "t": "todos!",
+        "ini": 1.68,
+        "fin": 2.08
+       },
+       {
+        "t": "¡Aquí",
+        "ini": 2.12,
+        "fin": 2.36
+       },
+       {
+        "t": "todo",
+        "ini": 2.42,
+        "fin": 2.62
+       },
+       {
+        "t": "es",
+        "ini": 2.66,
+        "fin": 2.74
+       },
+       {
+        "t": "viejo",
+        "ini": 2.78,
+        "fin": 3.08
+       },
+       {
+        "t": "y",
+        "ini": 3.12,
+        "fin": 3.16
+       },
+       {
+        "t": "todo",
+        "ini": 3.22,
+        "fin": 3.4
+       },
+       {
+        "t": "es",
+        "ini": 3.42,
+        "fin": 3.5
+       },
+       {
+        "t": "precioso!",
+        "ini": 3.52,
+        "fin": 4.32
+       }
+      ],
+      "trad": "Good morning, everyone! Everything here is old, and everything is beautiful!"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "Es domingo en el mercadillo y ya brilla el sol,",
+      "ini": 8.82,
+      "fin": 12.4,
+      "palabras": [
+       {
+        "t": "Es",
+        "ini": 8.82,
+        "fin": 9.1
+       },
+       {
+        "t": "domingo",
+        "ini": 9.18,
+        "fin": 9.92
+       },
+       {
+        "t": "en",
+        "ini": 10.0,
+        "fin": 10.12
+       },
+       {
+        "t": "el",
+        "ini": 10.18,
+        "fin": 10.32
+       },
+       {
+        "t": "mercadillo",
+        "ini": 10.38,
+        "fin": 11.22
+       },
+       {
+        "t": "y",
+        "ini": 11.26,
+        "fin": 11.28
+       },
+       {
+        "t": "ya",
+        "ini": 11.34,
+        "fin": 11.44
+       },
+       {
+        "t": "brilla",
+        "ini": 11.5,
+        "fin": 11.8
+       },
+       {
+        "t": "el",
+        "ini": 11.84,
+        "fin": 11.92
+       },
+       {
+        "t": "sol,",
+        "ini": 12.04,
+        "fin": 12.4
+       }
+      ],
+      "trad": "It's Sunday at the flea market and the sun is already shining,"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "busco un regalo para mi abuelo Ramón.",
+      "ini": 13.12,
+      "fin": 16.76,
+      "palabras": [
+       {
+        "t": "busco",
+        "ini": 13.12,
+        "fin": 13.64
+       },
+       {
+        "t": "un",
+        "ini": 13.74,
+        "fin": 13.86
+       },
+       {
+        "t": "regalo",
+        "ini": 13.96,
+        "fin": 14.6
+       },
+       {
+        "t": "para",
+        "ini": 14.74,
+        "fin": 14.96
+       },
+       {
+        "t": "mi",
+        "ini": 15.0,
+        "fin": 15.1
+       },
+       {
+        "t": "abuelo",
+        "ini": 15.14,
+        "fin": 16.02
+       },
+       {
+        "t": "Ramón.",
+        "ini": 16.1,
+        "fin": 16.76
+       }
+      ],
+      "trad": "I'm looking for a gift for my grandpa Ramón."
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "Tengo diez euros, los he contado otra vez:",
+      "ini": 17.5,
+      "fin": 21.12,
+      "palabras": [
+       {
+        "t": "Tengo",
+        "ini": 17.5,
+        "fin": 18.22
+       },
+       {
+        "t": "diez",
+        "ini": 18.26,
+        "fin": 18.54
+       },
+       {
+        "t": "euros,",
+        "ini": 18.62,
+        "fin": 19.04
+       },
+       {
+        "t": "los",
+        "ini": 19.1,
+        "fin": 19.22
+       },
+       {
+        "t": "he",
+        "ini": 19.26,
+        "fin": 19.34
+       },
+       {
+        "t": "contado",
+        "ini": 19.38,
+        "fin": 20.18
+       },
+       {
+        "t": "otra",
+        "ini": 20.32,
+        "fin": 20.7
+       },
+       {
+        "t": "vez:",
+        "ini": 20.76,
+        "fin": 21.12
+       }
+      ],
+      "trad": "I have ten euros, I've counted them again:"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "uno, dos, tres… ¡y así hasta diez!",
+      "ini": 21.96,
+      "fin": 25.44,
+      "palabras": [
+       {
+        "t": "uno,",
+        "ini": 21.96,
+        "fin": 22.48
+       },
+       {
+        "t": "dos,",
+        "ini": 22.66,
+        "fin": 22.86
+       },
+       {
+        "t": "tres…",
+        "ini": 22.94,
+        "fin": 23.3
+       },
+       {
+        "t": "¡y",
+        "ini": 23.32,
+        "fin": 23.78
+       },
+       {
+        "t": "así",
+        "ini": 23.84,
+        "fin": 24.38
+       },
+       {
+        "t": "hasta",
+        "ini": 24.42,
+        "fin": 25.04
+       },
+       {
+        "t": "diez!",
+        "ini": 25.1,
+        "fin": 25.44
+       }
+      ],
+      "trad": "one, two, three… and so on up to ten!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¿Cuánto cuesta este?",
+      "ini": 26.69,
+      "fin": 29.86,
+      "palabras": [
+       {
+        "t": "¿Cuánto",
+        "ini": 26.69,
+        "fin": 27.14
+       },
+       {
+        "t": "cuesta",
+        "ini": 27.26,
+        "fin": 28.36
+       },
+       {
+        "t": "este?",
+        "ini": 28.46,
+        "fin": 29.86
+       }
+      ],
+      "trad": "How much is this one?"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¿Cuánto cuesta ese?",
+      "ini": 30.52,
+      "fin": 34.22,
+      "palabras": [
+       {
+        "t": "¿Cuánto",
+        "ini": 30.52,
+        "fin": 31.5
+       },
+       {
+        "t": "cuesta",
+        "ini": 31.64,
+        "fin": 32.7
+       },
+       {
+        "t": "ese?",
+        "ini": 32.84,
+        "fin": 34.22
+       }
+      ],
+      "trad": "How much is that one?"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¿Y aquel de allí?",
+      "ini": 34.96,
+      "fin": 37.5,
+      "palabras": [
+       {
+        "t": "¿Y",
+        "ini": 34.96,
+        "fin": 35.72
+       },
+       {
+        "t": "aquel",
+        "ini": 35.78,
+        "fin": 36.48
+       },
+       {
+        "t": "de",
+        "ini": 36.54,
+        "fin": 36.66
+       },
+       {
+        "t": "allí?",
+        "ini": 36.72,
+        "fin": 37.5
+       }
+      ],
+      "trad": "And that one over there?"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¡Tengo diez euros y una gran sonrisa!",
+      "ini": 39.24,
+      "fin": 43.08,
+      "palabras": [
+       {
+        "t": "¡Tengo",
+        "ini": 39.24,
+        "fin": 40.02
+       },
+       {
+        "t": "diez",
+        "ini": 40.08,
+        "fin": 40.32
+       },
+       {
+        "t": "euros",
+        "ini": 40.46,
+        "fin": 41.24
+       },
+       {
+        "t": "y",
+        "ini": 41.46,
+        "fin": 41.52
+       },
+       {
+        "t": "una",
+        "ini": 41.6,
+        "fin": 41.94
+       },
+       {
+        "t": "gran",
+        "ini": 42.0,
+        "fin": 42.22
+       },
+       {
+        "t": "sonrisa!",
+        "ini": 42.3,
+        "fin": 43.08
+       }
+      ],
+      "trad": "I have ten euros and a big smile!"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "¿Cuánto cuesta esta lámpara?",
+      "ini": 43.34,
+      "fin": 47.18,
+      "palabras": [
+       {
+        "t": "¿Cuánto",
+        "ini": 43.34,
+        "fin": 44.58
+       },
+       {
+        "t": "cuesta",
+        "ini": 44.72,
+        "fin": 45.36
+       },
+       {
+        "t": "esta",
+        "ini": 45.9,
+        "fin": 46.34
+       },
+       {
+        "t": "lámpara?",
+        "ini": 46.4,
+        "fin": 47.18
+       }
+      ],
+      "trad": "How much does this lamp cost?"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "¡Esa lámpara cuesta cien euros!",
+      "ini": 48.04,
+      "fin": 51.96,
+      "palabras": [
+       {
+        "t": "¡Esa",
+        "ini": 48.04,
+        "fin": 49.0
+       },
+       {
+        "t": "lámpara",
+        "ini": 49.1,
+        "fin": 50.06
+       },
+       {
+        "t": "cuesta",
+        "ini": 50.22,
+        "fin": 50.86
+       },
+       {
+        "t": "cien",
+        "ini": 51.0,
+        "fin": 51.32
+       },
+       {
+        "t": "euros!",
+        "ini": 51.4,
+        "fin": 51.96
+       }
+      ],
+      "trad": "That lamp costs one hundred euros!"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "¿Cuánto cuestan estas botas?",
+      "ini": 52.0,
+      "fin": 56.18,
+      "palabras": [
+       {
+        "t": "¿Cuánto",
+        "ini": 52.0,
+        "fin": 53.34
+       },
+       {
+        "t": "cuestan",
+        "ini": 53.46,
+        "fin": 54.22
+       },
+       {
+        "t": "estas",
+        "ini": 54.6,
+        "fin": 55.3
+       },
+       {
+        "t": "botas?",
+        "ini": 55.38,
+        "fin": 56.18
+       }
+      ],
+      "trad": "How much do these boots cost?"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "¡Esas botas, doscientos cincuenta!",
+      "ini": 56.26,
+      "fin": 60.66,
+      "palabras": [
+       {
+        "t": "¡Esas",
+        "ini": 56.26,
+        "fin": 57.76
+       },
+       {
+        "t": "botas,",
+        "ini": 57.86,
+        "fin": 58.5
+       },
+       {
+        "t": "doscientos",
+        "ini": 58.64,
+        "fin": 59.64
+       },
+       {
+        "t": "cincuenta!",
+        "ini": 59.72,
+        "fin": 60.66
+       }
+      ],
+      "trad": "Those boots, two hundred fifty!"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "¿Y aquel elefante de allí?",
+      "ini": 60.68,
+      "fin": 64.6,
+      "palabras": [
+       {
+        "t": "¿Y",
+        "ini": 60.68,
+        "fin": 61.96
+       },
+       {
+        "t": "aquel",
+        "ini": 62.0,
+        "fin": 62.62
+       },
+       {
+        "t": "elefante",
+        "ini": 62.7,
+        "fin": 63.82
+       },
+       {
+        "t": "de",
+        "ini": 64.08,
+        "fin": 64.16
+       },
+       {
+        "t": "allí?",
+        "ini": 64.22,
+        "fin": 64.6
+       }
+      ],
+      "trad": "And that elephant over there?"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "¡Tres mil! ¡Y no cabe en el autobús!",
+      "ini": 64.6,
+      "fin": 69.14,
+      "palabras": [
+       {
+        "t": "¡Tres",
+        "ini": 64.6,
+        "fin": 65.42
+       },
+       {
+        "t": "mil!",
+        "ini": 65.5,
+        "fin": 65.9
+       },
+       {
+        "t": "¡Y",
+        "ini": 65.92,
+        "fin": 66.2
+       },
+       {
+        "t": "no",
+        "ini": 66.28,
+        "fin": 66.42
+       },
+       {
+        "t": "cabe",
+        "ini": 66.56,
+        "fin": 67.16
+       },
+       {
+        "t": "en",
+        "ini": 67.44,
+        "fin": 67.64
+       },
+       {
+        "t": "el",
+        "ini": 67.76,
+        "fin": 68.06
+       },
+       {
+        "t": "autobús!",
+        "ini": 68.12,
+        "fin": 69.14
+       }
+      ],
+      "trad": "Three thousand! And it doesn't fit on the bus!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¿Cuánto cuesta este?",
+      "ini": 69.26,
+      "fin": 73.36,
+      "palabras": [
+       {
+        "t": "¿Cuánto",
+        "ini": 69.26,
+        "fin": 70.76
+       },
+       {
+        "t": "cuesta",
+        "ini": 70.9,
+        "fin": 71.98
+       },
+       {
+        "t": "este?",
+        "ini": 72.1,
+        "fin": 73.36
+       }
+      ],
+      "trad": "How much is this one?"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¿Cuánto cuesta ese?",
+      "ini": 74.16,
+      "fin": 77.86,
+      "palabras": [
+       {
+        "t": "¿Cuánto",
+        "ini": 74.16,
+        "fin": 75.14
+       },
+       {
+        "t": "cuesta",
+        "ini": 75.28,
+        "fin": 76.04
+       },
+       {
+        "t": "ese?",
+        "ini": 76.46,
+        "fin": 77.86
+       }
+      ],
+      "trad": "How much is that one?"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¿Y aquel de allí?",
+      "ini": 78.56,
+      "fin": 81.14,
+      "palabras": [
+       {
+        "t": "¿Y",
+        "ini": 78.56,
+        "fin": 79.36
+       },
+       {
+        "t": "aquel",
+        "ini": 79.42,
+        "fin": 80.12
+       },
+       {
+        "t": "de",
+        "ini": 80.18,
+        "fin": 80.28
+       },
+       {
+        "t": "allí?",
+        "ini": 80.32,
+        "fin": 81.14
+       }
+      ],
+      "trad": "And that one over there?"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¡Tengo diez euros y una gran sonrisa!",
+      "ini": 82.9,
+      "fin": 86.98,
+      "palabras": [
+       {
+        "t": "¡Tengo",
+        "ini": 82.9,
+        "fin": 83.58
+       },
+       {
+        "t": "diez",
+        "ini": 83.72,
+        "fin": 84.0
+       },
+       {
+        "t": "euros",
+        "ini": 84.12,
+        "fin": 84.88
+       },
+       {
+        "t": "y",
+        "ini": 85.1,
+        "fin": 85.16
+       },
+       {
+        "t": "una",
+        "ini": 85.24,
+        "fin": 85.58
+       },
+       {
+        "t": "gran",
+        "ini": 85.66,
+        "fin": 85.86
+       },
+       {
+        "t": "sonrisa!",
+        "ini": 85.92,
+        "fin": 86.98
+       }
+      ],
+      "trad": "I have ten euros and a big smile!"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "Y detrás de ese reloj veo una radio vieja,",
+      "ini": 87.34,
+      "fin": 91.16,
+      "palabras": [
+       {
+        "t": "Y",
+        "ini": 87.34,
+        "fin": 87.62
+       },
+       {
+        "t": "detrás",
+        "ini": 87.68,
+        "fin": 88.04
+       },
+       {
+        "t": "de",
+        "ini": 88.1,
+        "fin": 88.22
+       },
+       {
+        "t": "ese",
+        "ini": 88.22,
+        "fin": 88.6
+       },
+       {
+        "t": "reloj",
+        "ini": 88.78,
+        "fin": 89.16
+       },
+       {
+        "t": "veo",
+        "ini": 89.22,
+        "fin": 89.6
+       },
+       {
+        "t": "una",
+        "ini": 89.78,
+        "fin": 89.98
+       },
+       {
+        "t": "radio",
+        "ini": 90.04,
+        "fin": 90.48
+       },
+       {
+        "t": "vieja,",
+        "ini": 90.58,
+        "fin": 91.16
+       }
+      ],
+      "trad": "And behind that clock I see an old radio,"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "con dos pegatinas: una estrella y una abeja.",
+      "ini": 91.66,
+      "fin": 95.58,
+      "palabras": [
+       {
+        "t": "con",
+        "ini": 91.66,
+        "fin": 91.98
+       },
+       {
+        "t": "dos",
+        "ini": 92.02,
+        "fin": 92.16
+       },
+       {
+        "t": "pegatinas:",
+        "ini": 92.22,
+        "fin": 93.28
+       },
+       {
+        "t": "una",
+        "ini": 93.42,
+        "fin": 93.62
+       },
+       {
+        "t": "estrella",
+        "ini": 93.64,
+        "fin": 94.34
+       },
+       {
+        "t": "y",
+        "ini": 94.4,
+        "fin": 94.44
+       },
+       {
+        "t": "una",
+        "ini": 94.56,
+        "fin": 94.78
+       },
+       {
+        "t": "abeja.",
+        "ini": 94.82,
+        "fin": 95.58
+       }
+      ],
+      "trad": "with two stickers: a star and a bee."
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "El abuelo tenía una así cuando era niño,",
+      "ini": 96.1,
+      "fin": 99.82,
+      "palabras": [
+       {
+        "t": "El",
+        "ini": 96.1,
+        "fin": 96.4
+       },
+       {
+        "t": "abuelo",
+        "ini": 96.46,
+        "fin": 96.96
+       },
+       {
+        "t": "tenía",
+        "ini": 97.1,
+        "fin": 97.8
+       },
+       {
+        "t": "una",
+        "ini": 97.86,
+        "fin": 98.0
+       },
+       {
+        "t": "así",
+        "ini": 98.04,
+        "fin": 98.44
+       },
+       {
+        "t": "cuando",
+        "ini": 98.56,
+        "fin": 98.84
+       },
+       {
+        "t": "era",
+        "ini": 98.88,
+        "fin": 99.22
+       },
+       {
+        "t": "niño,",
+        "ini": 99.28,
+        "fin": 99.82
+       }
+      ],
+      "trad": "Grandpa had one like that when he was a boy,"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "y siempre habla de ella con mucho cariño.",
+      "ini": 100.16,
+      "fin": 104.44,
+      "palabras": [
+       {
+        "t": "y",
+        "ini": 100.16,
+        "fin": 100.22
+       },
+       {
+        "t": "siempre",
+        "ini": 100.36,
+        "fin": 100.92
+       },
+       {
+        "t": "habla",
+        "ini": 100.98,
+        "fin": 101.42
+       },
+       {
+        "t": "de",
+        "ini": 101.48,
+        "fin": 101.58
+       },
+       {
+        "t": "ella",
+        "ini": 101.66,
+        "fin": 102.14
+       },
+       {
+        "t": "con",
+        "ini": 102.56,
+        "fin": 102.86
+       },
+       {
+        "t": "mucho",
+        "ini": 102.94,
+        "fin": 103.26
+       },
+       {
+        "t": "cariño.",
+        "ini": 103.36,
+        "fin": 104.44
+       }
+      ],
+      "trad": "and he always talks about it with a lot of love."
+     },
+     {
+      "seccion": "Bridge",
+      "texto": "¡Cien! ¡Cincuenta! ¡Veinte! ¡Doce!",
+      "ini": 106.97,
+      "fin": 110.86,
+      "palabras": [
+       {
+        "t": "¡Cien!",
+        "ini": 106.97,
+        "fin": 107.42
+       },
+       {
+        "t": "¡Cincuenta!",
+        "ini": 107.7,
+        "fin": 108.78
+       },
+       {
+        "t": "¡Veinte!",
+        "ini": 109.06,
+        "fin": 109.88
+       },
+       {
+        "t": "¡Doce!",
+        "ini": 110.16,
+        "fin": 110.86
+       }
+      ],
+      "trad": "One hundred! Fifty! Twenty! Twelve!"
+     },
+     {
+      "seccion": "Bridge",
+      "texto": "Solo tengo diez… ¡y esta galleta!",
+      "ini": 111.26,
+      "fin": 116.32,
+      "palabras": [
+       {
+        "t": "Solo",
+        "ini": 111.26,
+        "fin": 112.24
+       },
+       {
+        "t": "tengo",
+        "ini": 112.36,
+        "fin": 113.02
+       },
+       {
+        "t": "diez…",
+        "ini": 113.46,
+        "fin": 114.0
+       },
+       {
+        "t": "¡y",
+        "ini": 114.52,
+        "fin": 114.6
+       },
+       {
+        "t": "esta",
+        "ini": 114.64,
+        "fin": 115.3
+       },
+       {
+        "t": "galleta!",
+        "ini": 115.36,
+        "fin": 116.32
+       }
+      ],
+      "trad": "I only have ten… and this cookie!"
+     },
+     {
+      "seccion": "Bridge",
+      "texto": "¡Diez euros y esa galleta! ¡Trato hecho!",
+      "ini": 116.36,
+      "fin": 121.88,
+      "palabras": [
+       {
+        "t": "¡Diez",
+        "ini": 116.36,
+        "fin": 117.06
+       },
+       {
+        "t": "euros",
+        "ini": 117.22,
+        "fin": 117.78
+       },
+       {
+        "t": "y",
+        "ini": 117.82,
+        "fin": 117.9
+       },
+       {
+        "t": "esa",
+        "ini": 117.96,
+        "fin": 118.36
+       },
+       {
+        "t": "galleta!",
+        "ini": 118.64,
+        "fin": 119.66
+       },
+       {
+        "t": "¡Trato",
+        "ini": 119.98,
+        "fin": 121.08
+       },
+       {
+        "t": "hecho!",
+        "ini": 121.16,
+        "fin": 121.88
+       }
+      ],
+      "trad": "Ten euros and that cookie! It's a deal!"
+     },
+     {
+      "seccion": "Verse 4",
+      "texto": "El abuelo abre el regalo y le da la vuelta,",
+      "ini": 125.56,
+      "fin": 129.36,
+      "palabras": [
+       {
+        "t": "El",
+        "ini": 125.56,
+        "fin": 125.88
+       },
+       {
+        "t": "abuelo",
+        "ini": 125.94,
+        "fin": 126.52
+       },
+       {
+        "t": "abre",
+        "ini": 126.66,
+        "fin": 127.06
+       },
+       {
+        "t": "el",
+        "ini": 127.1,
+        "fin": 127.1
+       },
+       {
+        "t": "regalo",
+        "ini": 127.18,
+        "fin": 127.82
+       },
+       {
+        "t": "y",
+        "ini": 127.88,
+        "fin": 128.0
+       },
+       {
+        "t": "le",
+        "ini": 128.06,
+        "fin": 128.16
+       },
+       {
+        "t": "da",
+        "ini": 128.22,
+        "fin": 128.42
+       },
+       {
+        "t": "la",
+        "ini": 128.5,
+        "fin": 128.66
+       },
+       {
+        "t": "vuelta,",
+        "ini": 128.74,
+        "fin": 129.36
+       }
+      ],
+      "trad": "Grandpa opens the gift and turns it over,"
+     },
+     {
+      "seccion": "Verse 4",
+      "texto": "y lee en voz alta unas letras pequeñas:",
+      "ini": 129.94,
+      "fin": 133.78,
+      "palabras": [
+       {
+        "t": "y",
+        "ini": 129.94,
+        "fin": 130.16
+       },
+       {
+        "t": "lee",
+        "ini": 130.22,
+        "fin": 130.38
+       },
+       {
+        "t": "en",
+        "ini": 130.46,
+        "fin": 130.6
+       },
+       {
+        "t": "voz",
+        "ini": 130.66,
+        "fin": 130.94
+       },
+       {
+        "t": "alta",
+        "ini": 131.04,
+        "fin": 131.46
+       },
+       {
+        "t": "unas",
+        "ini": 131.64,
+        "fin": 131.96
+       },
+       {
+        "t": "letras",
+        "ini": 132.02,
+        "fin": 132.72
+       },
+       {
+        "t": "pequeñas:",
+        "ini": 132.84,
+        "fin": 133.78
+       }
+      ],
+      "trad": "and reads some small letters out loud:"
+     },
+     {
+      "seccion": "Verse 4",
+      "texto": "«Ramón, siete años»… ¡Aquella radio era mía!",
+      "ini": 133.9,
+      "fin": 137.78,
+      "palabras": [
+       {
+        "t": "«Ramón,",
+        "ini": 133.9,
+        "fin": 134.46
+       },
+       {
+        "t": "siete",
+        "ini": 134.58,
+        "fin": 134.98
+       },
+       {
+        "t": "años»…",
+        "ini": 135.14,
+        "fin": 135.66
+       },
+       {
+        "t": "¡Aquella",
+        "ini": 135.7,
+        "fin": 136.28
+       },
+       {
+        "t": "radio",
+        "ini": 136.4,
+        "fin": 136.92
+       },
+       {
+        "t": "era",
+        "ini": 137.04,
+        "fin": 137.36
+       },
+       {
+        "t": "mía!",
+        "ini": 137.5,
+        "fin": 137.78
+       }
+      ],
+      "trad": "«Ramón, seven years old»… That radio was mine!"
+     },
+     {
+      "seccion": "Verse 4",
+      "texto": "¡Con esta radio bailamos cada día!",
+      "ini": 137.86,
+      "fin": 141.48,
+      "palabras": [
+       {
+        "t": "¡Con",
+        "ini": 137.86,
+        "fin": 138.04
+       },
+       {
+        "t": "esta",
+        "ini": 138.1,
+        "fin": 138.48
+       },
+       {
+        "t": "radio",
+        "ini": 138.6,
+        "fin": 139.3
+       },
+       {
+        "t": "bailamos",
+        "ini": 139.38,
+        "fin": 140.16
+       },
+       {
+        "t": "cada",
+        "ini": 140.22,
+        "fin": 140.68
+       },
+       {
+        "t": "día!",
+        "ini": 140.78,
+        "fin": 141.48
+       }
+      ],
+      "trad": "We dance to this radio every day!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "¿Cuánto cuesta este?",
+      "ini": 143.41,
+      "fin": 145.74,
+      "palabras": [
+       {
+        "t": "¿Cuánto",
+        "ini": 143.41,
+        "fin": 143.86
+       },
+       {
+        "t": "cuesta",
+        "ini": 143.98,
+        "fin": 144.78
+       },
+       {
+        "t": "este?",
+        "ini": 145.14,
+        "fin": 145.74
+       }
+      ],
+      "trad": "How much is this one?"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "¿Cuánto cuesta ese?",
+      "ini": 145.76,
+      "fin": 149.02,
+      "palabras": [
+       {
+        "t": "¿Cuánto",
+        "ini": 145.76,
+        "fin": 146.98
+       },
+       {
+        "t": "cuesta",
+        "ini": 147.26,
+        "fin": 148.34
+       },
+       {
+        "t": "ese?",
+        "ini": 148.46,
+        "fin": 149.02
+       }
+      ],
+      "trad": "How much is that one?"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "¿Y aquel de allí?",
+      "ini": 149.02,
+      "fin": 150.82,
+      "palabras": [
+       {
+        "t": "¿Y",
+        "ini": 149.02,
+        "fin": 149.52
+       },
+       {
+        "t": "aquel",
+        "ini": 149.56,
+        "fin": 150.18
+       },
+       {
+        "t": "de",
+        "ini": 150.24,
+        "fin": 150.34
+       },
+       {
+        "t": "allí?",
+        "ini": 150.4,
+        "fin": 150.82
+       }
+      ],
+      "trad": "And that one over there?"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "¡Tengo diez euros y una gran sonrisa!",
+      "ini": 150.88,
+      "fin": 155.7,
+      "palabras": [
+       {
+        "t": "¡Tengo",
+        "ini": 150.88,
+        "fin": 152.38
+       },
+       {
+        "t": "diez",
+        "ini": 152.44,
+        "fin": 152.74
+       },
+       {
+        "t": "euros",
+        "ini": 152.86,
+        "fin": 153.54
+       },
+       {
+        "t": "y",
+        "ini": 153.82,
+        "fin": 153.88
+       },
+       {
+        "t": "una",
+        "ini": 154.0,
+        "fin": 154.18
+       },
+       {
+        "t": "gran",
+        "ini": 154.22,
+        "fin": 154.5
+       },
+       {
+        "t": "sonrisa!",
+        "ini": 154.66,
+        "fin": 155.7
+       }
+      ],
+      "trad": "I have ten euros and a big smile!"
+     },
+     {
+      "seccion": "Outro",
+      "texto": "¿Y cuánto cuesta este abrazo? ¡Este es gratis!",
+      "ini": 159.91,
+      "fin": 164.96,
+      "palabras": [
+       {
+        "t": "¿Y",
+        "ini": 159.91,
+        "fin": 160.36
+       },
+       {
+        "t": "cuánto",
+        "ini": 160.46,
+        "fin": 160.96
+       },
+       {
+        "t": "cuesta",
+        "ini": 161.04,
+        "fin": 161.42
+       },
+       {
+        "t": "este",
+        "ini": 161.46,
+        "fin": 161.66
+       },
+       {
+        "t": "abrazo?",
+        "ini": 161.7,
+        "fin": 162.24
+       },
+       {
+        "t": "¡Este",
+        "ini": 162.26,
+        "fin": 163.3
+       },
+       {
+        "t": "es",
+        "ini": 163.34,
+        "fin": 163.46
+       },
+       {
+        "t": "gratis!",
+        "ini": 163.52,
+        "fin": 164.96
+       }
+      ],
+      "trad": "And how much does this hug cost? This one is free!"
+     }
+    ],
+    "duracion": 167.95
+   },
+   "preguntas": [
+    {
+     "en": "Who is the present for?",
+     "en_op": [
+      "For Grandpa",
+      "For the seller",
+      "For her sister"
+     ],
+     "es": "¿Para quién es el regalo?",
+     "es_op": [
+      "Para el abuelo",
+      "Para el vendedor",
+      "Para su hermana"
+     ]
+    },
+    {
+     "en": "How did the girl pay for the radio?",
+     "en_op": [
+      "With ten euros and a cookie",
+      "With a hundred euros",
+      "With a pair of boots"
+     ],
+     "es": "¿Cómo pagó la niña la radio?",
+     "es_op": [
+      "Con diez euros y una galleta",
+      "Con cien euros",
+      "Con unas botas"
+     ]
+    },
+    {
+     "en": "Complete: «How much are ___ boots?»",
+     "en_op": [
+      "these",
+      "this",
+      "that"
+     ],
+     "es": "Completa: «¿Cuánto cuestan ___ botas?»",
+     "es_op": [
+      "estas",
+      "esta",
+      "este"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "33-cuando-den-las-doce",
+   "titulo_en": "When the Clock Strikes Twelve",
+   "titulo_es": "Cuando den las doce",
+   "ensena_en": "when + present to talk about the future (when the clock strikes twelve, we'll eat the grapes; when I'm ten, I'll play the drums), and telling the time (five to twelve, twenty past twelve), inside a funny New Year's Eve story",
+   "ensena_es": "cuando + subjuntivo para hablar del futuro (cuando den las doce, comeremos uvas; cuando tenga diez años, tocaré la batería), que en inglés va en presente, y decir la hora (las doce menos cinco, las doce y veinte), en una historia de risa de Nochevieja",
+   "en": {
+    "lineas": [
+     {
+      "seccion": "Chorus",
+      "texto": "When the clock strikes twelve, we'll eat the grapes!",
+      "ini": 0.08,
+      "fin": 4.02,
+      "palabras": [
+       {
+        "t": "When",
+        "ini": 0.08,
+        "fin": 0.28
+       },
+       {
+        "t": "the",
+        "ini": 0.34,
+        "fin": 0.44
+       },
+       {
+        "t": "clock",
+        "ini": 0.54,
+        "fin": 0.9
+       },
+       {
+        "t": "strikes",
+        "ini": 1.02,
+        "fin": 1.48
+       },
+       {
+        "t": "twelve,",
+        "ini": 1.56,
+        "fin": 2.04
+       },
+       {
+        "t": "we'll",
+        "ini": 2.36,
+        "fin": 2.62
+       },
+       {
+        "t": "eat",
+        "ini": 2.68,
+        "fin": 3.04
+       },
+       {
+        "t": "the",
+        "ini": 3.12,
+        "fin": 3.48
+       },
+       {
+        "t": "grapes!",
+        "ini": 3.56,
+        "fin": 4.02
+       }
+      ],
+      "trad": "¡Cuando el reloj dé las doce, comeremos las uvas!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "When there's music, we'll dance a lot!",
+      "ini": 4.14,
+      "fin": 7.72,
+      "palabras": [
+       {
+        "t": "When",
+        "ini": 4.14,
+        "fin": 4.32
+       },
+       {
+        "t": "there's",
+        "ini": 4.36,
+        "fin": 4.58
+       },
+       {
+        "t": "music,",
+        "ini": 4.66,
+        "fin": 5.3
+       },
+       {
+        "t": "we'll",
+        "ini": 5.38,
+        "fin": 5.58
+       },
+       {
+        "t": "dance",
+        "ini": 5.64,
+        "fin": 6.14
+       },
+       {
+        "t": "a",
+        "ini": 6.2,
+        "fin": 6.54
+       },
+       {
+        "t": "lot!",
+        "ini": 6.66,
+        "fin": 7.72
+       }
+      ],
+      "trad": "¡Cuando haya música, bailaremos mucho!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "When the new year comes, we'll hug each other!",
+      "ini": 8.16,
+      "fin": 12.06,
+      "palabras": [
+       {
+        "t": "When",
+        "ini": 8.16,
+        "fin": 8.36
+       },
+       {
+        "t": "the",
+        "ini": 8.42,
+        "fin": 8.52
+       },
+       {
+        "t": "new",
+        "ini": 8.68,
+        "fin": 9.08
+       },
+       {
+        "t": "year",
+        "ini": 9.2,
+        "fin": 9.54
+       },
+       {
+        "t": "comes,",
+        "ini": 9.66,
+        "fin": 10.1
+       },
+       {
+        "t": "we'll",
+        "ini": 10.42,
+        "fin": 10.62
+       },
+       {
+        "t": "hug",
+        "ini": 10.68,
+        "fin": 11.18
+       },
+       {
+        "t": "each",
+        "ini": 11.26,
+        "fin": 11.64
+       },
+       {
+        "t": "other!",
+        "ini": 11.74,
+        "fin": 12.06
+       }
+      ],
+      "trad": "¡Cuando llegue el año nuevo, nos abrazaremos!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "When the clock strikes twelve, we'll sing together!",
+      "ini": 12.42,
+      "fin": 15.16,
+      "palabras": [
+       {
+        "t": "When",
+        "ini": 12.42,
+        "fin": 12.52
+       },
+       {
+        "t": "the",
+        "ini": 12.54,
+        "fin": 12.6
+       },
+       {
+        "t": "clock",
+        "ini": 12.64,
+        "fin": 12.84
+       },
+       {
+        "t": "strikes",
+        "ini": 12.88,
+        "fin": 13.12
+       },
+       {
+        "t": "twelve,",
+        "ini": 13.18,
+        "fin": 13.46
+       },
+       {
+        "t": "we'll",
+        "ini": 13.5,
+        "fin": 13.62
+       },
+       {
+        "t": "sing",
+        "ini": 13.72,
+        "fin": 14.1
+       },
+       {
+        "t": "together!",
+        "ini": 14.22,
+        "fin": 15.16
+       }
+      ],
+      "trad": "¡Cuando el reloj dé las doce, cantaremos juntos!"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "Grandma puts twelve grapes in every glass,",
+      "ini": 16.66,
+      "fin": 20.2,
+      "palabras": [
+       {
+        "t": "Grandma",
+        "ini": 16.66,
+        "fin": 17.38
+       },
+       {
+        "t": "puts",
+        "ini": 17.44,
+        "fin": 17.66
+       },
+       {
+        "t": "twelve",
+        "ini": 17.7,
+        "fin": 18.14
+       },
+       {
+        "t": "grapes",
+        "ini": 18.2,
+        "fin": 18.5
+       },
+       {
+        "t": "in",
+        "ini": 18.58,
+        "fin": 18.72
+       },
+       {
+        "t": "every",
+        "ini": 18.9,
+        "fin": 19.54
+       },
+       {
+        "t": "glass,",
+        "ini": 19.64,
+        "fin": 20.2
+       }
+      ],
+      "trad": "La abuela pone doce uvas en cada vaso,"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "and Dad is wearing a golden hat.",
+      "ini": 20.5,
+      "fin": 24.16,
+      "palabras": [
+       {
+        "t": "and",
+        "ini": 20.5,
+        "fin": 20.68
+       },
+       {
+        "t": "Dad",
+        "ini": 20.78,
+        "fin": 21.28
+       },
+       {
+        "t": "is",
+        "ini": 21.38,
+        "fin": 21.64
+       },
+       {
+        "t": "wearing",
+        "ini": 21.76,
+        "fin": 22.52
+       },
+       {
+        "t": "a",
+        "ini": 22.58,
+        "fin": 22.68
+       },
+       {
+        "t": "golden",
+        "ini": 22.78,
+        "fin": 23.64
+       },
+       {
+        "t": "hat.",
+        "ini": 23.8,
+        "fin": 24.16
+       }
+      ],
+      "trad": "y papá lleva un gorro dorado."
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "We look at the clock on the kitchen wall:",
+      "ini": 24.56,
+      "fin": 28.2,
+      "palabras": [
+       {
+        "t": "We",
+        "ini": 24.56,
+        "fin": 24.7
+       },
+       {
+        "t": "look",
+        "ini": 24.8,
+        "fin": 25.22
+       },
+       {
+        "t": "at",
+        "ini": 25.32,
+        "fin": 25.48
+       },
+       {
+        "t": "the",
+        "ini": 25.54,
+        "fin": 25.64
+       },
+       {
+        "t": "clock",
+        "ini": 25.72,
+        "fin": 26.28
+       },
+       {
+        "t": "on",
+        "ini": 26.36,
+        "fin": 26.5
+       },
+       {
+        "t": "the",
+        "ini": 26.56,
+        "fin": 26.66
+       },
+       {
+        "t": "kitchen",
+        "ini": 26.78,
+        "fin": 27.62
+       },
+       {
+        "t": "wall:",
+        "ini": 27.78,
+        "fin": 28.2
+       }
+      ],
+      "trad": "Miramos el reloj en la pared de la cocina:"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "it's five to twelve! Come on, one and all!",
+      "ini": 28.56,
+      "fin": 31.78,
+      "palabras": [
+       {
+        "t": "it's",
+        "ini": 28.56,
+        "fin": 28.74
+       },
+       {
+        "t": "five",
+        "ini": 28.84,
+        "fin": 29.12
+       },
+       {
+        "t": "to",
+        "ini": 29.16,
+        "fin": 29.24
+       },
+       {
+        "t": "twelve!",
+        "ini": 29.3,
+        "fin": 29.7
+       },
+       {
+        "t": "Come",
+        "ini": 29.82,
+        "fin": 30.0
+       },
+       {
+        "t": "on,",
+        "ini": 30.06,
+        "fin": 30.24
+       },
+       {
+        "t": "one",
+        "ini": 30.4,
+        "fin": 30.6
+       },
+       {
+        "t": "and",
+        "ini": 30.64,
+        "fin": 30.86
+       },
+       {
+        "t": "all!",
+        "ini": 30.94,
+        "fin": 31.78
+       }
+      ],
+      "trad": "¡son las doce menos cinco! ¡Vamos, todo el mundo!"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "When I'm ten years old, I'll play the drums all day,",
+      "ini": 32.36,
+      "fin": 36.24,
+      "palabras": [
+       {
+        "t": "When",
+        "ini": 32.36,
+        "fin": 32.52
+       },
+       {
+        "t": "I'm",
+        "ini": 32.58,
+        "fin": 32.76
+       },
+       {
+        "t": "ten",
+        "ini": 32.84,
+        "fin": 33.3
+       },
+       {
+        "t": "years",
+        "ini": 33.4,
+        "fin": 33.88
+       },
+       {
+        "t": "old,",
+        "ini": 33.94,
+        "fin": 34.12
+       },
+       {
+        "t": "I'll",
+        "ini": 34.18,
+        "fin": 34.3
+       },
+       {
+        "t": "play",
+        "ini": 34.34,
+        "fin": 34.58
+       },
+       {
+        "t": "the",
+        "ini": 34.64,
+        "fin": 34.74
+       },
+       {
+        "t": "drums",
+        "ini": 34.84,
+        "fin": 35.38
+       },
+       {
+        "t": "all",
+        "ini": 35.5,
+        "fin": 35.78
+       },
+       {
+        "t": "day,",
+        "ini": 35.9,
+        "fin": 36.24
+       }
+      ],
+      "trad": "Cuando tenga diez años, tocaré la batería todo el día,"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "when summer comes, I'll swim in the bay.",
+      "ini": 36.62,
+      "fin": 40.24,
+      "palabras": [
+       {
+        "t": "when",
+        "ini": 36.62,
+        "fin": 36.78
+       },
+       {
+        "t": "summer",
+        "ini": 36.92,
+        "fin": 37.7
+       },
+       {
+        "t": "comes,",
+        "ini": 37.88,
+        "fin": 38.38
+       },
+       {
+        "t": "I'll",
+        "ini": 38.5,
+        "fin": 38.74
+       },
+       {
+        "t": "swim",
+        "ini": 38.88,
+        "fin": 39.4
+       },
+       {
+        "t": "in",
+        "ini": 39.48,
+        "fin": 39.62
+       },
+       {
+        "t": "the",
+        "ini": 39.68,
+        "fin": 39.76
+       },
+       {
+        "t": "bay.",
+        "ini": 39.92,
+        "fin": 40.24
+       }
+      ],
+      "trad": "cuando llegue el verano, nadaré en la bahía."
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "When this tooth falls out, I'll keep it with me,",
+      "ini": 40.44,
+      "fin": 44.32,
+      "palabras": [
+       {
+        "t": "When",
+        "ini": 40.44,
+        "fin": 40.62
+       },
+       {
+        "t": "this",
+        "ini": 40.68,
+        "fin": 40.88
+       },
+       {
+        "t": "tooth",
+        "ini": 40.94,
+        "fin": 41.3
+       },
+       {
+        "t": "falls",
+        "ini": 41.42,
+        "fin": 41.92
+       },
+       {
+        "t": "out,",
+        "ini": 42.06,
+        "fin": 42.3
+       },
+       {
+        "t": "I'll",
+        "ini": 42.7,
+        "fin": 42.86
+       },
+       {
+        "t": "keep",
+        "ini": 42.92,
+        "fin": 43.2
+       },
+       {
+        "t": "it",
+        "ini": 43.26,
+        "fin": 43.4
+       },
+       {
+        "t": "with",
+        "ini": 43.48,
+        "fin": 43.86
+       },
+       {
+        "t": "me,",
+        "ini": 43.98,
+        "fin": 44.32
+       }
+      ],
+      "trad": "Cuando este diente se caiga, lo guardaré conmigo,"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "and when I'm tall, I'll reach the cookies!",
+      "ini": 44.72,
+      "fin": 48.14,
+      "palabras": [
+       {
+        "t": "and",
+        "ini": 44.72,
+        "fin": 44.88
+       },
+       {
+        "t": "when",
+        "ini": 44.94,
+        "fin": 45.1
+       },
+       {
+        "t": "I'm",
+        "ini": 45.16,
+        "fin": 45.34
+       },
+       {
+        "t": "tall,",
+        "ini": 45.44,
+        "fin": 45.72
+       },
+       {
+        "t": "I'll",
+        "ini": 45.78,
+        "fin": 45.92
+       },
+       {
+        "t": "reach",
+        "ini": 46.0,
+        "fin": 46.4
+       },
+       {
+        "t": "the",
+        "ini": 46.48,
+        "fin": 46.78
+       },
+       {
+        "t": "cookies!",
+        "ini": 46.94,
+        "fin": 48.14
+       }
+      ],
+      "trad": "¡y cuando sea alto, alcanzaré las galletas!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "When the clock strikes twelve, we'll eat the grapes!",
+      "ini": 48.48,
+      "fin": 52.44,
+      "palabras": [
+       {
+        "t": "When",
+        "ini": 48.48,
+        "fin": 48.7
+       },
+       {
+        "t": "the",
+        "ini": 48.74,
+        "fin": 48.86
+       },
+       {
+        "t": "clock",
+        "ini": 48.94,
+        "fin": 49.3
+       },
+       {
+        "t": "strikes",
+        "ini": 49.42,
+        "fin": 49.9
+       },
+       {
+        "t": "twelve,",
+        "ini": 49.96,
+        "fin": 50.38
+       },
+       {
+        "t": "we'll",
+        "ini": 50.78,
+        "fin": 51.02
+       },
+       {
+        "t": "eat",
+        "ini": 51.08,
+        "fin": 51.46
+       },
+       {
+        "t": "the",
+        "ini": 51.54,
+        "fin": 51.88
+       },
+       {
+        "t": "grapes!",
+        "ini": 51.98,
+        "fin": 52.44
+       }
+      ],
+      "trad": "¡Cuando el reloj dé las doce, comeremos las uvas!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "When there's music, we'll dance a lot!",
+      "ini": 52.54,
+      "fin": 56.12,
+      "palabras": [
+       {
+        "t": "When",
+        "ini": 52.54,
+        "fin": 52.72
+       },
+       {
+        "t": "there's",
+        "ini": 52.76,
+        "fin": 52.98
+       },
+       {
+        "t": "music,",
+        "ini": 53.06,
+        "fin": 53.7
+       },
+       {
+        "t": "we'll",
+        "ini": 53.78,
+        "fin": 53.96
+       },
+       {
+        "t": "dance",
+        "ini": 54.06,
+        "fin": 54.52
+       },
+       {
+        "t": "a",
+        "ini": 54.6,
+        "fin": 54.94
+       },
+       {
+        "t": "lot!",
+        "ini": 55.06,
+        "fin": 56.12
+       }
+      ],
+      "trad": "¡Cuando haya música, bailaremos mucho!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "When the new year comes, we'll hug each other!",
+      "ini": 56.56,
+      "fin": 60.46,
+      "palabras": [
+       {
+        "t": "When",
+        "ini": 56.56,
+        "fin": 56.76
+       },
+       {
+        "t": "the",
+        "ini": 56.82,
+        "fin": 56.96
+       },
+       {
+        "t": "new",
+        "ini": 57.08,
+        "fin": 57.5
+       },
+       {
+        "t": "year",
+        "ini": 57.62,
+        "fin": 57.94
+       },
+       {
+        "t": "comes,",
+        "ini": 58.04,
+        "fin": 58.5
+       },
+       {
+        "t": "we'll",
+        "ini": 58.84,
+        "fin": 59.04
+       },
+       {
+        "t": "hug",
+        "ini": 59.1,
+        "fin": 59.6
+       },
+       {
+        "t": "each",
+        "ini": 59.7,
+        "fin": 60.06
+       },
+       {
+        "t": "other!",
+        "ini": 60.14,
+        "fin": 60.46
+       }
+      ],
+      "trad": "¡Cuando llegue el año nuevo, nos abrazaremos!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "When the clock strikes twelve, we'll sing together!",
+      "ini": 60.82,
+      "fin": 63.58,
+      "palabras": [
+       {
+        "t": "When",
+        "ini": 60.82,
+        "fin": 60.92
+       },
+       {
+        "t": "the",
+        "ini": 60.96,
+        "fin": 61.02
+       },
+       {
+        "t": "clock",
+        "ini": 61.04,
+        "fin": 61.24
+       },
+       {
+        "t": "strikes",
+        "ini": 61.3,
+        "fin": 61.54
+       },
+       {
+        "t": "twelve,",
+        "ini": 61.58,
+        "fin": 61.86
+       },
+       {
+        "t": "we'll",
+        "ini": 61.9,
+        "fin": 62.02
+       },
+       {
+        "t": "sing",
+        "ini": 62.12,
+        "fin": 62.52
+       },
+       {
+        "t": "together!",
+        "ini": 62.64,
+        "fin": 63.58
+       }
+      ],
+      "trad": "¡Cuando el reloj dé las doce, cantaremos juntos!"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "We tell ten jokes, and we look once more:",
+      "ini": 64.88,
+      "fin": 68.54,
+      "palabras": [
+       {
+        "t": "We",
+        "ini": 64.88,
+        "fin": 65.0
+       },
+       {
+        "t": "tell",
+        "ini": 65.1,
+        "fin": 65.48
+       },
+       {
+        "t": "ten",
+        "ini": 65.62,
+        "fin": 65.98
+       },
+       {
+        "t": "jokes,",
+        "ini": 66.14,
+        "fin": 66.58
+       },
+       {
+        "t": "and",
+        "ini": 66.66,
+        "fin": 66.84
+       },
+       {
+        "t": "we",
+        "ini": 66.9,
+        "fin": 67.04
+       },
+       {
+        "t": "look",
+        "ini": 67.16,
+        "fin": 67.48
+       },
+       {
+        "t": "once",
+        "ini": 67.66,
+        "fin": 68.04
+       },
+       {
+        "t": "more:",
+        "ini": 68.14,
+        "fin": 68.54
+       }
+      ],
+      "trad": "Contamos diez chistes, y miramos una vez más:"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "it's five to twelve, just like before!",
+      "ini": 68.92,
+      "fin": 72.58,
+      "palabras": [
+       {
+        "t": "it's",
+        "ini": 68.92,
+        "fin": 69.1
+       },
+       {
+        "t": "five",
+        "ini": 69.16,
+        "fin": 69.58
+       },
+       {
+        "t": "to",
+        "ini": 69.68,
+        "fin": 70.0
+       },
+       {
+        "t": "twelve,",
+        "ini": 70.12,
+        "fin": 70.56
+       },
+       {
+        "t": "just",
+        "ini": 70.72,
+        "fin": 71.04
+       },
+       {
+        "t": "like",
+        "ini": 71.2,
+        "fin": 71.62
+       },
+       {
+        "t": "before!",
+        "ini": 71.72,
+        "fin": 72.58
+       }
+      ],
+      "trad": "¡son las doce menos cinco, como antes!"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "The cat is asleep, and Grandpa is too,",
+      "ini": 72.94,
+      "fin": 76.58,
+      "palabras": [
+       {
+        "t": "The",
+        "ini": 72.94,
+        "fin": 73.06
+       },
+       {
+        "t": "cat",
+        "ini": 73.16,
+        "fin": 73.7
+       },
+       {
+        "t": "is",
+        "ini": 73.8,
+        "fin": 73.92
+       },
+       {
+        "t": "asleep,",
+        "ini": 73.96,
+        "fin": 74.4
+       },
+       {
+        "t": "and",
+        "ini": 74.94,
+        "fin": 75.08
+       },
+       {
+        "t": "Grandpa",
+        "ini": 75.16,
+        "fin": 75.9
+       },
+       {
+        "t": "is",
+        "ini": 76.0,
+        "fin": 76.16
+       },
+       {
+        "t": "too,",
+        "ini": 76.24,
+        "fin": 76.58
+       }
+      ],
+      "trad": "El gato está dormido, y el abuelo también,"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "and it's five to twelve! It can't be true!",
+      "ini": 76.96,
+      "fin": 79.48,
+      "palabras": [
+       {
+        "t": "and",
+        "ini": 76.96,
+        "fin": 77.04
+       },
+       {
+        "t": "it's",
+        "ini": 77.06,
+        "fin": 77.18
+       },
+       {
+        "t": "five",
+        "ini": 77.24,
+        "fin": 77.52
+       },
+       {
+        "t": "to",
+        "ini": 77.56,
+        "fin": 77.64
+       },
+       {
+        "t": "twelve!",
+        "ini": 77.68,
+        "fin": 77.98
+       },
+       {
+        "t": "It",
+        "ini": 78.04,
+        "fin": 78.12
+       },
+       {
+        "t": "can't",
+        "ini": 78.22,
+        "fin": 78.66
+       },
+       {
+        "t": "be",
+        "ini": 78.74,
+        "fin": 79.06
+       },
+       {
+        "t": "true!",
+        "ini": 79.18,
+        "fin": 79.48
+       }
+      ],
+      "trad": "¡y son las doce menos cinco! ¡No puede ser!"
+     },
+     {
+      "seccion": "Bridge (a cappella)",
+      "texto": "Tick… tock… tick… Where's the tock?",
+      "ini": 81.22,
+      "fin": 84.68,
+      "palabras": [
+       {
+        "t": "Tick…",
+        "ini": 81.22,
+        "fin": 81.62
+       },
+       {
+        "t": "tock…",
+        "ini": 82.24,
+        "fin": 82.66
+       },
+       {
+        "t": "tick…",
+        "ini": 83.26,
+        "fin": 83.62
+       },
+       {
+        "t": "Where's",
+        "ini": 84.02,
+        "fin": 84.16
+       },
+       {
+        "t": "the",
+        "ini": 84.2,
+        "fin": 84.26
+       },
+       {
+        "t": "tock?",
+        "ini": 84.32,
+        "fin": 84.68
+       }
+      ],
+      "trad": "Tic… tac… tic… ¿Dónde está el tac?"
+     },
+     {
+      "seccion": "Bridge (a cappella)",
+      "texto": "Grandma! The clock has stopped!",
+      "ini": 85.24,
+      "fin": 88.72,
+      "palabras": [
+       {
+        "t": "Grandma!",
+        "ini": 85.24,
+        "fin": 85.76
+       },
+       {
+        "t": "The",
+        "ini": 87.08,
+        "fin": 87.16
+       },
+       {
+        "t": "clock",
+        "ini": 87.26,
+        "fin": 87.74
+       },
+       {
+        "t": "has",
+        "ini": 87.84,
+        "fin": 88.18
+       },
+       {
+        "t": "stopped!",
+        "ini": 88.28,
+        "fin": 88.72
+       }
+      ],
+      "trad": "¡Abuela! ¡El reloj se ha parado!"
+     },
+     {
+      "seccion": "Verse 4",
+      "texto": "We open the window: there's music in the street,",
+      "ini": 97.2,
+      "fin": 100.8,
+      "palabras": [
+       {
+        "t": "We",
+        "ini": 97.2,
+        "fin": 97.36
+       },
+       {
+        "t": "open",
+        "ini": 97.5,
+        "fin": 98.1
+       },
+       {
+        "t": "the",
+        "ini": 98.14,
+        "fin": 98.32
+       },
+       {
+        "t": "window:",
+        "ini": 98.4,
+        "fin": 98.88
+       },
+       {
+        "t": "there's",
+        "ini": 99.16,
+        "fin": 99.38
+       },
+       {
+        "t": "music",
+        "ini": 99.44,
+        "fin": 99.9
+       },
+       {
+        "t": "in",
+        "ini": 99.96,
+        "fin": 100.12
+       },
+       {
+        "t": "the",
+        "ini": 100.18,
+        "fin": 100.28
+       },
+       {
+        "t": "street,",
+        "ini": 100.36,
+        "fin": 100.8
+       }
+      ],
+      "trad": "Abrimos la ventana: hay música en la calle,"
+     },
+     {
+      "seccion": "Verse 4",
+      "texto": "it's twenty past twelve, and they're dancing to the beat!",
+      "ini": 101.2,
+      "fin": 104.84,
+      "palabras": [
+       {
+        "t": "it's",
+        "ini": 101.2,
+        "fin": 101.36
+       },
+       {
+        "t": "twenty",
+        "ini": 101.4,
+        "fin": 101.78
+       },
+       {
+        "t": "past",
+        "ini": 101.96,
+        "fin": 102.34
+       },
+       {
+        "t": "twelve,",
+        "ini": 102.4,
+        "fin": 102.94
+       },
+       {
+        "t": "and",
+        "ini": 103.0,
+        "fin": 103.16
+       },
+       {
+        "t": "they're",
+        "ini": 103.2,
+        "fin": 103.38
+       },
+       {
+        "t": "dancing",
+        "ini": 103.46,
+        "fin": 103.88
+       },
+       {
+        "t": "to",
+        "ini": 103.98,
+        "fin": 104.16
+       },
+       {
+        "t": "the",
+        "ini": 104.22,
+        "fin": 104.3
+       },
+       {
+        "t": "beat!",
+        "ini": 104.48,
+        "fin": 104.84
+       }
+      ],
+      "trad": "¡son las doce y veinte, y están bailando al ritmo!"
+     },
+     {
+      "seccion": "Verse 4",
+      "texto": "Grandma grabs a spoon and says: «Here's my plan:",
+      "ini": 105.42,
+      "fin": 108.96,
+      "palabras": [
+       {
+        "t": "Grandma",
+        "ini": 105.42,
+        "fin": 105.84
+       },
+       {
+        "t": "grabs",
+        "ini": 105.94,
+        "fin": 106.24
+       },
+       {
+        "t": "a",
+        "ini": 106.28,
+        "fin": 106.34
+       },
+       {
+        "t": "spoon",
+        "ini": 106.44,
+        "fin": 106.72
+       },
+       {
+        "t": "and",
+        "ini": 106.74,
+        "fin": 106.84
+       },
+       {
+        "t": "says:",
+        "ini": 106.98,
+        "fin": 107.28
+       },
+       {
+        "t": "«Here's",
+        "ini": 107.46,
+        "fin": 107.96
+       },
+       {
+        "t": "my",
+        "ini": 108.04,
+        "fin": 108.34
+       },
+       {
+        "t": "plan:",
+        "ini": 108.48,
+        "fin": 108.96
+       }
+      ],
+      "trad": "La abuela coge una cuchara y dice: «Aquí va mi plan:"
+     },
+     {
+      "seccion": "Verse 4",
+      "texto": "the year will start when this pot goes bam!»",
+      "ini": 109.4,
+      "fin": 111.74,
+      "palabras": [
+       {
+        "t": "the",
+        "ini": 109.4,
+        "fin": 109.46
+       },
+       {
+        "t": "year",
+        "ini": 109.54,
+        "fin": 109.72
+       },
+       {
+        "t": "will",
+        "ini": 109.76,
+        "fin": 109.88
+       },
+       {
+        "t": "start",
+        "ini": 109.96,
+        "fin": 110.2
+       },
+       {
+        "t": "when",
+        "ini": 110.24,
+        "fin": 110.34
+       },
+       {
+        "t": "this",
+        "ini": 110.36,
+        "fin": 110.48
+       },
+       {
+        "t": "pot",
+        "ini": 110.54,
+        "fin": 110.82
+       },
+       {
+        "t": "goes",
+        "ini": 111.04,
+        "fin": 111.44
+       },
+       {
+        "t": "bam!»",
+        "ini": 111.54,
+        "fin": 111.74
+       }
+      ],
+      "trad": "el año empezará cuando esta cacerola haga ¡bam!»"
+     },
+     {
+      "seccion": "The Twelve Bongs",
+      "texto": "One! Two! Three! Four!",
+      "ini": 113.62,
+      "fin": 115.32,
+      "palabras": [
+       {
+        "t": "One!",
+        "ini": 113.62,
+        "fin": 113.88
+       },
+       {
+        "t": "Two!",
+        "ini": 114.06,
+        "fin": 114.34
+       },
+       {
+        "t": "Three!",
+        "ini": 114.5,
+        "fin": 114.78
+       },
+       {
+        "t": "Four!",
+        "ini": 115.04,
+        "fin": 115.32
+       }
+      ],
+      "trad": "¡Uno! ¡Dos! ¡Tres! ¡Cuatro!"
+     },
+     {
+      "seccion": "The Twelve Bongs",
+      "texto": "Five! Six! Seven! Eight!",
+      "ini": 115.56,
+      "fin": 117.3,
+      "palabras": [
+       {
+        "t": "Five!",
+        "ini": 115.56,
+        "fin": 115.9
+       },
+       {
+        "t": "Six!",
+        "ini": 116.04,
+        "fin": 116.36
+       },
+       {
+        "t": "Seven!",
+        "ini": 116.56,
+        "fin": 116.9
+       },
+       {
+        "t": "Eight!",
+        "ini": 117.08,
+        "fin": 117.3
+       }
+      ],
+      "trad": "¡Cinco! ¡Seis! ¡Siete! ¡Ocho!"
+     },
+     {
+      "seccion": "The Twelve Bongs",
+      "texto": "Nine! Ten! Eleven! Twelve!",
+      "ini": 117.58,
+      "fin": 121.3,
+      "palabras": [
+       {
+        "t": "Nine!",
+        "ini": 117.58,
+        "fin": 117.9
+       },
+       {
+        "t": "Ten!",
+        "ini": 118.08,
+        "fin": 118.36
+       },
+       {
+        "t": "Eleven!",
+        "ini": 118.5,
+        "fin": 119.4
+       },
+       {
+        "t": "Twelve!",
+        "ini": 119.54,
+        "fin": 121.3
+       }
+      ],
+      "trad": "¡Nueve! ¡Diez! ¡Once! ¡Doce!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "When the clock strikes twelve, we'll eat the grapes!",
+      "ini": 129.18,
+      "fin": 131.36,
+      "palabras": [
+       {
+        "t": "When",
+        "ini": 129.18,
+        "fin": 129.38
+       },
+       {
+        "t": "the",
+        "ini": 129.44,
+        "fin": 129.54
+       },
+       {
+        "t": "clock",
+        "ini": 129.62,
+        "fin": 129.84
+       },
+       {
+        "t": "strikes",
+        "ini": 129.88,
+        "fin": 130.12
+       },
+       {
+        "t": "twelve,",
+        "ini": 130.16,
+        "fin": 130.4
+       },
+       {
+        "t": "we'll",
+        "ini": 130.48,
+        "fin": 130.66
+       },
+       {
+        "t": "eat",
+        "ini": 130.72,
+        "fin": 130.88
+       },
+       {
+        "t": "the",
+        "ini": 130.92,
+        "fin": 131.0
+       },
+       {
+        "t": "grapes!",
+        "ini": 131.04,
+        "fin": 131.36
+       }
+      ],
+      "trad": "¡Cuando el reloj dé las doce, comeremos las uvas!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "When there's music, we'll dance a lot!",
+      "ini": 131.44,
+      "fin": 133.32,
+      "palabras": [
+       {
+        "t": "When",
+        "ini": 131.44,
+        "fin": 131.6
+       },
+       {
+        "t": "there's",
+        "ini": 131.68,
+        "fin": 131.9
+       },
+       {
+        "t": "music,",
+        "ini": 131.98,
+        "fin": 132.34
+       },
+       {
+        "t": "we'll",
+        "ini": 132.44,
+        "fin": 132.64
+       },
+       {
+        "t": "dance",
+        "ini": 132.68,
+        "fin": 132.94
+       },
+       {
+        "t": "a",
+        "ini": 132.98,
+        "fin": 133.04
+       },
+       {
+        "t": "lot!",
+        "ini": 133.1,
+        "fin": 133.32
+       }
+      ],
+      "trad": "¡Cuando haya música, bailaremos mucho!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "When the new year comes, we'll hug each other!",
+      "ini": 133.46,
+      "fin": 135.58,
+      "palabras": [
+       {
+        "t": "When",
+        "ini": 133.46,
+        "fin": 133.54
+       },
+       {
+        "t": "the",
+        "ini": 133.58,
+        "fin": 133.66
+       },
+       {
+        "t": "new",
+        "ini": 133.72,
+        "fin": 133.9
+       },
+       {
+        "t": "year",
+        "ini": 133.96,
+        "fin": 134.08
+       },
+       {
+        "t": "comes,",
+        "ini": 134.2,
+        "fin": 134.42
+       },
+       {
+        "t": "we'll",
+        "ini": 134.48,
+        "fin": 134.66
+       },
+       {
+        "t": "hug",
+        "ini": 134.7,
+        "fin": 134.88
+       },
+       {
+        "t": "each",
+        "ini": 134.92,
+        "fin": 135.1
+       },
+       {
+        "t": "other!",
+        "ini": 135.2,
+        "fin": 135.58
+       }
+      ],
+      "trad": "¡Cuando llegue el año nuevo, nos abrazaremos!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "When the clock strikes twelve, we'll sing together!",
+      "ini": 137.24,
+      "fin": 139.72,
+      "palabras": [
+       {
+        "t": "When",
+        "ini": 137.24,
+        "fin": 137.44
+       },
+       {
+        "t": "the",
+        "ini": 137.5,
+        "fin": 137.6
+       },
+       {
+        "t": "clock",
+        "ini": 137.66,
+        "fin": 137.88
+       },
+       {
+        "t": "strikes",
+        "ini": 137.94,
+        "fin": 138.18
+       },
+       {
+        "t": "twelve,",
+        "ini": 138.22,
+        "fin": 138.48
+       },
+       {
+        "t": "we'll",
+        "ini": 138.52,
+        "fin": 138.66
+       },
+       {
+        "t": "sing",
+        "ini": 138.76,
+        "fin": 139.06
+       },
+       {
+        "t": "together!",
+        "ini": 139.12,
+        "fin": 139.72
+       }
+      ],
+      "trad": "¡Cuando el reloj dé las doce, cantaremos juntos!"
+     },
+     {
+      "seccion": "Outro",
+      "texto": "The clock only needed a new battery! Happy New Year!",
+      "ini": 141.64,
+      "fin": 146.28,
+      "palabras": [
+       {
+        "t": "The",
+        "ini": 141.64,
+        "fin": 141.7
+       },
+       {
+        "t": "clock",
+        "ini": 141.74,
+        "fin": 142.0
+       },
+       {
+        "t": "only",
+        "ini": 142.08,
+        "fin": 142.3
+       },
+       {
+        "t": "needed",
+        "ini": 142.36,
+        "fin": 142.7
+       },
+       {
+        "t": "a",
+        "ini": 142.78,
+        "fin": 142.82
+       },
+       {
+        "t": "new",
+        "ini": 142.88,
+        "fin": 143.0
+       },
+       {
+        "t": "battery!",
+        "ini": 143.1,
+        "fin": 143.52
+       },
+       {
+        "t": "Happy",
+        "ini": 144.26,
+        "fin": 144.66
+       },
+       {
+        "t": "New",
+        "ini": 144.78,
+        "fin": 145.1
+       },
+       {
+        "t": "Year!",
+        "ini": 145.32,
+        "fin": 146.28
+       }
+      ],
+      "trad": "¡El reloj solo necesitaba una pila nueva! ¡Feliz Año Nuevo!"
+     }
+    ],
+    "duracion": 149.18
+   },
+   "es": {
+    "lineas": [
+     {
+      "seccion": "Chorus",
+      "texto": "¡Cuando den las doce, comeremos uvas!",
+      "ini": 0.04,
+      "fin": 3.82,
+      "palabras": [
+       {
+        "t": "¡Cuando",
+        "ini": 0.04,
+        "fin": 0.52
+       },
+       {
+        "t": "den",
+        "ini": 0.58,
+        "fin": 0.78
+       },
+       {
+        "t": "las",
+        "ini": 0.86,
+        "fin": 1.04
+       },
+       {
+        "t": "doce,",
+        "ini": 1.1,
+        "fin": 1.72
+       },
+       {
+        "t": "comeremos",
+        "ini": 2.08,
+        "fin": 3.08
+       },
+       {
+        "t": "uvas!",
+        "ini": 3.2,
+        "fin": 3.82
+       }
+      ],
+      "trad": "When the clock strikes twelve, we'll eat grapes!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¡Cuando haya música, bailaremos mucho!",
+      "ini": 4.06,
+      "fin": 7.76,
+      "palabras": [
+       {
+        "t": "¡Cuando",
+        "ini": 4.06,
+        "fin": 4.56
+       },
+       {
+        "t": "haya",
+        "ini": 4.64,
+        "fin": 5.06
+       },
+       {
+        "t": "música,",
+        "ini": 5.14,
+        "fin": 5.8
+       },
+       {
+        "t": "bailaremos",
+        "ini": 6.14,
+        "fin": 7.08
+       },
+       {
+        "t": "mucho!",
+        "ini": 7.16,
+        "fin": 7.76
+       }
+      ],
+      "trad": "When there's music, we'll dance a lot!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¡Cuando llegue el año nuevo, nos abrazaremos!",
+      "ini": 7.78,
+      "fin": 11.88,
+      "palabras": [
+       {
+        "t": "¡Cuando",
+        "ini": 7.78,
+        "fin": 8.54
+       },
+       {
+        "t": "llegue",
+        "ini": 8.64,
+        "fin": 9.04
+       },
+       {
+        "t": "el",
+        "ini": 9.06,
+        "fin": 9.16
+       },
+       {
+        "t": "año",
+        "ini": 9.22,
+        "fin": 9.56
+       },
+       {
+        "t": "nuevo,",
+        "ini": 9.64,
+        "fin": 10.06
+       },
+       {
+        "t": "nos",
+        "ini": 10.16,
+        "fin": 10.4
+       },
+       {
+        "t": "abrazaremos!",
+        "ini": 10.54,
+        "fin": 11.88
+       }
+      ],
+      "trad": "When the new year arrives, we'll hug each other!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¡Cuando den las doce, cantaremos juntos!",
+      "ini": 12.16,
+      "fin": 16.12,
+      "palabras": [
+       {
+        "t": "¡Cuando",
+        "ini": 12.16,
+        "fin": 12.62
+       },
+       {
+        "t": "den",
+        "ini": 12.68,
+        "fin": 12.9
+       },
+       {
+        "t": "las",
+        "ini": 12.98,
+        "fin": 13.14
+       },
+       {
+        "t": "doce,",
+        "ini": 13.2,
+        "fin": 13.86
+       },
+       {
+        "t": "cantaremos",
+        "ini": 14.18,
+        "fin": 15.14
+       },
+       {
+        "t": "juntos!",
+        "ini": 15.2,
+        "fin": 16.12
+       }
+      ],
+      "trad": "When the clock strikes twelve, we'll sing together!"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "La abuela pone doce uvas en cada vaso,",
+      "ini": 16.54,
+      "fin": 20.0,
+      "palabras": [
+       {
+        "t": "La",
+        "ini": 16.54,
+        "fin": 16.62
+       },
+       {
+        "t": "abuela",
+        "ini": 16.66,
+        "fin": 17.12
+       },
+       {
+        "t": "pone",
+        "ini": 17.24,
+        "fin": 17.68
+       },
+       {
+        "t": "doce",
+        "ini": 17.74,
+        "fin": 18.24
+       },
+       {
+        "t": "uvas",
+        "ini": 18.34,
+        "fin": 18.68
+       },
+       {
+        "t": "en",
+        "ini": 18.74,
+        "fin": 18.84
+       },
+       {
+        "t": "cada",
+        "ini": 18.88,
+        "fin": 19.18
+       },
+       {
+        "t": "vaso,",
+        "ini": 19.26,
+        "fin": 20.0
+       }
+      ],
+      "trad": "Grandma puts twelve grapes in each glass,"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "y papá lleva un gorro dorado.",
+      "ini": 20.58,
+      "fin": 24.06,
+      "palabras": [
+       {
+        "t": "y",
+        "ini": 20.58,
+        "fin": 20.62
+       },
+       {
+        "t": "papá",
+        "ini": 20.74,
+        "fin": 21.2
+       },
+       {
+        "t": "lleva",
+        "ini": 21.24,
+        "fin": 21.96
+       },
+       {
+        "t": "un",
+        "ini": 22.32,
+        "fin": 22.5
+       },
+       {
+        "t": "gorro",
+        "ini": 22.56,
+        "fin": 23.02
+       },
+       {
+        "t": "dorado.",
+        "ini": 23.08,
+        "fin": 24.06
+       }
+      ],
+      "trad": "and Dad is wearing a golden hat."
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "Miramos el reloj de la cocina:",
+      "ini": 25.1,
+      "fin": 27.9,
+      "palabras": [
+       {
+        "t": "Miramos",
+        "ini": 25.1,
+        "fin": 25.76
+       },
+       {
+        "t": "el",
+        "ini": 25.84,
+        "fin": 26.02
+       },
+       {
+        "t": "reloj",
+        "ini": 26.1,
+        "fin": 26.54
+       },
+       {
+        "t": "de",
+        "ini": 26.6,
+        "fin": 26.72
+       },
+       {
+        "t": "la",
+        "ini": 26.8,
+        "fin": 26.9
+       },
+       {
+        "t": "cocina:",
+        "ini": 27.06,
+        "fin": 27.9
+       }
+      ],
+      "trad": "We look at the kitchen clock:"
+     },
+     {
+      "seccion": "Verse 1",
+      "texto": "¡las doce menos cinco! ¡Vamos, familia!",
+      "ini": 28.04,
+      "fin": 31.96,
+      "palabras": [
+       {
+        "t": "¡las",
+        "ini": 28.04,
+        "fin": 28.24
+       },
+       {
+        "t": "doce",
+        "ini": 28.3,
+        "fin": 28.7
+       },
+       {
+        "t": "menos",
+        "ini": 28.82,
+        "fin": 29.26
+       },
+       {
+        "t": "cinco!",
+        "ini": 29.34,
+        "fin": 30.1
+       },
+       {
+        "t": "¡Vamos,",
+        "ini": 30.6,
+        "fin": 31.04
+       },
+       {
+        "t": "familia!",
+        "ini": 31.16,
+        "fin": 31.96
+       }
+      ],
+      "trad": "five to twelve! Come on, family!"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "Cuando tenga diez años, tocaré la batería,",
+      "ini": 32.32,
+      "fin": 35.96,
+      "palabras": [
+       {
+        "t": "Cuando",
+        "ini": 32.32,
+        "fin": 32.72
+       },
+       {
+        "t": "tenga",
+        "ini": 32.8,
+        "fin": 33.1
+       },
+       {
+        "t": "diez",
+        "ini": 33.14,
+        "fin": 33.36
+       },
+       {
+        "t": "años,",
+        "ini": 33.44,
+        "fin": 33.8
+       },
+       {
+        "t": "tocaré",
+        "ini": 33.88,
+        "fin": 34.6
+       },
+       {
+        "t": "la",
+        "ini": 34.68,
+        "fin": 34.82
+       },
+       {
+        "t": "batería,",
+        "ini": 34.88,
+        "fin": 35.96
+       }
+      ],
+      "trad": "When I'm ten years old, I'll play the drums,"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "cuando llegue el verano, nadaré en la bahía.",
+      "ini": 36.36,
+      "fin": 40.04,
+      "palabras": [
+       {
+        "t": "cuando",
+        "ini": 36.36,
+        "fin": 36.8
+       },
+       {
+        "t": "llegue",
+        "ini": 36.84,
+        "fin": 37.04
+       },
+       {
+        "t": "el",
+        "ini": 37.08,
+        "fin": 37.16
+       },
+       {
+        "t": "verano,",
+        "ini": 37.2,
+        "fin": 37.8
+       },
+       {
+        "t": "nadaré",
+        "ini": 37.92,
+        "fin": 38.68
+       },
+       {
+        "t": "en",
+        "ini": 38.74,
+        "fin": 38.84
+       },
+       {
+        "t": "la",
+        "ini": 38.9,
+        "fin": 39.16
+       },
+       {
+        "t": "bahía.",
+        "ini": 39.24,
+        "fin": 40.04
+       }
+      ],
+      "trad": "when summer comes, I'll swim in the bay."
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "Cuando se me caiga este diente, lo guardaré,",
+      "ini": 40.38,
+      "fin": 43.74,
+      "palabras": [
+       {
+        "t": "Cuando",
+        "ini": 40.38,
+        "fin": 40.78
+       },
+       {
+        "t": "se",
+        "ini": 40.9,
+        "fin": 41.12
+       },
+       {
+        "t": "me",
+        "ini": 41.2,
+        "fin": 41.34
+       },
+       {
+        "t": "caiga",
+        "ini": 41.4,
+        "fin": 41.78
+       },
+       {
+        "t": "este",
+        "ini": 41.8,
+        "fin": 42.14
+       },
+       {
+        "t": "diente,",
+        "ini": 42.2,
+        "fin": 42.6
+       },
+       {
+        "t": "lo",
+        "ini": 42.76,
+        "fin": 42.86
+       },
+       {
+        "t": "guardaré,",
+        "ini": 42.92,
+        "fin": 43.74
+       }
+      ],
+      "trad": "When this tooth falls out, I'll keep it,"
+     },
+     {
+      "seccion": "Verse 2",
+      "texto": "y cuando sea alto, ¡las galletas cogeré!",
+      "ini": 44.26,
+      "fin": 47.88,
+      "palabras": [
+       {
+        "t": "y",
+        "ini": 44.26,
+        "fin": 44.32
+       },
+       {
+        "t": "cuando",
+        "ini": 44.4,
+        "fin": 44.82
+       },
+       {
+        "t": "sea",
+        "ini": 44.94,
+        "fin": 45.26
+       },
+       {
+        "t": "alto,",
+        "ini": 45.5,
+        "fin": 45.86
+       },
+       {
+        "t": "¡las",
+        "ini": 45.92,
+        "fin": 46.18
+       },
+       {
+        "t": "galletas",
+        "ini": 46.28,
+        "fin": 46.9
+       },
+       {
+        "t": "cogeré!",
+        "ini": 46.98,
+        "fin": 47.88
+       }
+      ],
+      "trad": "and when I'm tall, I'll grab the cookies!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¡Cuando den las doce, comeremos uvas!",
+      "ini": 47.88,
+      "fin": 52.24,
+      "palabras": [
+       {
+        "t": "¡Cuando",
+        "ini": 47.88,
+        "fin": 48.92
+       },
+       {
+        "t": "den",
+        "ini": 48.98,
+        "fin": 49.2
+       },
+       {
+        "t": "las",
+        "ini": 49.28,
+        "fin": 49.44
+       },
+       {
+        "t": "doce,",
+        "ini": 49.5,
+        "fin": 50.18
+       },
+       {
+        "t": "comeremos",
+        "ini": 50.48,
+        "fin": 51.52
+       },
+       {
+        "t": "uvas!",
+        "ini": 51.62,
+        "fin": 52.24
+       }
+      ],
+      "trad": "When the clock strikes twelve, we'll eat grapes!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¡Cuando haya música, bailaremos mucho!",
+      "ini": 52.48,
+      "fin": 56.18,
+      "palabras": [
+       {
+        "t": "¡Cuando",
+        "ini": 52.48,
+        "fin": 52.98
+       },
+       {
+        "t": "haya",
+        "ini": 53.04,
+        "fin": 53.46
+       },
+       {
+        "t": "música,",
+        "ini": 53.54,
+        "fin": 54.18
+       },
+       {
+        "t": "bailaremos",
+        "ini": 54.52,
+        "fin": 55.48
+       },
+       {
+        "t": "mucho!",
+        "ini": 55.58,
+        "fin": 56.18
+       }
+      ],
+      "trad": "When there's music, we'll dance a lot!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¡Cuando llegue el año nuevo, nos abrazaremos!",
+      "ini": 56.18,
+      "fin": 60.28,
+      "palabras": [
+       {
+        "t": "¡Cuando",
+        "ini": 56.18,
+        "fin": 56.96
+       },
+       {
+        "t": "llegue",
+        "ini": 57.04,
+        "fin": 57.44
+       },
+       {
+        "t": "el",
+        "ini": 57.46,
+        "fin": 57.56
+       },
+       {
+        "t": "año",
+        "ini": 57.62,
+        "fin": 57.98
+       },
+       {
+        "t": "nuevo,",
+        "ini": 58.04,
+        "fin": 58.46
+       },
+       {
+        "t": "nos",
+        "ini": 58.56,
+        "fin": 58.86
+       },
+       {
+        "t": "abrazaremos!",
+        "ini": 58.94,
+        "fin": 60.28
+       }
+      ],
+      "trad": "When the new year arrives, we'll hug each other!"
+     },
+     {
+      "seccion": "Chorus",
+      "texto": "¡Cuando den las doce, cantaremos juntos!",
+      "ini": 60.54,
+      "fin": 64.5,
+      "palabras": [
+       {
+        "t": "¡Cuando",
+        "ini": 60.54,
+        "fin": 61.02
+       },
+       {
+        "t": "den",
+        "ini": 61.08,
+        "fin": 61.3
+       },
+       {
+        "t": "las",
+        "ini": 61.38,
+        "fin": 61.54
+       },
+       {
+        "t": "doce,",
+        "ini": 61.6,
+        "fin": 62.32
+       },
+       {
+        "t": "cantaremos",
+        "ini": 62.58,
+        "fin": 63.54
+       },
+       {
+        "t": "juntos!",
+        "ini": 63.62,
+        "fin": 64.5
+       }
+      ],
+      "trad": "When the clock strikes twelve, we'll sing together!"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "Contamos diez chistes y miramos otra vez:",
+      "ini": 64.62,
+      "fin": 68.12,
+      "palabras": [
+       {
+        "t": "Contamos",
+        "ini": 64.62,
+        "fin": 65.34
+       },
+       {
+        "t": "diez",
+        "ini": 65.4,
+        "fin": 65.56
+       },
+       {
+        "t": "chistes",
+        "ini": 65.6,
+        "fin": 66.12
+       },
+       {
+        "t": "y",
+        "ini": 66.2,
+        "fin": 66.34
+       },
+       {
+        "t": "miramos",
+        "ini": 66.44,
+        "fin": 67.12
+       },
+       {
+        "t": "otra",
+        "ini": 67.2,
+        "fin": 67.6
+       },
+       {
+        "t": "vez:",
+        "ini": 67.66,
+        "fin": 68.12
+       }
+      ],
+      "trad": "We tell ten jokes and look again:"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "¡las doce menos cinco! ¡Igual que antes!",
+      "ini": 68.12,
+      "fin": 72.16,
+      "palabras": [
+       {
+        "t": "¡las",
+        "ini": 68.12,
+        "fin": 68.58
+       },
+       {
+        "t": "doce",
+        "ini": 68.64,
+        "fin": 69.06
+       },
+       {
+        "t": "menos",
+        "ini": 69.16,
+        "fin": 69.58
+       },
+       {
+        "t": "cinco!",
+        "ini": 69.68,
+        "fin": 70.38
+       },
+       {
+        "t": "¡Igual",
+        "ini": 70.48,
+        "fin": 71.02
+       },
+       {
+        "t": "que",
+        "ini": 71.12,
+        "fin": 71.22
+       },
+       {
+        "t": "antes!",
+        "ini": 71.28,
+        "fin": 72.16
+       }
+      ],
+      "trad": "five to twelve! Same as before!"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "El gato está dormido y el abuelo también,",
+      "ini": 72.52,
+      "fin": 76.24,
+      "palabras": [
+       {
+        "t": "El",
+        "ini": 72.52,
+        "fin": 72.64
+       },
+       {
+        "t": "gato",
+        "ini": 72.7,
+        "fin": 73.02
+       },
+       {
+        "t": "está",
+        "ini": 73.06,
+        "fin": 73.44
+       },
+       {
+        "t": "dormido",
+        "ini": 73.5,
+        "fin": 74.38
+       },
+       {
+        "t": "y",
+        "ini": 74.46,
+        "fin": 74.52
+       },
+       {
+        "t": "el",
+        "ini": 74.58,
+        "fin": 74.7
+       },
+       {
+        "t": "abuelo",
+        "ini": 74.8,
+        "fin": 75.34
+       },
+       {
+        "t": "también,",
+        "ini": 75.48,
+        "fin": 76.24
+       }
+      ],
+      "trad": "The cat is asleep and Grandpa is too,"
+     },
+     {
+      "seccion": "Verse 3",
+      "texto": "¡y las doce menos cinco! ¡No puede ser!",
+      "ini": 76.28,
+      "fin": 80.22,
+      "palabras": [
+       {
+        "t": "¡y",
+        "ini": 76.28,
+        "fin": 76.44
+       },
+       {
+        "t": "las",
+        "ini": 76.5,
+        "fin": 76.64
+       },
+       {
+        "t": "doce",
+        "ini": 76.7,
+        "fin": 77.14
+       },
+       {
+        "t": "menos",
+        "ini": 77.24,
+        "fin": 77.66
+       },
+       {
+        "t": "cinco!",
+        "ini": 77.74,
+        "fin": 78.48
+       },
+       {
+        "t": "¡No",
+        "ini": 78.48,
+        "fin": 79.12
+       },
+       {
+        "t": "puede",
+        "ini": 79.22,
+        "fin": 79.66
+       },
+       {
+        "t": "ser!",
+        "ini": 79.72,
+        "fin": 80.22
+       }
+      ],
+      "trad": "and it's five to twelve! It can't be!"
+     },
+     {
+      "seccion": "Bridge (a cappella)",
+      "texto": "Tic… tac… tic… ¿Y el tac?",
+      "ini": 80.74,
+      "fin": 84.14,
+      "palabras": [
+       {
+        "t": "Tic…",
+        "ini": 80.74,
+        "fin": 81.02
+       },
+       {
+        "t": "tac…",
+        "ini": 81.74,
+        "fin": 82.06
+       },
+       {
+        "t": "tic…",
+        "ini": 82.76,
+        "fin": 83.08
+       },
+       {
+        "t": "¿Y",
+        "ini": 83.46,
+        "fin": 83.56
+       },
+       {
+        "t": "el",
+        "ini": 83.6,
+        "fin": 83.7
+       },
+       {
+        "t": "tac?",
+        "ini": 83.78,
+        "fin": 84.14
+       }
+      ],
+      "trad": "Tick… tock… tick… And the tock?"
+     },
+     {
+      "seccion": "Bridge (a cappella)",
+      "texto": "¡Abuela! ¡El reloj se ha parado!",
+      "ini": 84.16,
+      "fin": 88.28,
+      "palabras": [
+       {
+        "t": "¡Abuela!",
+        "ini": 84.16,
+        "fin": 85.22
+       },
+       {
+        "t": "¡El",
+        "ini": 85.22,
+        "fin": 86.98
+       },
+       {
+        "t": "reloj",
+        "ini": 87.08,
+        "fin": 87.42
+       },
+       {
+        "t": "se",
+        "ini": 87.52,
+        "fin": 87.6
+       },
+       {
+        "t": "ha",
+        "ini": 87.62,
+        "fin": 87.66
+       },
+       {
+        "t": "parado!",
+        "ini": 87.74,
+        "fin": 88.28
+       }
+      ],
+      "trad": "Grandma! The clock has stopped!"
+     },
+     {
+      "seccion": "Verse 4",
+      "texto": "Abrimos la ventana: hay música en la calle,",
+      "ini": 96.78,
+      "fin": 100.56,
+      "palabras": [
+       {
+        "t": "Abrimos",
+        "ini": 96.78,
+        "fin": 97.34
+       },
+       {
+        "t": "la",
+        "ini": 97.4,
+        "fin": 97.62
+       },
+       {
+        "t": "ventana:",
+        "ini": 97.68,
+        "fin": 98.58
+       },
+       {
+        "t": "hay",
+        "ini": 98.76,
+        "fin": 98.84
+       },
+       {
+        "t": "música",
+        "ini": 98.9,
+        "fin": 99.48
+       },
+       {
+        "t": "en",
+        "ini": 99.52,
+        "fin": 99.62
+       },
+       {
+        "t": "la",
+        "ini": 99.7,
+        "fin": 99.8
+       },
+       {
+        "t": "calle,",
+        "ini": 99.88,
+        "fin": 100.56
+       }
+      ],
+      "trad": "We open the window: there's music in the street,"
+     },
+     {
+      "seccion": "Verse 4",
+      "texto": "¡son las doce y veinte, y están en pleno baile!",
+      "ini": 100.88,
+      "fin": 104.74,
+      "palabras": [
+       {
+        "t": "¡son",
+        "ini": 100.88,
+        "fin": 101.14
+       },
+       {
+        "t": "las",
+        "ini": 101.22,
+        "fin": 101.38
+       },
+       {
+        "t": "doce",
+        "ini": 101.42,
+        "fin": 101.82
+       },
+       {
+        "t": "y",
+        "ini": 101.84,
+        "fin": 101.88
+       },
+       {
+        "t": "veinte,",
+        "ini": 101.94,
+        "fin": 102.56
+       },
+       {
+        "t": "y",
+        "ini": 102.7,
+        "fin": 102.74
+       },
+       {
+        "t": "están",
+        "ini": 102.8,
+        "fin": 103.26
+       },
+       {
+        "t": "en",
+        "ini": 103.28,
+        "fin": 103.4
+       },
+       {
+        "t": "pleno",
+        "ini": 103.44,
+        "fin": 103.9
+       },
+       {
+        "t": "baile!",
+        "ini": 103.96,
+        "fin": 104.74
+       }
+      ],
+      "trad": "it's twenty past twelve, and the dancing is in full swing!"
+     },
+     {
+      "seccion": "Verse 4",
+      "texto": "La abuela coge una cuchara: «Tengo un plan:",
+      "ini": 105.26,
+      "fin": 108.36,
+      "palabras": [
+       {
+        "t": "La",
+        "ini": 105.26,
+        "fin": 105.36
+       },
+       {
+        "t": "abuela",
+        "ini": 105.42,
+        "fin": 105.86
+       },
+       {
+        "t": "coge",
+        "ini": 105.96,
+        "fin": 106.34
+       },
+       {
+        "t": "una",
+        "ini": 106.4,
+        "fin": 106.6
+       },
+       {
+        "t": "cuchara:",
+        "ini": 106.78,
+        "fin": 107.38
+       },
+       {
+        "t": "«Tengo",
+        "ini": 107.44,
+        "fin": 107.8
+       },
+       {
+        "t": "un",
+        "ini": 107.84,
+        "fin": 107.92
+       },
+       {
+        "t": "plan:",
+        "ini": 107.98,
+        "fin": 108.36
+       }
+      ],
+      "trad": "Grandma grabs a spoon: «I've got a plan:"
+     },
+     {
+      "seccion": "Verse 4",
+      "texto": "¡el año empezará cuando el cazo haga pam!»",
+      "ini": 108.82,
+      "fin": 112.48,
+      "palabras": [
+       {
+        "t": "¡el",
+        "ini": 108.82,
+        "fin": 108.98
+       },
+       {
+        "t": "año",
+        "ini": 109.08,
+        "fin": 109.32
+       },
+       {
+        "t": "empezará",
+        "ini": 109.36,
+        "fin": 110.4
+       },
+       {
+        "t": "cuando",
+        "ini": 110.52,
+        "fin": 111.02
+       },
+       {
+        "t": "el",
+        "ini": 111.1,
+        "fin": 111.22
+       },
+       {
+        "t": "cazo",
+        "ini": 111.3,
+        "fin": 111.6
+       },
+       {
+        "t": "haga",
+        "ini": 111.66,
+        "fin": 111.92
+       },
+       {
+        "t": "pam!»",
+        "ini": 112.04,
+        "fin": 112.48
+       }
+      ],
+      "trad": "the year will start when the pot goes bam!»"
+     },
+     {
+      "seccion": "The Twelve Bongs",
+      "texto": "¡Una! ¡Dos! ¡Tres! ¡Cuatro!",
+      "ini": 113.04,
+      "fin": 116.7,
+      "palabras": [
+       {
+        "t": "¡Una!",
+        "ini": 113.04,
+        "fin": 113.78
+       },
+       {
+        "t": "¡Dos!",
+        "ini": 113.98,
+        "fin": 114.46
+       },
+       {
+        "t": "¡Tres!",
+        "ini": 114.48,
+        "fin": 115.46
+       },
+       {
+        "t": "¡Cuatro!",
+        "ini": 115.98,
+        "fin": 116.7
+       }
+      ],
+      "trad": "One! Two! Three! Four!"
+     },
+     {
+      "seccion": "The Twelve Bongs",
+      "texto": "¡Cinco! ¡Seis! ¡Siete! ¡Ocho!",
+      "ini": 117.0,
+      "fin": 120.68,
+      "palabras": [
+       {
+        "t": "¡Cinco!",
+        "ini": 117.0,
+        "fin": 117.8
+       },
+       {
+        "t": "¡Seis!",
+        "ini": 117.98,
+        "fin": 118.48
+       },
+       {
+        "t": "¡Siete!",
+        "ini": 118.96,
+        "fin": 119.76
+       },
+       {
+        "t": "¡Ocho!",
+        "ini": 120.1,
+        "fin": 120.68
+       }
+      ],
+      "trad": "Five! Six! Seven! Eight!"
+     },
+     {
+      "seccion": "The Twelve Bongs",
+      "texto": "¡Nueve! ¡Diez! ¡Once! ¡Doce!",
+      "ini": 121.02,
+      "fin": 124.86,
+      "palabras": [
+       {
+        "t": "¡Nueve!",
+        "ini": 121.02,
+        "fin": 121.86
+       },
+       {
+        "t": "¡Diez!",
+        "ini": 122.02,
+        "fin": 122.48
+       },
+       {
+        "t": "¡Once!",
+        "ini": 123.08,
+        "fin": 123.8
+       },
+       {
+        "t": "¡Doce!",
+        "ini": 124.06,
+        "fin": 124.86
+       }
+      ],
+      "trad": "Nine! Ten! Eleven! Twelve!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "¡Cuando den las doce, comeremos uvas!",
+      "ini": 125.06,
+      "fin": 128.84,
+      "palabras": [
+       {
+        "t": "¡Cuando",
+        "ini": 125.06,
+        "fin": 125.54
+       },
+       {
+        "t": "den",
+        "ini": 125.62,
+        "fin": 125.8
+       },
+       {
+        "t": "las",
+        "ini": 125.92,
+        "fin": 126.06
+       },
+       {
+        "t": "doce,",
+        "ini": 126.14,
+        "fin": 126.84
+       },
+       {
+        "t": "comeremos",
+        "ini": 127.16,
+        "fin": 128.14
+       },
+       {
+        "t": "uvas!",
+        "ini": 128.3,
+        "fin": 128.84
+       }
+      ],
+      "trad": "When the clock strikes twelve, we'll eat grapes!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "¡Cuando haya música, bailaremos mucho!",
+      "ini": 128.86,
+      "fin": 132.82,
+      "palabras": [
+       {
+        "t": "¡Cuando",
+        "ini": 128.86,
+        "fin": 129.62
+       },
+       {
+        "t": "haya",
+        "ini": 129.68,
+        "fin": 130.1
+       },
+       {
+        "t": "música,",
+        "ini": 130.18,
+        "fin": 130.78
+       },
+       {
+        "t": "bailaremos",
+        "ini": 131.16,
+        "fin": 132.12
+       },
+       {
+        "t": "mucho!",
+        "ini": 132.22,
+        "fin": 132.82
+       }
+      ],
+      "trad": "When there's music, we'll dance a lot!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "¡Cuando llegue el año nuevo, nos abrazaremos!",
+      "ini": 132.82,
+      "fin": 136.9,
+      "palabras": [
+       {
+        "t": "¡Cuando",
+        "ini": 132.82,
+        "fin": 133.6
+       },
+       {
+        "t": "llegue",
+        "ini": 133.68,
+        "fin": 134.08
+       },
+       {
+        "t": "el",
+        "ini": 134.12,
+        "fin": 134.22
+       },
+       {
+        "t": "año",
+        "ini": 134.3,
+        "fin": 134.62
+       },
+       {
+        "t": "nuevo,",
+        "ini": 134.7,
+        "fin": 135.12
+       },
+       {
+        "t": "nos",
+        "ini": 135.22,
+        "fin": 135.48
+       },
+       {
+        "t": "abrazaremos!",
+        "ini": 135.62,
+        "fin": 136.9
+       }
+      ],
+      "trad": "When the new year arrives, we'll hug each other!"
+     },
+     {
+      "seccion": "Final Chorus",
+      "texto": "¡Cuando den las doce, cantaremos juntos!",
+      "ini": 136.92,
+      "fin": 141.06,
+      "palabras": [
+       {
+        "t": "¡Cuando",
+        "ini": 136.92,
+        "fin": 137.66
+       },
+       {
+        "t": "den",
+        "ini": 137.74,
+        "fin": 137.94
+       },
+       {
+        "t": "las",
+        "ini": 138.02,
+        "fin": 138.18
+       },
+       {
+        "t": "doce,",
+        "ini": 138.26,
+        "fin": 138.84
+       },
+       {
+        "t": "cantaremos",
+        "ini": 139.26,
+        "fin": 140.2
+       },
+       {
+        "t": "juntos!",
+        "ini": 140.28,
+        "fin": 141.06
+       }
+      ],
+      "trad": "When the clock strikes twelve, we'll sing together!"
+     },
+     {
+      "seccion": "Outro",
+      "texto": "¡El reloj solo necesitaba una pila nueva! ¡Feliz año nuevo!",
+      "ini": 141.22,
+      "fin": 145.66,
+      "palabras": [
+       {
+        "t": "¡El",
+        "ini": 141.22,
+        "fin": 141.34
+       },
+       {
+        "t": "reloj",
+        "ini": 141.4,
+        "fin": 141.74
+       },
+       {
+        "t": "solo",
+        "ini": 141.88,
+        "fin": 142.08
+       },
+       {
+        "t": "necesitaba",
+        "ini": 142.14,
+        "fin": 142.66
+       },
+       {
+        "t": "una",
+        "ini": 142.7,
+        "fin": 142.84
+       },
+       {
+        "t": "pila",
+        "ini": 143.0,
+        "fin": 143.26
+       },
+       {
+        "t": "nueva!",
+        "ini": 143.36,
+        "fin": 143.7
+       },
+       {
+        "t": "¡Feliz",
+        "ini": 144.06,
+        "fin": 144.6
+       },
+       {
+        "t": "año",
+        "ini": 144.86,
+        "fin": 145.2
+       },
+       {
+        "t": "nuevo!",
+        "ini": 145.28,
+        "fin": 145.66
+       }
+      ],
+      "trad": "The clock just needed a new battery! Happy New Year!"
+     }
+    ],
+    "duracion": 149.18
+   },
+   "preguntas": [
+    {
+     "en": "What was wrong with the clock?",
+     "en_op": [
+      "It had stopped",
+      "It was in the street",
+      "It was too loud"
+     ],
+     "es": "¿Qué le pasaba al reloj?",
+     "es_op": [
+      "Que se había parado",
+      "Que estaba en la calle",
+      "Que hacía mucho ruido"
+     ]
+    },
+    {
+     "en": "What time was it when they opened the window?",
+     "en_op": [
+      "Twenty past twelve",
+      "Five to twelve",
+      "Ten o'clock"
+     ],
+     "es": "¿Qué hora era cuando abrieron la ventana?",
+     "es_op": [
+      "Las doce y veinte",
+      "Las doce menos cinco",
+      "Las diez"
+     ]
+    },
+    {
+     "en": "Complete: «When I ___ ten years old, I'll play the drums.»",
+     "en_op": [
+      "am",
+      "will be",
+      "was"
+     ],
+     "es": "Completa: «Cuando ___ diez años, tocaré la batería.»",
+     "es_op": [
+      "tenga",
+      "tendré",
+      "tenía"
+     ]
+    }
+   ]
   }
  ]
 }
