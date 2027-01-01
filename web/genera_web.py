@@ -45,6 +45,10 @@ APP_ID = "6820056090"
 APP_STORE = f"https://apps.apple.com/app/id{APP_ID}"
 GOOGLE_PLAY = "https://play.google.com/store/apps/details?id=com.jucabime.sumanautas&referrer=utm_source%3Dweb%26utm_medium%3Dweb%26utm_campaign%3Dweb_libros"   # [20-nov] el botón de Google al lado del de Apple
 JUCABIME = "https://jucabime.com"
+# [1-ene-2027] «Sumanautas: La Película», gratis en YouTube: enlace en la portada y datos para Google (datos_google)
+PELICULA_ID = "prwHHkRMynM"
+PELICULA = f"https://www.youtube.com/watch?v={PELICULA_ID}"
+PELICULA_FECHA = ""           # el día que se publicó en YouTube («2026-12-25»): Google lo exige para VideoObject; vacío = solo Movie
 # [5-dic-2026, él: «quiero hacer que la web de Sumanautas, los cuentos y canciones sean gratis, querría quitar lo de que solo se
 # pueden escuchar/leer un número determinado»] → todo entero en la web, también lo nuevo. Manda sobre la lista fija del 19-oct
 # (web/enteros.json) y sobre las 20 canciones enteras del 30-oct (ENTERAS_CANCIONES).
@@ -486,6 +490,34 @@ def chips_canciones():
             f'<a class="todos" href="{url_canciones("es")}" data-en-href="{url_canciones("en")}" data-en="By grammar topic: preterite, ser vs. estar… →">Por gramática: past simple, comparativos… →</a></nav>')
 
 
+def datos_google():
+    """[1-ene-2027] Los datos estructurados de la portada (schema.org, JSON-LD): la web, el juego y la película. Solo datos ciertos:
+    sin precio ni valoraciones (no están en este repo). No se ejecuta nada ni se pide nada a YouTube al abrir la web."""
+    web, juego, peli, org = SITIO + "#web", SITIO + "#juego", SITIO + "#pelicula", JUCABIME + "/#organizacion"
+    play = GOOGLE_PLAY.split("&")[0]           # sin el «referrer» de las campañas
+    mini = f"https://i.ytimg.com/vi/{PELICULA_ID}/hqdefault.jpg"
+    pelicula = {"@type": "Movie", "@id": peli, "name": "Sumanautas: La Película", "url": PELICULA, "image": mini,
+                "description": "La película de Sumanautas, gratis en YouTube.", "isAccessibleForFree": True,
+                "about": {"@id": juego}, "potentialAction": {"@type": "WatchAction", "target": PELICULA}}
+    if PELICULA_FECHA:
+        pelicula["video"] = {"@type": "VideoObject", "name": pelicula["name"], "description": pelicula["description"],
+                             "thumbnailUrl": mini, "uploadDate": PELICULA_FECHA, "url": PELICULA,
+                             "embedUrl": f"https://www.youtube.com/embed/{PELICULA_ID}"}
+    datos = {"@context": "https://schema.org", "@graph": [
+        {"@type": "Organization", "@id": org, "name": "jucabime", "url": JUCABIME},
+        {"@type": "WebSite", "@id": web, "name": "Sumanautas", "url": SITIO,
+         "description": "Cuentos y canciones de Sumanautas, gratis, en español y en inglés.",
+         "inLanguage": ["es", "en"], "publisher": {"@id": org}, "about": {"@id": juego}},
+        {"@type": "SoftwareApplication", "@id": juego, "name": "Sumanautas", "url": SITIO,
+         "description": "Aventura educativa en 3D para aprender mates, robótica, música e inglés, con cuentos narrados. Sin anuncios.",
+         "applicationCategory": "EducationalApplication", "operatingSystem": "iOS, iPadOS, macOS, Android",
+         "image": SITIO + "web/icono.jpg", "screenshot": [f"{SITIO}web/capturas/{n}.jpg" for _, n, _, _ in CAPTURAS],
+         "downloadUrl": [APP_STORE, play], "sameAs": [APP_STORE, play], "author": {"@id": org}},
+        pelicula]}
+    return ('<script type="application/ld+json">\n' + json.dumps(datos, ensure_ascii=False, indent=1).replace("</", "<\\/")
+            + "\n</script>")
+
+
 def pagina(libros, actualizado, lista_canciones=()):
     total = len(libros)
     ultima = max(orden(b) for b in libros)
@@ -544,6 +576,7 @@ def pagina(libros, actualizado, lista_canciones=()):
 <meta name="twitter:title" content="{e(og_titulo)}">
 <meta name="twitter:description" content="{e(desc_es)}">
 <meta name="twitter:image" content="{SITIO}web/og.jpg?v={v_og}">
+{datos_google()}
 <link rel="icon" type="image/png" sizes="64x64" href="web/favicon.png?v={v_fav}">
 <link rel="apple-touch-icon" href="web/icono-180.png?v={v_180}">
 <style>
@@ -574,6 +607,7 @@ def pagina(libros, actualizado, lista_canciones=()):
           <a class="boton-claro" href="#biblioteca" data-en="See the {total} stories ↓">Ver los {total} cuentos ↓</a>
           {'<a class="boton-claro" href="#canciones" data-en="Songs ↓">Canciones ↓</a>' if lista_canciones else ''}
         </div>
+        <p class="autor"><span aria-hidden="true">🎬</span> <a href="{PELICULA}" rel="noopener" data-en="Watch the Sumanautas movie free on YouTube">Ver gratis «Sumanautas: La Película» en YouTube</a></p>
         <p class="autor"><span data-en="A game by">Un juego de</span> <a href="{JUCABIME}">jucabime.com</a></p>
       </div>
       <div class="abanico" aria-hidden="true">{tapas_abanico}</div>
@@ -613,6 +647,7 @@ def pagina(libros, actualizado, lista_canciones=()):
       <a href="{JUCABIME}">jucabime.com</a>
       <a href="{APP_STORE}" rel="noopener" data-en="Sumanautas on the App Store">Sumanautas en el App Store</a>
       <a href="{GOOGLE_PLAY}" rel="noopener" data-en="Sumanautas on Google Play">Sumanautas en Google Play</a>
+      <a href="{PELICULA}" rel="noopener" data-en="The movie (YouTube)">La película (YouTube)</a>
       <a href="privacidad.html" data-en="Privacy">Privacidad</a>
       <a href="soporte.html" data-en="Support">Soporte</a>
     </nav>
