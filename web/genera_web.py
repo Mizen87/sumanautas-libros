@@ -607,8 +607,9 @@ def pagina(libros, actualizado, lista_canciones=()):
           <a class="boton-claro" href="#biblioteca" data-en="See the {total} stories ↓">Ver los {total} cuentos ↓</a>
           {'<a class="boton-claro" href="#canciones" data-en="Songs ↓">Canciones ↓</a>' if lista_canciones else ''}
         </div>
+        <p class="autor"><span aria-hidden="true">🚀</span> <a href="https://jucabime.com/?page_id=190#sn-demo-box" data-en-href="https://jucabime.com/?page_id=222#sn-demo-box" rel="noopener" data-en="Try a 15-second interactive Sumanautas challenge in your browser">Prueba aquí un reto interactivo de Sumanautas en 15 segundos</a></p>
         <p class="autor"><span aria-hidden="true">🎬</span> <a href="{PELICULA}" rel="noopener" data-en="Watch the Sumanautas movie free on YouTube">Ver gratis «Sumanautas: La Película» en YouTube</a></p>
-        <p class="autor"><span aria-hidden="true">🏫</span> <a href="https://jucabime.com/?page_id=214" rel="noopener" data-en="Schools, teachers &amp; PTAs: request free classroom access">¿Eres colegio, docente o AMPA? Solicita acceso gratuito para el aula</a></p>
+        <p class="autor"><span aria-hidden="true">🏫</span> <a href="https://jucabime.com/?page_id=214" data-en-href="https://jucabime.com/?page_id=225" rel="noopener" data-en="Schools, teachers &amp; PTAs: request free classroom access">¿Eres colegio, docente o AMPA? Solicita acceso gratuito para el aula</a></p>
         <p class="autor"><span data-en="A game by">Un juego de</span> <a href="{JUCABIME}">jucabime.com</a></p>
       </div>
       <div class="abanico" aria-hidden="true">{tapas_abanico}</div>
