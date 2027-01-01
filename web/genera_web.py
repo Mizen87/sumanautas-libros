@@ -42,7 +42,7 @@ FUENTE = "/System/Library/Fonts/Supplemental/Arial Rounded Bold.ttf"
 
 SITIO = "https://mizen87.github.io/sumanautas-libros/"
 APP_ID = "6820056090"
-APP_STORE = f"https://apps.apple.com/app/id{APP_ID}"
+APP_STORE = f"https://apps.apple.com/app/id{APP_ID}?pt=127004782&ct=web_libros&mt=8"
 GOOGLE_PLAY = "https://play.google.com/store/apps/details?id=com.jucabime.sumanautas&referrer=utm_source%3Dweb%26utm_medium%3Dweb%26utm_campaign%3Dweb_libros"   # [20-nov] el botón de Google al lado del de Apple
 JUCABIME = "https://jucabime.com"
 # [1-ene-2027] «Sumanautas: La Película», gratis en YouTube: enlace en la portada y datos para Google (datos_google)
@@ -608,6 +608,7 @@ def pagina(libros, actualizado, lista_canciones=()):
           {'<a class="boton-claro" href="#canciones" data-en="Songs ↓">Canciones ↓</a>' if lista_canciones else ''}
         </div>
         <p class="autor"><span aria-hidden="true">🎬</span> <a href="{PELICULA}" rel="noopener" data-en="Watch the Sumanautas movie free on YouTube">Ver gratis «Sumanautas: La Película» en YouTube</a></p>
+        <p class="autor"><span aria-hidden="true">🏫</span> <a href="https://jucabime.com/?page_id=214" rel="noopener" data-en="Schools, teachers &amp; PTAs: request free classroom access">¿Eres colegio, docente o AMPA? Solicita acceso gratuito para el aula</a></p>
         <p class="autor"><span data-en="A game by">Un juego de</span> <a href="{JUCABIME}">jucabime.com</a></p>
       </div>
       <div class="abanico" aria-hidden="true">{tapas_abanico}</div>
