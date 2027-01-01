@@ -133,7 +133,15 @@
   "2026-12-14-solo-billete-de-vuelta": {"t": ["mirar con otros ojos", "seeing things in a new light"], "g": ["pensar"]},
   "2026-12-14-firmado-el-cormoran": {"t": ["no acusar sin pruebas", "not accusing without proof"], "g": ["pensar"]},
   "2026-12-14-ni-una-mancha-rosi": {"t": ["la autoestima", "self-esteem"], "g": ["emociones"]},
-  "2026-12-14-el-tiburon-viene-a-comer": {"t": ["preguntar antes de suponer", "asking before assuming"], "g": ["pensar"]}
+  "2026-12-14-el-tiburon-viene-a-comer": {"t": ["preguntar antes de suponer", "asking before assuming"], "g": ["pensar"]},
+  "2026-12-21-soy-una-pina": {"t": ["cumplir lo prometido", "keeping your promises"], "g": ["responsabilidad"]},
+  "2026-12-21-el-brunito-de-barro": {"t": ["la honestidad cuando nadie mira", "integrity when nobody's watching"], "g": ["honestidad"]},
+  "2026-12-21-es-la-abuela": {"t": ["mantener la calma y pedir ayuda", "staying calm and asking for help"], "g": ["paciencia", "valentia"]},
+  "2026-12-21-fe-de-erratas": {"t": ["reconocer los propios errores", "owning up to your mistakes"], "g": ["responsabilidad"]},
+  "2026-12-28-quien-tiene-mi-diente": {"t": ["observar bien y no rendirse", "looking closely and not giving up"], "g": ["perseverancia", "pensar"]},
+  "2026-12-28-matias-rueda-no-ha-venido-hoy": {"t": ["decir la verdad a tiempo", "telling the truth in time"], "g": ["honestidad"]},
+  "2026-12-28-que-se-derrite": {"t": ["cumplir la palabra dada", "keeping your word"], "g": ["responsabilidad"]},
+  "2026-12-28-la-inquilina-del-pozo": {"t": ["enfrentar los propios miedos", "facing your own fears"], "g": ["valentia"]}
 },
 "canciones": {
   "i01-toc-toc": ["los saludos en inglés (hello, good morning)", "greetings in Spanish (hola, buenos días)"],
@@ -170,6 +178,10 @@
   "26-el-sabado-a-las-cinco": ["las preposiciones de tiempo: in, on y at", "days, dates and times in Spanish (el sábado, a las cinco)"],
   "27-demasiado-salada": ["too y enough", "demasiado and lo bastante in Spanish"],
   "28-fue-inventado": ["la voz pasiva en inglés (was invented by)", "the passive voice in Spanish (fue inventado por)"],
-  "29-esperando-a-leo": ["los verbos con preposición en inglés (wait for, look for)", "verbs with prepositions in Spanish (esperar a, soñar con)"]
+  "29-esperando-a-leo": ["los verbos con preposición en inglés (wait for, look for)", "verbs with prepositions in Spanish (esperar a, soñar con)"],
+  "30-todavia-no": ["already, just y yet con el present perfect", "ya, todavía no and acabar de in Spanish"],
+  "31-que-es-adivina": ["las oraciones de relativo en inglés (that, who, where)", "relative clauses in Spanish (que, donde, quien)"],
+  "32-cuanto-cuesta": ["this, that y preguntar precios en inglés (How much is…?)", "demonstratives (este, ese, aquel) and asking prices in Spanish"],
+  "33-cuando-den-las-doce": ["when + present simple para hablar del futuro", "cuando + subjunctive for future events in Spanish"]
 }
 }
